@@ -8,9 +8,9 @@ weight: 48
 summary: "OKU 14 CH44（Articular Cartilage of the Knee: Defects, Degeneration, and Preservation）改名並精簡（作者 Cole、Campbell）。🔄 軟骨缺損在膝關節鏡最多 60%（OKU 14：約 2/3）；四層與 tidemark；三種傷害深度；影像（站立 AP、45° PA、側位、PF、全長或 EOS、3T 優於 1.5T、🔄 fast spin-echo、CT 看 TT-TG >15–20 mm、CT arthrography 判斷 OCD 穩定度）；保守 3–6 個月（unloader、葡萄糖胺、HA、PRP 4–5 倍、抗發炎而非再生、34 RCT meta 6–12 個月有臨床意義、PRP＋HA 較好、BMAC 安慰劑對照與生理食鹽水相同、ASCs 每單位幹細胞較多）；🆕 手術三類（palliative、reparative、restorative）；🆕 chondroplasty 是美國最常見軟骨手術、可立即負重；BMS 用於 <2 cm（低需求可到 3 cm）、<45 歲、🆕 microfracture 逐漸被淘汰、microfracture plus、scaffold＋BMAC；🆕 骨軟骨碎片固定；ACI 1987 瑞典、🔄 MACI 培養 6–12 週、>3–4 cm 且無軟骨下骨受累、ACI／MACI 11–15 年穩定、失敗約 10%；🔄 autograft ≤2 cm²、allograft >2 cm²（軟骨下骨廣泛受累時首選）、OCA 10 年 82%、20 年 67.5%、orthotopic 趨勢、PRP／BMAC 浸泡提高 incorporation；unloading（AMZ TTO、HTO／DFO）；DeNovo NT（<13 歲捐贈、2024 PF 100% 回運動）、Agili-C、CartiMax、Cartiform；3D 列印、biopen、Novocart 3D。刪除 OKU 14 的 117 年半衰期、OA 盛行率、microfracture 鑽孔間距與復健、>3.6 cm²、AMIC、BST-CarGel、骨膜 ACI 肥厚 50%／MACI 5%、OCA 28 天 70%、ASA、Agili-C 適應症、HA-BMAC 等數字。"
 ---
 
-> **對照：**OKU 14 [CH44 Articular Cartilage of the Knee: Defects, Degeneration, and Preservation]({{< relref "/chapter_44.md" >}}) → OKU 15 **Ch.48**（**改名**為 Knee Articular Cartilage Defects and Cartilage Restoration；作者 Wendell W. Cole III, Kirk A. Campbell）｜PDF 10 頁
+> **對照：** OKU 14 [CH44 Articular Cartilage of the Knee: Defects, Degeneration, and Preservation]({{< relref "/chapter_44.md" >}}) → OKU 15 **Ch.48**（**改名**為 Knee Articular Cartilage Defects and Cartilage Restoration；作者 Wendell W. Cole III, Kirk A. Campbell）｜PDF 10 頁
 >
-> **來源說明：**掃描檔，本頁根據 OCR 文字整理。
+> **來源說明：** 掃描檔，本頁根據 OCR 文字整理。
 >
 > **閱讀方式：**🆕 新增；🔄 改變；✅ 一致；❌ OKU 15 不再涵蓋。
 >

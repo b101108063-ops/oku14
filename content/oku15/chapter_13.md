@@ -8,13 +8,13 @@ weight: 13
 summary: "PDF 16 → 20 頁。從「代謝性骨病逐一詳述」轉為「骨細胞譜系＋重塑 BMU＋全身器官 cross-talk」，疾病只保留 osteoporosis、OI，其餘收進表格。"
 ---
 
-> **對照：**OKU 14 [CH12 Structure and Biology of Normal and Diseased Bone]({{< relref "/chapter_12.md" >}}) → OKU 15 **Ch.13**｜PDF 16 → 20 頁｜作者：Hicham Drissi, Katrin Henke, Valentina Daponte
+> **對照：** OKU 14 [CH12 Structure and Biology of Normal and Diseased Bone]({{< relref "/chapter_12.md" >}}) → OKU 15 **Ch.13**｜PDF 16 → 20 頁｜作者：Hicham Drissi, Katrin Henke, Valentina Daponte
 >
-> **來源說明：**掃描檔，本頁根據 OCR 文字整理。
+> **來源說明：** 掃描檔，本頁根據 OCR 文字整理。
 >
 > **閱讀方式：**🆕 新增；🔄 改變；✅ 一致；❌ OKU 15 不再涵蓋。
 >
-> 💡 **本版定位：**從「代謝性骨病逐一詳述」轉為「骨細胞譜系＋重塑 BMU＋全身器官 cross-talk」，疾病只保留 osteoporosis、OI，其餘收進表格。
+> 💡 **本版定位：** 從「代謝性骨病逐一詳述」轉為「骨細胞譜系＋重塑 BMU＋全身器官 cross-talk」，疾病只保留 osteoporosis、OI，其餘收進表格。
 
 ---
 

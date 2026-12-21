@@ -8,9 +8,9 @@ weight: 49
 summary: "OKU 14 CH45 的改寫版（作者 Lott），研究幾乎全換。解剖（水 65–75%、乾重 75% 膠原多為 I 型、淺層放射狀深層環狀、後內側附著五結構、🆕 外側 menisco-tibio-popliteus-fibular complex、🆕 半月板病灶增加 ACL 傷者前移、血供內側 20–30%、外側 10–25%、🆕 white-white 區也有 MSC 與微血管、discoid 4–5%）；檢查（機械症狀敏感 0.32–0.69、特異 0.45–0.74、ESSKA 建議 McMurray＋joint line tenderness 為 grade A）；MRI（內側 92%／90%、外側 80%／95%、root 中度、內側 root 較敏感、discoid 撕裂 75%／50%）；退化性（2022 RCT PT 不劣於 APM 且具成本效益、FIDELITY 5 年 APM 略加速 OA、OAI 第一年 JSN 較快 → APM 不應為穩定退化撕裂第一線）；🆕 APM 預後指數（<3 個月、低 KL、KOOS 痛 <45）；桶柄（all-inside 6.9–20.5% vs inside-out 0–20%、14.8%、20.2% 再手術、合併 ACLR 較少再手術、只有 24.0% 修補、🆕 內側修補 5 年 ACLR 9 倍）；root（內側較常、退化、外側伴 ACL、🆕 保守 10 年 95% 失敗、修補 >60 個月 OA 與 TKA 較少、Mason-Allen = two simple、🆕 extrusion 可能先於 root tear、centralization 25 人 2 年）；radial（ACLR 12% 外側 oblique radial、單獨修補 5 年 85%、ACLR 合併修補 = 單純 ACLR、🆕 inside-out 失敗較高）；ramp（ACL 傷 16–24%、危險因子、5→20 mm 鬆弛增加、不穩修補、穩定不處理、>2.5 cm、二次切除 7.7%、無 LET 兩倍）；discoid（470 例、63% 撕裂、17% 再手術）、兒童 ACL 58% 半月板傷；MAT（bone plug 失敗 6.2%、再手術 5.2%、軟組織固定 6.8%／21.6%、合併軟骨手術 10 年 36% vs 71%、IKDC、RTS 20–91.7%、職業 100%／69%）；合併 ACLR 修補比例 19.2% → 36.2%、RTS 90%。"
 ---
 
-> **對照：**OKU 14 [CH45 Meniscal Pathology, Repair, and Transplant]({{< relref "/chapter_45.md" >}}) → OKU 15 **Ch.49**（章名相同；作者 Ariana Lott）｜PDF 10 頁
+> **對照：** OKU 14 [CH45 Meniscal Pathology, Repair, and Transplant]({{< relref "/chapter_45.md" >}}) → OKU 15 **Ch.49**（章名相同；作者 Ariana Lott）｜PDF 10 頁
 >
-> **來源說明：**掃描檔，本頁根據 OCR 文字整理。
+> **來源說明：** 掃描檔，本頁根據 OCR 文字整理。
 >
 > **閱讀方式：**🆕 新增；🔄 改變；✅ 一致；❌ OKU 15 不再涵蓋。
 >

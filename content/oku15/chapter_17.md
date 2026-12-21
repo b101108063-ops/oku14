@@ -8,9 +8,9 @@ weight: 17
 summary: "PDF 16 → 14 頁。補回軟骨基本結構（分區、chondron、組成比例）；OA 研究焦點改為 疼痛、減重（含 semaglutide RCT）、gut–joint axis；生物製劑從「幾乎都不比 placebo 好」轉為較正面的 PRP 證據與 ESSKA 共識，新增 gene delivery（scAAV-IL-1Ra）與 extracellular vesicles、allogeneic MSC。"
 ---
 
-> **對照：**OKU 14 [CH16 Articular Cartilage Biology, Osteoarthritis, Biologics, and Stem Cell Therapy]({{< relref "/chapter_16.md" >}}) → OKU 15 **Ch.17**｜PDF 16 → 14 頁｜作者：Christopher V. Nagelli, Daniel Saris
+> **對照：** OKU 14 [CH16 Articular Cartilage Biology, Osteoarthritis, Biologics, and Stem Cell Therapy]({{< relref "/chapter_16.md" >}}) → OKU 15 **Ch.17**｜PDF 16 → 14 頁｜作者：Christopher V. Nagelli, Daniel Saris
 >
-> **來源說明：**掃描檔，本頁根據 OCR 文字整理。
+> **來源說明：** 掃描檔，本頁根據 OCR 文字整理。
 >
 > **閱讀方式：**🆕 新增；🔄 改變；✅ 一致；❌ OKU 15 不再涵蓋。
 >

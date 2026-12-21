@@ -8,13 +8,13 @@ weight: 21
 summary: "PDF 18 → 16 頁。主題從「一般免疫學」縮小為「OA 的發炎與免疫」。OKU 14 的 RA／AS／SLE／JIA 等疾病總覽、biologic 清單與術前停藥、checkpoint inhibitor、CAR-T、疫苗、ADE 全部刪除；OKU 15 聚焦 synovitis（單細胞定序）、cytokine／chemokine／GF／ROS、innate（TLR、NOD/RIPK2、complement、macrophage、neutrophil、mast cell）、adaptive（T、B cell）、neuroinflammation。"
 ---
 
-> **對照：**OKU 14 [CH20 Inflammation and Immunology]({{< relref "/chapter_20.md" >}}) → OKU 15 **Ch.21**｜PDF 18 → 16 頁｜作者：Wenyu Fu, Chuan-Ju Liu（PGRN／Atsttrin 研究團隊）
+> **對照：** OKU 14 [CH20 Inflammation and Immunology]({{< relref "/chapter_20.md" >}}) → OKU 15 **Ch.21**｜PDF 18 → 16 頁｜作者：Wenyu Fu, Chuan-Ju Liu（PGRN／Atsttrin 研究團隊）
 >
-> **來源說明：**掃描檔，本頁根據 OCR 文字整理。
+> **來源說明：** 掃描檔，本頁根據 OCR 文字整理。
 >
 > **閱讀方式：**🆕 新增；🔄 改變；✅ 一致；❌ OKU 15 不再涵蓋。
 >
-> 💡 **本版定位：****主題從「一般免疫學」縮小為「OA 的發炎與免疫」**。OKU 14 的 RA／AS／SLE／JIA 等疾病總覽、biologic 清單與術前停藥、checkpoint inhibitor、CAR-T、疫苗、ADE 全部刪除；OKU 15 聚焦 **synovitis（單細胞定序）、cytokine／chemokine／GF／ROS、innate（TLR、NOD/RIPK2、complement、macrophage、neutrophil、mast cell）、adaptive（T、B cell）、neuroinflammation**。
+> 💡 **本版定位：** **主題從「一般免疫學」縮小為「OA 的發炎與免疫」**。OKU 14 的 RA／AS／SLE／JIA 等疾病總覽、biologic 清單與術前停藥、checkpoint inhibitor、CAR-T、疫苗、ADE 全部刪除；OKU 15 聚焦 **synovitis（單細胞定序）、cytokine／chemokine／GF／ROS、innate（TLR、NOD/RIPK2、complement、macrophage、neutrophil、mast cell）、adaptive（T、B cell）、neuroinflammation**。
 
 ---
 

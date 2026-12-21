@@ -8,9 +8,9 @@ weight: 37
 summary: "由 OKU 14 CH35（神經病變與手部關節炎）拆出的關節炎章（作者 Simcock、Fernandez）。🆕 拇指 CMC OA（女 25%、男 8%、停經後 33%、>80 歲女性 >90%；45° 軸、6 個方向；16 條韌帶 6 條關鍵，背側韌帶比 beak ligament 重要；Eaton I–IV；X 光嚴重度與症狀不相關；5 年只有 22% 轉手術；休息痛與 dorsal subluxation ratio 高 → 較需手術；stage I：30° closing wedge 伸直截骨；完全 trapeziectomy 是關鍵、沒有哪種最好、LRTI vs suspensionplasty RCT 無差；初次 >90%、翻修各 1/3；勞力工作者 → arthrodesis，nonunion 達 20%）；🆕 STT（fusion >70% 好、nonunion 4–30%、腕動作少達 50%；低需求可 trapeziectomy）；🆕 SLAC（Watson I–IV；I：styloidectomy／denervation；II：PRC 或 4CF；III：4CF；IV：全腕融合 10–15° 伸直、融合 93–100%；<45 歲 → 4CF；全腕置換約 60% 弧、10 lb 限制）；DIP（融合為金標準、併發症達 35%、🆕 2023 支持預防性抗生素、nonunion 10%、mallet 12 年 40% OA）；PIP（融合角 🆕 統一 25°、矽膠 5–10 年 80–90%、pyrocarbon 早期 16%／6 年 36% 再手術、hemiarthroplasty 10 年 72%）；MCP（拇指融合 5–15°、矽膠併發症 21%、pyrocarbon 20–35%）。OKU 14 的 PIP 入路、MCP 脫位數字刪除。"
 ---
 
-> **對照：**OKU 14 [CH35 Neuropathies and Hand Arthritis]({{< relref "/chapter_35.md" >}}) → OKU 15 **Ch.37**（**拆分**：本章為手腕關節炎；神經病變見 [Ch.38]({{< relref "/oku15/chapter_38.md" >}})）｜PDF 8 頁｜作者：Xavier Simcock, John J. Fernandez
+> **對照：** OKU 14 [CH35 Neuropathies and Hand Arthritis]({{< relref "/chapter_35.md" >}}) → OKU 15 **Ch.37**（**拆分**：本章為手腕關節炎；神經病變見 [Ch.38]({{< relref "/oku15/chapter_38.md" >}})）｜PDF 8 頁｜作者：Xavier Simcock, John J. Fernandez
 >
-> **來源說明：**掃描檔，本頁根據 OCR 文字整理。
+> **來源說明：** 掃描檔，本頁根據 OCR 文字整理。
 >
 > **閱讀方式：**🆕 新增；🔄 改變；✅ 一致；❌ OKU 15 不再涵蓋。
 >
@@ -175,7 +175,7 @@ summary: "由 OKU 14 CH35（神經病變與手部關節炎）拆出的關節炎�
   - ✅ **矽膠研究最多：5–10 年存活 80–90%**。
   - 🆕 **20–25 年植入物斷裂率高，但多數無症狀，只有少數需翻修**。
   - 疑慮：**矽膠滑膜炎、關節周圍侵蝕、握力、穩定度**。
-  - 🔄 🆕 **Pyrocarbon：早期再手術達 16%、6 年達 36%**；長期穩定性與**皮質骨侵蝕（尤其中節的遠端組件）**疑慮（OKU 14：6.4 年再置換 24.1%）。
+  - 🔄 🆕 **Pyrocarbon：早期再手術達 16%、6 年達 36%**；長期穩定性與**皮質骨侵蝕（尤其中節的遠端組件）** 疑慮（OKU 14：6.4 年再置換 24.1%）。
   - 🆕 **PIP hemiarthroplasty：結果較一致，10 年存活 72%**，少數植入物周圍侵蝕。
 - **整體：PIP 置換的風險與併發症明顯高於融合** → 要仔細評估病人功能目標。
 

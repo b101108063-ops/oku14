@@ -40,7 +40,7 @@ summary: "本章整理肘部退行性疾病與神經病變：說明原發性骨�
 *圖 2 — 38 歲男性勞動者原發性肘骨關節炎的 AP 與 lateral plain radiographs（A）及顯示前後觀的三維 CT（B），可見造成肘活動範圍機械性阻礙的骨贅與游離體（Courtesy of Jason C. Ho, MD.）*
 ### 1.3 肘部神經的解剖邊界
 
-- <span style="color:#e2e8f0">Ulnar nerve（尺神經）</span>：可於肘部**近端、肘部本身或遠端**受壓；最常見的卡壓點為 **cubital tunnel（肘管）**，即尺神經位於肱骨內上髁（medial epicondyle）後方的空間，由 **Osborne ligament（ Osborne 韌帶）**覆蓋。
+- <span style="color:#e2e8f0">Ulnar nerve（尺神經）</span>：可於肘部**近端、肘部本身或遠端**受壓；最常見的卡壓點為 **cubital tunnel（肘管）**，即尺神經位於肱骨內上髁（medial epicondyle）後方的空間，由 **Osborne ligament（ Osborne 韌帶）** 覆蓋。
 - <span style="color:#e2e8f0">Radial tunnel（橈隧道）</span>：為橈神經在肘部周圍的解剖邊界，長約 **5 cm**；外側以 brachioradialis、extensor carpi radialis longus（ECRL）與 extensor carpi radialis brevis（ECRB）為界，內側以 biceps tendon 與 brachialis 為界，底面為肘關節囊。
 
 ---
@@ -182,7 +182,7 @@ summary: "本章整理肘部退行性疾病與神經病變：說明原發性骨�
 
 ### 4.5 間置關節置換（Interposition Arthroplasty）
 
-在原發性或創傷後肘關節炎的**較晚期**、關節清創無法可靠達成滿意結果時，通常考慮關節置換。除了 TEA 之外，另發展出維持肘部原生骨性架構同時提供止痛的術式：以 **triceps-on technique** 暴露關節，徹底清除骨贅，並以**同種異體移植物**（如 fascia lata、Achilles tendon 或類似合成材質）** resurfacing（覆蓋）肱骨關節面**。
+在原發性或創傷後肘關節炎的**較晚期**、關節清創無法可靠達成滿意結果時，通常考慮關節置換。除了 TEA 之外，另發展出維持肘部原生骨性架構同時提供止痛的術式：以 **triceps-on technique** 暴露關節，徹底清除骨贅，並以**同種異體移植物**（如 fascia lata、Achilles tendon 或類似合成材質） **resurfacing（覆蓋）肱骨關節面**。
 
 - 適應症：年輕、高需求病人的**嚴重原發性或創傷後**肘關節炎，或 **stage II 或 IIA 類風濕性關節炎**。
 - 結果分歧：部分作者報告平均 6 年追蹤時**不足一半**病人達到 good 或 excellent，且**翻修率偏高**，因而認為此術式應**保留給無法接受 TEA 的年輕活躍病人**。

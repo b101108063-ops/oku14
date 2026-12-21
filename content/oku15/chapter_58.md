@@ -8,9 +8,9 @@ weight: 58
 summary: "OKU 14 CH52 的大幅精簡版（作者 Wackerle、Erickson；8 頁）。OKU 14 的 ROM 正常值表、紅旗、頸腰特殊測試的敏感度與特異度（Spurling 約 30%、ULTT 97%、SLR 92%／28%、Valsalva 22%）、54% 頸根症狀符合皮節等數字全部刪除。OKU 15 改為流程導向：病史要點（單側 vs 雙側）、步態（矢狀失衡影響 QOL、手擺動少 → Parkinson）、反射表（Hoffmann、舌肌顫動 → ALS、clonus、Romberg 與 Lhermitte → dorsal column、ankle jerk L5–S2）、輕觸通常足夠、周邊神經 vs 根壓迫（腓神經保留內翻、CTS vs C6–7、坐骨神經痛保留 ankle jerk）、double crush、provocative tests（SLR、tripod、femoral stretch、Spurling、shoulder abduction、distraction、Adson → TOS）、SI joint 三項以上陽性、X 光含屈伸片與站立全長片、MRI 或 CT myelogram 時機（症狀 >6 週或神經缺損）、CT 用於導航與機器人、🆕 SPECT-CT 定位疼痛來源與術後持續痛、PT 與 prehabilitation、EMG／NCS、注射兼具診斷與預期管理。"
 ---
 
-> **對照：**OKU 14 [CH52 Spine Evaluation, Clinical Examination, and Imaging]({{< relref "/chapter_52.md" >}}) → OKU 15 **Ch.58**（作者 Kelly Ryan Wackerle、Melissa M. Erickson）｜PDF 8 頁
+> **對照：** OKU 14 [CH52 Spine Evaluation, Clinical Examination, and Imaging]({{< relref "/chapter_52.md" >}}) → OKU 15 **Ch.58**（作者 Kelly Ryan Wackerle、Melissa M. Erickson）｜PDF 8 頁
 >
-> **來源說明：**掃描檔，本頁根據 OCR 文字整理。
+> **來源說明：** 掃描檔，本頁根據 OCR 文字整理。
 >
 > **閱讀方式：**🆕 新增；🔄 改變；✅ 一致；❌ OKU 15 不再涵蓋。
 >
@@ -133,7 +133,7 @@ summary: "OKU 14 CH52 的大幅精簡版（作者 Wackerle、Erickson；8 頁）
 - 🆕 **除少數例外，都應先完成一段 PT**：
   - 反應好 → 可能不需進一步檢查。
   - dry needling、cupping 有效 → 提示肌肉骨骼成分較大。
-  - 🆕 **規律、引導式肌肉訓練（prehabilitation）**提高積極 PT 仍無效者的後續成功機會。
+  - 🆕 **規律、引導式肌肉訓練（prehabilitation）** 提高積極 PT 仍無效者的後續成功機會。
 - **EMG／NCS**（神經科）：確認神經傷或壓迫；或發現**軸突或肌肉層級**問題（如 **ALS 等 LMN 疾病**）。
 - 🆕 **神經注射（復健科）**：類固醇＋局麻 → 暫時到長期緩解。
   - **有效 → 也具診斷意義**：支持該處若長期解除壓迫能帶來有意義改善 → 再注射、神經阻斷、**更永久的燒灼**或**手術減壓**。

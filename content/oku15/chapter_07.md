@@ -8,13 +8,13 @@ weight: 7
 summary: "篇幅 8 → 14 頁，單一作者重寫。寫法改成通論式、數字很少。新增剛體力學與關節自由度、疲勞分析、骨折癒合四期、各類生物材料（含 PLA／PGA、CFRP、bioactive glass、天然材料）、UHMWPE 交聯與 vitamin E、3D 列印。OKU 14 的彎曲試驗、load vs displacement control、腐蝕機轉（pitting、crevice、MACC）、鋯與鉭等不再涵蓋。"
 ---
 
-> **對照：**OKU 14 [CH8 Musculoskeletal Biomechanics and Biomaterials]({{< relref "/chapter_08.md" >}}) → OKU 15 **Ch.7**（同名）｜PDF 8 → 14 頁（+75%）｜單一作者重寫
+> **對照：** OKU 14 [CH8 Musculoskeletal Biomechanics and Biomaterials]({{< relref "/chapter_08.md" >}}) → OKU 15 **Ch.7**（同名）｜PDF 8 → 14 頁（+75%）｜單一作者重寫
 >
-> **來源說明：**掃描檔，本頁根據 OCR 文字整理。
+> **來源說明：** 掃描檔，本頁根據 OCR 文字整理。
 >
 > **閱讀方式：**🆕 新增；🔄 改變；✅ 一致；❌ OKU 15 不再涵蓋。
 >
-> 💡 **讀法建議：**OKU 15 這章篇幅變長，但寫成通論式，**很少有具體數值**。OKU 14 CH8 的彈性模數比較、腐蝕機轉、合金特性仍是材料題的主要考點，**請以 OKU 14 筆記為主，本頁當作補充**。
+> 💡 **讀法建議：** OKU 15 這章篇幅變長，但寫成通論式，**很少有具體數值**。OKU 14 CH8 的彈性模數比較、腐蝕機轉、合金特性仍是材料題的主要考點，**請以 OKU 14 筆記為主，本頁當作補充**。
 
 ## 0. 考點變更總表
 
@@ -116,7 +116,7 @@ summary: "篇幅 8 → 14 頁，單一作者重寫。寫法改成通論式、數
 | **鈦與鈦合金** | **永久植入物**：關節置換、脊椎植入物 | 生物相容性佳（**穩定的氧化層**可防腐蝕並促進細胞附著）、抗疲勞、抗腐蝕、**強度重量比高**、表面可改質以促進 osseointegration | **Notch sensitivity**：表面瑕疵會明顯降低疲勞強度，裂縫由此產生；**硬度低於 CoCr**，用在承重關節面會磨損並產生 osteolysis；較貴 |
 | **CoCr 合金** | **關節置換的承重面**、脊椎 rod、骨折固定 | **耐磨、強度高**、抗腐蝕 | **金屬離子釋出**（Co、Cr）造成發炎、**metallosis**、過敏；**模數高，造成 stress shielding** |
 
-> **骨板比較題：**不鏽鋼骨板主要的失效機轉是長期腐蝕，加上 notch sensitivity 造成應力集中與微裂縫；鈦骨板較不易腐蝕，失效主要來自 **notch sensitivity 造成的應力集中**。
+> **骨板比較題：** 不鏽鋼骨板主要的失效機轉是長期腐蝕，加上 notch sensitivity 造成應力集中與微裂縫；鈦骨板較不易腐蝕，失效主要來自 **notch sensitivity 造成的應力集中**。
 
 ### 5.3 陶瓷 🔄
 - 優點：**硬度高、耐磨、低摩擦、抗化學腐蝕**、生物相容性好。

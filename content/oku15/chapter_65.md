@@ -8,13 +8,13 @@ weight: 65
 summary: "OKU 15 新章（作者 Hardacker、Nassar、Diebo、Daniels、Gum）。OKU 14 的 ASD 內容散在 CH54（PT、SVA、PI-LL 參數）與 CH55（MIS in ASD），OKU 15 獨立成章。重點：PI（1992、S1 終板中點到股骨頭軸線與終板垂線夾角）、SVA >4 cm 預後差、稱 malalignment 而非 balance、LL = PI＋9°、PI-LL >10° 預後差、年齡校正目標（老人可容忍較多前移與 retroversion、降低 PJK）、GAP score 預測機械併發症；椎間盤為前凸主要貢獻、L4–S1 約 62%、L4–S1 與 PI 無關而 L1–L4 與 PI 正相關、2024 依六個 PI 分類的節段前凸目標、過矯 → PJF、矯正不足 → 植入物失敗翻修；PJK 最高 48%、PJF 13%、PJK 再入院 $66,713（多 63%）、Glattes PJA ≥10°、與 SRS-24 無關、20° 敏感度低、Bridwell、2023 UIV−1 到 UIV+2 角度 −28° 與變化 −22°、2 年存活 74.7% vs 84.4% vs 77.4%；UIV SPTi（>15° 機械併發症多、目標 UIV SVA <50 mm 與 SPTi <20°）；landing zone listhesis（PJK 32.9% vs 20.5%）、SPTi >15°（再手術 37.5% vs 14.2%）、兩者皆有 PJK 45%；預防：骨健康、肌少症、UIV 與 UIV+1 骨水泥（兩節都打可能傷椎間盤營養）、hooks、tether（PJF 3% vs 25%、tether＋cross-link 17.9% vs 34.4%）、對位比 tether 更重要；上胸 vs 下胸 UIV（TK 大、Cobb 大、三柱截骨 → 上胸；SVA 改善較好、PJK 較少，再手術與 PROM 無差）；髖膝 OA 代償；胸椎 rod 彎度不足 → PJK；caudal lordosis 矯正較好、L4 以上 >2 節 LLIF 慎用；數位規劃（Cobb 99.33° → 34.17°、kyphosis 110° → 42°、97% 與 94%；3D 導板 90.45% vs 80.35%、神經缺損 5.0% vs 35.0%）、patient-specific rods PJF 5% vs 35%、AI rod 斷 2.2% vs 14.9%；導航 breach 2% vs 23%、robot 小 pedicle 84.3% vs 62.7%。"
 ---
 
-> **對照：**OKU 14 無獨立章節（ASD 參數見 [CH54 §2.5]({{< relref "/chapter_54.md" >}})、MIS 於 ASD 見 [CH55]({{< relref "/chapter_55.md" >}})）→ OKU 15 **Ch.65**（🆕 新章；作者 Kyle D. Hardacker、Joseph E. Nassar、Bassel G. Diebo、Alan H. Daniels、Jeffrey L. Gum）｜PDF 14 頁
+> **對照：** OKU 14 無獨立章節（ASD 參數見 [CH54 §2.5]({{< relref "/chapter_54.md" >}})、MIS 於 ASD 見 [CH55]({{< relref "/chapter_55.md" >}})）→ OKU 15 **Ch.65**（🆕 新章；作者 Kyle D. Hardacker、Joseph E. Nassar、Bassel G. Diebo、Alan H. Daniels、Jeffrey L. Gum）｜PDF 14 頁
 >
-> **來源說明：**掃描檔，本頁根據 OCR 文字整理。
+> **來源說明：** 掃描檔，本頁根據 OCR 文字整理。
 >
-> **閱讀方式：**本章為全新章節，以 high-yield 考點整理呈現；與 OKU 14 重疊處以 ✅／🔄 標示。
+> **閱讀方式：** 本章為全新章節，以 high-yield 考點整理呈現；與 OKU 14 重疊處以 ✅／🔄 標示。
 >
-> 💡 **讀法建議：**整章圍繞三件事：**① 對位目標（global → regional → segmental）、② PJK／PJF 的定義、預測與預防、③ 數位規劃與輔助技術**。必背：**LL = PI＋9°、PI-LL >10°、SVA >4 cm、L4–S1 佔 LL 約 62%、PJK 48%／PJF 13%、Glattes ≥10°、UIV SPTi >15°、UIV SVA <50 mm 與 SPTi <20°、landing zone listhesis 32.9% vs 20.5%、tether PJF 3% vs 25%**。⚠️ OKU 14 CH54 曾寫 ODI >40 相關門檻為 **PT >22°、SVA >47 mm、PI-LL >11°**；OKU 15 本章用 **SVA >4 cm、PI-LL >10°**。
+> 💡 **讀法建議：** 整章圍繞三件事：**① 對位目標（global → regional → segmental）、② PJK／PJF 的定義、預測與預防、③ 數位規劃與輔助技術**。必背：**LL = PI＋9°、PI-LL >10°、SVA >4 cm、L4–S1 佔 LL 約 62%、PJK 48%／PJF 13%、Glattes ≥10°、UIV SPTi >15°、UIV SVA <50 mm 與 SPTi <20°、landing zone listhesis 32.9% vs 20.5%、tether PJF 3% vs 25%**。⚠️ OKU 14 CH54 曾寫 ODI >40 相關門檻為 **PT >22°、SVA >47 mm、PI-LL >11°**；OKU 15 本章用 **SVA >4 cm、PI-LL >10°**。
 
 ## 0. High-yield 速覽
 

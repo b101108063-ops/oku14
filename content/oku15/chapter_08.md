@@ -8,9 +8,9 @@ weight: 8
 summary: "篇幅 14 → 16 頁，作者重寫，從「基本原理與檢查選擇」改成「近年新技術總覽」。新增 UHF MRI（7T 於 2017 年經 FDA 核准）、UTE、MR neurography、MR elastography、whole-body MRI（myeloma）、DWI／DTI、chemical shift、DCE-MRI、dual-energy CT、weight-bearing CT、cone beam CT、photon-counting CT、PET-MRI、超音波新技術、radiomics 與 synthetic imaging。OKU 14 的各檢查適應症、輻射安全、MRI 序列判讀、MARS、臨床影像流程都不再涵蓋。"
 ---
 
-> **對照：**OKU 14 [CH9 Musculoskeletal Imaging Principles]({{< relref "/chapter_09.md" >}}) → OKU 15 **Ch.8**（同名）｜PDF 14 → 16 頁｜作者群全新
+> **對照：** OKU 14 [CH9 Musculoskeletal Imaging Principles]({{< relref "/chapter_09.md" >}}) → OKU 15 **Ch.8**（同名）｜PDF 14 → 16 頁｜作者群全新
 >
-> **來源說明：**掃描檔，本頁根據 OCR 文字整理。
+> **來源說明：** 掃描檔，本頁根據 OCR 文字整理。
 >
 > **閱讀方式：**🆕 新增；🔄 改變；✅ 一致；❌ OKU 15 不再涵蓋。
 >
@@ -34,8 +34,8 @@ summary: "篇幅 14 → 16 頁，作者重寫，從「基本原理與檢查選�
 ## 1. MRI 新技術 🆕
 
 ### 1.1 磁場強度
-- **3T（2000 年代初期）**相比 1.5T：掃描效率更高、影像品質更好、看得到更細的結構，並能支援 quantitative MRI、neurography、不打顯影劑的軟骨影像。
-- **UHF（ultra-high field）：5T、7T、9.4T。**SNR 與 CNR 更高，解析度更好、掃描時間更短。**7T 在 2017 年經 FDA 核准臨床使用。**
+- **3T（2000 年代初期）** 相比 1.5T：掃描效率更高、影像品質更好、看得到更細的結構，並能支援 quantitative MRI、neurography、不打顯影劑的軟骨影像。
+- **UHF（ultra-high field）：5T、7T、9.4T。** SNR 與 CNR 更高，解析度更好、掃描時間更短。**7T 在 2017 年經 FDA 核准臨床使用。**
   - 骨科應用：**不打顯影劑的高解析關節軟骨影像與 mapping**（膝、髖、踝），早期軟骨或半月板病變，骨骼肌，以及骨折和骨鬆的**骨小樑微結構**。
   - 缺點：昂貴、不普及、法規限制、**磁場不均勻造成的假影**。
 - 磁場強度提升也讓影像從 **arthrogram 逐漸轉向不打顯影劑的影像**。
@@ -61,8 +61,8 @@ summary: "篇幅 14 → 16 頁，作者重寫，從「基本原理與檢查選�
 
 ### 1.3 Whole-body MRI 與 myeloma 🆕（指引題）
 - **NICE：疑似 myeloma 時建議做 whole-body MRI**；追蹤復發或惡化時，再合併 spine MRI 與 **FDG PET-CT**。
-- **Oxford CEBM：**支持用 whole-body MRI 為各類 myeloma 分期。
-- **British Society for Haematology：**支持用 whole-body MRI 追蹤治療反應。
+- **Oxford CEBM：** 支持用 whole-body MRI 為各類 myeloma 分期。
+- **British Society for Haematology：** 支持用 whole-body MRI 追蹤治療反應。
 - **MY-RADS（2019）**：統一 whole-body MRI 的掃描、判讀與報告方式。
 - 有無法取出的金屬植入物時，可以改用 **1.5T**。
 
@@ -95,7 +95,7 @@ summary: "篇幅 14 → 16 頁，作者重寫，從「基本原理與檢查選�
 | **Image fusion US** | 即時超音波疊合 CT、MRI 或 PET，**導引注射或切片** | 需要精確對位與先進軟硬體 |
 
 ## 4. AI 與影像 🆕
-- **自動判讀：**骨齡、骨病灶、植入物位置、關節置換的併發症。
+- **自動判讀：** 骨齡、骨病灶、植入物位置、關節置換的併發症。
 - 挑戰：各家掃描流程不一致、**overfitting**、可解釋性不足、難以整合到臨床流程。
 - **Radiomics：**用演算法從影像擷取**紋理、形狀、強度等量化特徵**，提供肉眼看不到的資訊。
   - 應用：**腫瘤特性**（良惡性、分級與亞型、治療反應）、**骨質與骨折風險**、**個人化影像**（依病人調整參數、輻射劑量與顯影劑）。

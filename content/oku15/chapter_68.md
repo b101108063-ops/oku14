@@ -8,13 +8,13 @@ weight: 68
 summary: "OKU 14 CH60 Pediatric Upper Extremity Disorders 改名為 Congenital Disorders of the Upper Limb（作者 Brown、Garcia、Russo；18 頁）。🆕 新增：發生率 3／1,000、胚胎（day 26 至 52、AER-FGF 近遠軸 → 橫向缺損、ZPA-Shh 橈尺軸 → 尺側缺損、Wnt 背腹軸）、OMT 分類（malformation、deformation、dysplasia、syndrome；malformation 最常）、病人中心照護與用語（limb difference）、照顧者重未來 vs 醫師重病因；各疾病：preaxial（Wassel IV 最常、Holt-Oram、Fanconi、Rubinstein-Taybi、12–24 個月、切橈側、保留副韌帶、Bilhaut-Cloquet、再手術率高）、postaxial（最常見多指、type A 骨性 → Ellis-van Creveld、type B 非裔多、AD、門診局麻切除取代結紮）、syndactyly（Timothy syndrome 長 QT、long-ring 最常、50% 雙側、男多、18–24 個月、背側皮瓣 2/3 近節、全層植皮、邊緣指 3–6 個月、分期 3–6 個月、Apert 直線）、amniotic band（近端 fenestration、數天內釋放、半圈分期 6–12 週、acrosyndactyly 3–6 個月）、symbrachydactyly（中胚層缺、外胚層保留 nubbins、Poland、Foucher、拇指＋post、趾移植）、cleft（V 型、遺傳、橫向掌骨早切、Snow-Littler、Manske-Halikis、Ogino）、macrodactyly（PIK3CA、Wilms 每 3 個月至 8 歲、PIK3CA 抑制劑、長到同性家長大小 → 骨骺阻斷、keloid）、camptodactyly（三型、Bouvier、>60° 才手術）、clinodactyly（>10°、delta phalanx、>30–40° 手術、<6 歲切 bracket）、trigger thumb（Notta node、30% 自癒、>30° 只有 2.5%、A1 釋放、橈側神經血管束）、trigger finger（JIA、MPS、Down、A1＋FDS 尺側束 ± A3、Brunner）、RLD（Bayne-Klug-James、Fanconi、TAR、Diamond-Blackfan、Holt-Oram、VACTERL 檢查表、pollicization IIIB–V、centralization）、Blauth＋Manske、ULD（1–7.4／100,000、80% 單側、93% 手受累、2024：20% 共病、8% 心臟 → 心臟評估、modified Bayne 0–V、anlage 切除）、RUS（20% 家族史、60–80% 雙側、>60° 旋前才截骨）、先天橈骨頭脫位（後 65%、前 18%、外 17%、凸頭、切除）、Madelung（Vickers ligament、女 4 倍、Leri-Weill、physiolysis）、BPBI（0.9／1,000、半數無危險因子、Narakas 1 約 80% 恢復、Narakas 2 約 60%、Horner、每月評估、6 個月無抗重力屈肘 → 神經轉移、全臂 3–6 個月手術、肩內旋攣縮與 GH dysplasia）、arthrogryposis（AMC vs distal、先處理肘：triceps 延長＋後囊釋放達 90°）。"
 ---
 
-> **對照：**OKU 14 [CH60 Pediatric Upper Extremity Disorders]({{< relref "/chapter_60.md" >}}) → OKU 15 **Ch.68 Congenital Disorders of the Upper Limb**（改名；作者 Chelsea R. Brown、Brittany N. Garcia、Stephanie A. Russo）｜PDF 18 頁
+> **對照：** OKU 14 [CH60 Pediatric Upper Extremity Disorders]({{< relref "/chapter_60.md" >}}) → OKU 15 **Ch.68 Congenital Disorders of the Upper Limb**（改名；作者 Chelsea R. Brown、Brittany N. Garcia、Stephanie A. Russo）｜PDF 18 頁
 >
-> **來源說明：**掃描檔，本頁根據 OCR 文字整理。
+> **來源說明：** 掃描檔，本頁根據 OCR 文字整理。
 >
 > **閱讀方式：**🆕 新增；🔄 改變；✅ 一致；❌ OKU 15 不再涵蓋。
 >
-> 💡 **讀法建議：**OKU 15 以 **OMT 分類＋胚胎三軸**為骨架，**疾病項目大幅增加**（amniotic band、symbrachydactyly、macrodactyly、trigger finger、先天橈骨頭脫位、Madelung、arthrogryposis 都獨立成段）。分類表（Bayne-Klug、Blauth、Foucher、Manske-Halikis、Ogino、modified Bayne for ULD、Narakas）多直接沿用 OKU 14。必背新數字：**3／1,000、day 26–52、Wassel IV、syndactyly 50% 雙側與 18–24 個月、邊緣指 3–6 個月、trigger thumb 30% 自癒 vs >30° 2.5%、camptodactyly >60°、clinodactyly >10° 與 <6 歲、ULD 20% 共病（8% 心臟）、RUS >60°、橈骨頭脫位 65／18／17、BPBI 0.9／1,000、Narakas 1 約 80%／2 約 60%、6 個月**。⚠️ OKU 14 寫 BPBI「3 個月探查、等到 6 個月」；OKU 15 寫「**6 個月無抗重力屈肘 → 神經轉移；全臂 3–6 個月手術**」。
+> 💡 **讀法建議：** OKU 15 以 **OMT 分類＋胚胎三軸**為骨架，**疾病項目大幅增加**（amniotic band、symbrachydactyly、macrodactyly、trigger finger、先天橈骨頭脫位、Madelung、arthrogryposis 都獨立成段）。分類表（Bayne-Klug、Blauth、Foucher、Manske-Halikis、Ogino、modified Bayne for ULD、Narakas）多直接沿用 OKU 14。必背新數字：**3／1,000、day 26–52、Wassel IV、syndactyly 50% 雙側與 18–24 個月、邊緣指 3–6 個月、trigger thumb 30% 自癒 vs >30° 2.5%、camptodactyly >60°、clinodactyly >10° 與 <6 歲、ULD 20% 共病（8% 心臟）、RUS >60°、橈骨頭脫位 65／18／17、BPBI 0.9／1,000、Narakas 1 約 80%／2 約 60%、6 個月**。⚠️ OKU 14 寫 BPBI「3 個月探查、等到 6 個月」；OKU 15 寫「**6 個月無抗重力屈肘 → 神經轉移；全臂 3–6 個月手術**」。
 
 ## 0. 考點變更總表
 

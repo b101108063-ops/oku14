@@ -8,9 +8,9 @@ weight: 74
 summary: "OKU 14 CH66 改寫（作者 Montgomery、Anari、Bauer、Henstenburg；14 頁）。AIS（≥10°、3% 輕度、>20° 0.3–0.5%、USPSTF 證據不足但 SRS 與 AAP 建議篩檢、30% 家族史、女多、右胸、成熟時 <30° 少進展、45–50° 成人仍進展、>50° 功能與死亡率與一般人相近、排除性診斷、Sanders、Risser、collagen X 生物標記、低劑量影像 34 倍、左胸曲線與神經 → MRI、<50° 保守、brace 20–25° 至 45°、12.9 小時／日 90% 成功、全時 18 小時、每 3 人 brace 避免 1 人手術、>50° PSF、VBT 30–65°、tether 斷 36–57%、翻修 12–41%）；EOS（<10 歲、C-EOS 四要素、TIS、胸椎高度 18 cm、<3 歲早死、138 例 EDF 可治癒、<18 個月開始更易 <15°、FDA <3 歲累積麻醉 >3 小時、EDF 優於 TLSO、EOSQ 石膏期下降、TGR 非計畫手術 42%、2012 MCGR 首選但 end-cap 分離與 metallosis、law of diminishing returns、有人主張回到早期融合、Shilla、VBT）；🆕 神經肌肉側彎（GMFCS IV–V、C 型＋骨盆傾斜、brace 無效、30–40% 併發症 → 延後至可融合、中位 87°、65% >70°、>90° 併發症增、<11 歲單次融合共識、T2–骨盆、S2AI、NIS 肺 30% 整體 40%、1 年 46%、10 年 22% 再手術、SSI 5–20%、HRQOL 2 與 5 年改善、死亡率較低）；Scheuermann（≥3 節 ≥5°、<100° 不影響肺、46 年平均只進展 14°、brace 可重塑、<80° 通常不手術、術前 MRI、posterior-only 2022、上至 T2、PJK 24%、矯正勿 >50%、對 PI、14% 再手術）；先天後凸（前方形成失敗進展快、脊髓病或截癱）；spondylolysis（5%、L5–S1 isthmic、Phalen-Dickson、斜位不增敏感、80% 保守回活動、高級別手術）；🆕 椎間盤突出（腰最常、end plate avulsion、ESI、馬尾 → 緊急）；外傷（dentocentral synchondrosis 6 歲融合、<8–10 歲水平小面、頭身比 → 背板墊高或挖洞、死亡率 16–18%、<2 歲 NAT 38%、30° 屈伸片、跨橫突孔 → 血管攝影、非連續骨折 → 全脊椎、BDI <12–12.5 mm、Powers 1、C1-2／C2-3 棘突比 >2.5、LMD >7 mm 或單側 >5 mm、ADI <8 歲 >5 mm 其他 >3 mm、10 mm 翼狀韌帶、dens 前移 halo、SLIC >4、pseudosubluxation 1 mm、TLICS >4、apophyseal ring、SCIWORA <8 歲 MRI 無訊號改變近完全恢復）。"
 ---
 
-> **對照：**OKU 14 [CH66 Pediatric Spine Disorders]({{< relref "/chapter_66.md" >}}) → OKU 15 **Ch.74 Pediatric Spine Disorders and Trauma**（作者 Blake K. Montgomery、Jason B. Anari、Jennifer M. Bauer、Jeffrey Henstenburg）｜PDF 14 頁
+> **對照：** OKU 14 [CH66 Pediatric Spine Disorders]({{< relref "/chapter_66.md" >}}) → OKU 15 **Ch.74 Pediatric Spine Disorders and Trauma**（作者 Blake K. Montgomery、Jason B. Anari、Jennifer M. Bauer、Jeffrey Henstenburg）｜PDF 14 頁
 >
-> **來源說明：**掃描檔，本頁根據 OCR 文字整理。
+> **來源說明：** 掃描檔，本頁根據 OCR 文字整理。
 >
 > **閱讀方式：**🆕 新增；🔄 改變；✅ 一致；❌ OKU 15 不再涵蓋。
 >

@@ -8,9 +8,9 @@ weight: 64
 summary: "OKU 14 CH26 Spinal Trauma（原屬 Trauma section）移到 OKU 15 Spine section 成為 Ch.64（作者 Drain、Spina；12 頁）。🆕 流行病學（美國 SCI 每年約 18,000、無神經缺損的脊柱損傷約為有缺損的兩倍）；ATLS ABCDE、神經性休克 MAP 85–90 mmHg、log-roll、Morel-Lavallée、直腸檢查、bulbocavernosus 48–72 小時恢復；CT 為篩檢首選（＋頸部 CTA）、MRI 要有目的（STIR、高能量胸腰傷 MRI 多找出 40%、改分型 24%、改處置 16%）、負重 X 光、急性期不建議屈伸片、NEXUS 與 Canadian C-spine；SCI 二次傷害、complete vs incomplete、ASIA A–E、T5 以上神經性休克（低血壓＋心搏過緩）、priapism；六種不完全症候群；上頸椎（Anderson-Montesano 枕髁、CCD 與 Harris rule of 12、避免硬頸圈、occiput–C2；C1 lateral mass spread >6.9 mm、cock-robin、前環水平裂與 CCD；ADI >4 mm；Anderson-D'Alonzo＋Eysel-Roosen／Grauer IIA–IIC 與各自治療；Effendi-Levine、atypical hangman 神經傷高）；下頸椎（Allen-Ferguson、AO A0–A4、B1–B3、C、F1–F4、F1 <40% 與 <1 cm、floating lateral mass 兩節融合、閉鎖復位 Gardner-Wells 5–10 lb、昏迷者先 MRI、同節終板骨折單節 ACDF 失敗高）；胸腰（Denis、TLICS、AO TL＋N＋M、B1 Chance、B3 長節段三上三下、TL junction T10–L2、低腰可不融合固定、強直脊椎保持 kyphosis 姿勢）；未來（經皮固定、短節段 BMI >30 OR 3.2、腦脊介面、硬膜外電刺激）。"
 ---
 
-> **對照：**OKU 14 [CH26 Spinal Trauma]({{< relref "/chapter_26.md" >}})（原 Trauma section）→ OKU 15 **Ch.64 Spine Trauma**（移至 Spine section；作者 Joseph Drain、Nicholas I. Spina）｜PDF 12 頁
+> **對照：** OKU 14 [CH26 Spinal Trauma]({{< relref "/chapter_26.md" >}})（原 Trauma section）→ OKU 15 **Ch.64 Spine Trauma**（移至 Spine section；作者 Joseph Drain、Nicholas I. Spina）｜PDF 12 頁
 >
-> **來源說明：**掃描檔，本頁根據 OCR 文字整理。
+> **來源說明：** 掃描檔，本頁根據 OCR 文字整理。
 >
 > **閱讀方式：**🆕 新增；🔄 改變；✅ 一致；❌ OKU 15 不再涵蓋。
 >
@@ -339,7 +339,7 @@ summary: "OKU 14 CH26 Spinal Trauma（原屬 Trauma section）移到 OKU 15 Spin
 - ❌ **立即不穩 vs 延遲不穩的形態學決策表**。
 - ❌ **前方單獨固定失敗率 13%（合併 facet 骨折）**；下頸段前後入路 2 年 HRQOL 無差、後路感染較高。
 - ❌ **Linhares 2021：>90% 脊椎醫師仍對急性胸腰骨折使用支具**。
-- ❌ **骨盆脊柱分離（spinopelvic dissociation）**的解剖、處置與固定減壓技巧。
+- ❌ **骨盆脊柱分離（spinopelvic dissociation）** 的解剖、處置與固定減壓技巧。
 
 ---
 

@@ -8,9 +8,9 @@ weight: 78
 summary: "OKU 14 CH70 改寫（作者 Arpey、Gibbs；10 頁）。範圍轉向評估、切片、分級、分子、分期與追蹤；❌ OKU 14 的化療與放療細節（EURAMOS MAPIE、Ewing 每 2 週 73% vs 65%、cisplatin 聽損 40–80%、放療後肉瘤 0.06%、術前 vs 術後放療傷口併發症 35% vs 17%、95% 保肢）不再列出。影像：X 光四問題（位置、病灶對骨、骨對病灶、基質）、physis 與年齡、骨骺 GCT vs chondroblastoma、骨幹 HEALED、幹骺多數病灶、>40 歲轉移、permeative vs geographic、Codman、骨樣基質 vs 軟骨點狀環狀、CT 看 nidus 與骨盆脊椎、MRI T1 看髓內範圍、gadolinium、🆕 疑轉移通常不需 MRI（RCC 例外）、bone scan 非特異且骨髓瘤冷、PET 非初始；軟組織：X 光鈣化（hemangioma phlebolith、synovial sarcoma、mesenchymal chondrosarcoma）、myositis ossificans 周邊 vs 骨外 OS 中央骨化、超音波首選表淺與追蹤、MRI 首選、>5 cm＋深＋侵犯 → 惡性、lipoma 可 MRI 診斷、纖維 T1 T2 皆暗、肉瘤 T1 低 T2 高強化水腫、PET 可挑切片目標與 NF1 MPNST 轉化。切片：良性不必切、由最終手術醫師做、縱切口、最直接路徑、避免神經血管與 internervous plane、引流同線、骨病灶切軟組織部分、骨開窗填骨水泥、FNA 只限小而表淺、core 保留結構、骨 core 在開刀房或 IR、open 金標準但用於 core 不足或 frozen 可同次手術。分級：FNCLCC（壞死、mitosis、分化）、傳統 OS 與 Ewing 一定高、parosteal 低。分子：FISH、PCR、表（Ewing t(11;22)、myxoid LPS t(12;16)、alveolar RMS t(2;13)、clear cell t(12;22)、synovial t(X;18)、EMC t(9;22)、ALT MDM2）、NGS、methylation profiling、liquid biopsy ctDNA、TRK 與 ALK inhibitor。分期：Enneking 良性 1–3、惡性 IA–III、AJCC 骨 8 cm、軟組織 5 cm 與 10 cm、RMS（部位、5 cm、clinical group I–IV、PAX/FOXO1）、MM R-ISS（albumin 3.5、β2M 3.5／5.5、LDH、del17p、t(4;14)、t(14;16)、t(14;20)）、restaging（OS 不縮但礦化增、Ewing 與 myxoid LPS 縮、放療形成 rind）；追蹤：高級別骨肉瘤 2 年每 3 個月、第 3 年每 4 個月、第 4–5 年每 6 個月；高級別軟組織 2–3 年每 3–6 個月、再 2 年每 6 個月、之後每年至 5–10 年；epithelioid、synovial、angiosarcoma 淋巴結；myxoid LPS whole-body MRI。"
 ---
 
-> **對照：**OKU 14 [CH70 Evaluation and Management of Musculoskeletal Tumors]({{< relref "/chapter_70.md" >}}) → OKU 15 **Ch.78**（章名相同；作者 Nicholas C. Arpey、C. Parker Gibbs Jr）｜PDF 10 頁
+> **對照：** OKU 14 [CH70 Evaluation and Management of Musculoskeletal Tumors]({{< relref "/chapter_70.md" >}}) → OKU 15 **Ch.78**（章名相同；作者 Nicholas C. Arpey、C. Parker Gibbs Jr）｜PDF 10 頁
 >
-> **來源說明：**掃描檔，本頁根據 OCR 文字整理。
+> **來源說明：** 掃描檔，本頁根據 OCR 文字整理。
 >
 > **閱讀方式：**🆕 新增；🔄 改變；✅ 一致；❌ OKU 15 不再涵蓋。
 >

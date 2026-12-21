@@ -8,9 +8,9 @@ weight: 46
 summary: "OKU 14 CH42 的改寫版（作者 Baynard、Martin）。🆕 病因（OA、創傷後、骨壞死、發炎、dysplasia）；OA 表現（鼠蹊痛放射到膝、屈曲攣縮 → 不明膝痛要想到髖）、Tönnis 0–3、PT 對髖 OA 效果較差；🆕 創傷後（關節面不平整 → OA、老人急性 THA 或 ORIF＋THA、低能量與骨鬆女性較差）；🆕 骨壞死（Steinberg、Ficat-Arlet、core decompression、近端股骨截骨、血管化腓骨）；🆕 發炎（2022 ACR／AAHKS 用藥指引）；最佳化（BMI >40、抽菸、HbA1c >8%、CKD、albumin <3.5、鼻腔 S aureus → 全面去菌落具成本效益）；🔄 入路（anterior vs posterior 無確定優劣、早期 DAA 較好、1 年無差）；🔄 磨耗面（HXLPE、gamma 照射自由基、melting vs annealing、annealed 氧化較高但磨耗不變、ceramic-on-PE 為標準、DM 背側磨耗與 IPD、MoM ALTR、trunnionosis Co:Cr 2:1、CoC 最佳磨耗但碎裂、stripe wear、squeaking）；🔄 固定（骨水泥股骨用於老人、髖臼極少骨水泥、無骨水泥骨折與翻修較多、骨水泥股骨降低 periprosthetic fracture）；門診 THA 與機器人（精準但未證實長期較好）；PJI（S aureus、S epidermidis、切皮前 30 分鐘抗生素、延長口服抗生素、急性 3–6 週 vs 慢性 >6 週、2018 ICM 標準表、兩階段 vs 一階段 vs DAIR）；不穩（大頭、40°／15° 改為個人化、Hip-Spine 1A–2B、DM 降低腰椎融合者脫位）；LLD（訴訟常見、>6 個月才處理、鞋墊、術中影像）；periprosthetic fracture（Vancouver 表、AG 移位 >2.5 cm 考慮 ORIF、modular fluted tapered 10 年翻修 10%）。刪除 OKU 14 的 Hb >10、門診 CMS 2020、OARA、DAA 8.5% vs 3.1%、bearing 使用率、DM 4.5%／71%、>75 歲骨水泥、PJI 1.44%、WBC 3,966、vancomycin 粉末、VIP、金屬離子 1.0 ng/mL 等。"
 ---
 
-> **對照：**OKU 14 [CH42 End-Stage Hip Degeneration and Hip Reconstruction]({{< relref "/chapter_42.md" >}}) → OKU 15 **Ch.46**（章名相同；頁數 14 → 12；作者 Taurean G. Baynard, J. Ryan Martin）｜PDF 12 頁
+> **對照：** OKU 14 [CH42 End-Stage Hip Degeneration and Hip Reconstruction]({{< relref "/chapter_42.md" >}}) → OKU 15 **Ch.46**（章名相同；頁數 14 → 12；作者 Taurean G. Baynard, J. Ryan Martin）｜PDF 12 頁
 >
-> **來源說明：**掃描檔，本頁根據 OCR 文字整理。
+> **來源說明：** 掃描檔，本頁根據 OCR 文字整理。
 >
 > **閱讀方式：**🆕 新增；🔄 改變；✅ 一致；❌ OKU 15 不再涵蓋。
 >

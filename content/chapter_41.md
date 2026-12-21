@@ -57,7 +57,7 @@ summary: "本章整理髖關節周圍肌肉、神經血管與軟組織疾病，�
 | **旋轉深蹲 (Rotational squats)** | 第五高 | 轉向功能性動作訓練 |
 | **相撲深蹲 (Sumo squats)** | **最低** (Least activation) | 基礎肌力建立階段使用 |
 
-> **Danger zone**：當內收肌拉傷發生時，結合熱敷、運動治療、按摩與循序漸進跑步計劃的**多模態復健計劃（multimodal program）**顯著優於單純運動治療；若保守治療超過 <span style="color:#f87171">6 個月</span> 仍無效，方考慮內收肌切斷術（tenotomy/release）。
+> **Danger zone**：當內收肌拉傷發生時，結合熱敷、運動治療、按摩與循序漸進跑步計劃的**多模態復健計劃（multimodal program）** 顯著優於單純運動治療；若保守治療超過 <span style="color:#f87171">6 個月</span> 仍無效，方考慮內收肌切斷術（tenotomy/release）。
 
 ### 1.4 髖屈肌問題：內彈響髖與腸腰肌腱炎/滑囊炎 (Internal Snapping Hip & Iliopsoas Pathology)
 
@@ -209,7 +209,7 @@ summary: "本章整理髖關節周圍肌肉、神經血管與軟組織疾病，�
 
 ### 5.1 心理健康（情緒障礙與疼痛災難化）與髖關節預後之關聯
 
-骨科醫師在評估外側髖痛與關節外軟組織病變時，必須評估患者的心理與情緒狀態。焦慮與憂鬱等行為健康障礙在一般美國成人中約為 <span style="color:#e2e8f0">19%</span>，但在**髖關節關節炎前病變（prearthritic hip disorders）**患者中高達 <span style="color:#f87171">50%</span>。
+骨科醫師在評估外側髖痛與關節外軟組織病變時，必須評估患者的心理與情緒狀態。焦慮與憂鬱等行為健康障礙在一般美國成人中約為 <span style="color:#e2e8f0">19%</span>，但在**髖關節關節炎前病變（prearthritic hip disorders）** 患者中高達 <span style="color:#f87171">50%</span>。
 
 - **性別差異**：接受髖關節鏡手術的女性患者合併憂鬱或焦慮的比例顯著高於男性（<span style="color:#f87171">56% vs. 46%</span>）。
 - **對手術預後的影響**：伴有心理障礙的患者在髖關節鏡術後獲得良好療效的 **OR 為 0.74**，且術後患者自我報告結果分數（PROMs）平均低 <span style="color:#f87171">20 分</span>。

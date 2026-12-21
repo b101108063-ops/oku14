@@ -8,13 +8,13 @@ weight: 14
 summary: "PDF 12 → 8 頁。篇幅縮短（8 頁），從「electrospinning 物理與 3D/4D/5D 列印」轉為「MSC＋三大生長因子＋四類 scaffold 材料＋三種製程＋各組織應用」的入門架構。"
 ---
 
-> **對照：**OKU 14 [CH13 Biomaterials and Implants]({{< relref "/chapter_13.md" >}}) → OKU 15 **Ch.14**｜PDF 12 → 8 頁｜作者：Gregory R. Roytman, Johannes M. Sieberer, Steven M. Tommasini, Daniel H. Wiznia（作者群全換）
+> **對照：** OKU 14 [CH13 Biomaterials and Implants]({{< relref "/chapter_13.md" >}}) → OKU 15 **Ch.14**｜PDF 12 → 8 頁｜作者：Gregory R. Roytman, Johannes M. Sieberer, Steven M. Tommasini, Daniel H. Wiznia（作者群全換）
 >
-> **來源說明：**掃描檔，本頁根據 OCR 文字整理。
+> **來源說明：** 掃描檔，本頁根據 OCR 文字整理。
 >
 > **閱讀方式：**🆕 新增；🔄 改變；✅ 一致；❌ OKU 15 不再涵蓋。
 >
-> 💡 **本版定位：**篇幅縮短（8 頁），從「electrospinning 物理與 3D/4D/5D 列印」轉為「**MSC＋三大生長因子＋四類 scaffold 材料＋三種製程＋各組織應用**」的入門架構。
+> 💡 **本版定位：** 篇幅縮短（8 頁），從「electrospinning 物理與 3D/4D/5D 列印」轉為「**MSC＋三大生長因子＋四類 scaffold 材料＋三種製程＋各組織應用**」的入門架構。
 
 ---
 

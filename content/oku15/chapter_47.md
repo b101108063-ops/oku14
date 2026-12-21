@@ -8,9 +8,9 @@ weight: 47
 summary: "OKU 14 CH43（含 MPFL 與髕股不穩）改寫為 OKU 15 Ch.47（作者 Kaplan），髕股不穩獨立成 🆕 Ch.51。本章強化解剖與手術技術：ACL 兩束（bifurcate ridge、resident ridge、AM 較垂直抗前移 → Lachman、PL 較水平抗旋轉 → pivot shift）；PCL（AL／PM 以 medial arch point 分、champagne glass drop-off、90° posterior drawer）；PLC 三靜態＋三動態、dial test 30° vs 90°；PMC（sMCL 6 cm 與 1 cm、POL 伸直時最重要、AMRI）；影像（Segond、tibial spine 卡入物：內側半月板前角 > intermeniscal > 外側前角、冠狀對位與 PTS → HTO／DFO／前方閉合楔形 slope-reducing osteotomy、翻修 CT 一或二階段、MRI bone bruise、Pellegrini-Stieda、近端 MCL 較常且較易癒合、Stener lesion、LCL 用 axial 追蹤、peroneal nerve sagittal、stress views）；ACL 處置（保守、內側後角為次要穩定 vs 急性外側半月板撕裂、repair＋internal brace、BEAR FDA 試驗、transtibial 垂直隧道、double-bundle 失寵、獨立鑽孔 AM portal = retrodrill、隧道越後越好、脛骨定位 10 mm／9 mm、<34–40 歲 autograft 優於 allograft、hamstring 失敗較高、BTB 6 vs 12 週與 aperture fixation、quad 取代 hamstring、LET 與 STABILITY）；PCL（保守為主、dashboard、未處理 → PF 與內側 OA、DB 可能分數較好、Achilles allograft、killer turn、inlay = transtibial）；MCL（hinged brace 6 週、ACL＋MCL 先保守 3–6 週、重建可能較可靠、Achilles allograft 1 cm 與 6 cm、AMRI 加 POL）；PLC（repair 失敗高、Larson < Arciero < LaPrade）。"
 ---
 
-> **對照：**OKU 14 [CH43 Ligament Injuries of the Knee]({{< relref "/chapter_43.md" >}}) → OKU 15 **Ch.47**（章名相同；作者 Daniel J. Kaplan）｜PDF 22 頁
+> **對照：** OKU 14 [CH43 Ligament Injuries of the Knee]({{< relref "/chapter_43.md" >}}) → OKU 15 **Ch.47**（章名相同；作者 Daniel J. Kaplan）｜PDF 22 頁
 >
-> **來源說明：**掃描檔，本頁根據 OCR 文字整理。
+> **來源說明：** 掃描檔，本頁根據 OCR 文字整理。
 >
 > **閱讀方式：**🆕 新增；🔄 改變；✅ 一致；❌ OKU 15 不再涵蓋。
 >

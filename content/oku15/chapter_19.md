@@ -8,13 +8,13 @@ weight: 19
 summary: "PDF 12 → 10 頁。從「病原依致病機轉分類＋抗生素療程矩陣」轉為「各部位 PJI（髖膝、肩、踝）的診斷與術式選擇＋NGS 分子診斷＋局部抗生素（骨水泥、calcium sulfate、vancomycin powder）證據」。"
 ---
 
-> **對照：**OKU 14 [CH18 Orthopaedic Infections and Microbiology]({{< relref "/chapter_18.md" >}}) → OKU 15 **Ch.19**｜PDF 12 → 10 頁｜作者：Irvin Oh, Ilda Molloy
+> **對照：** OKU 14 [CH18 Orthopaedic Infections and Microbiology]({{< relref "/chapter_18.md" >}}) → OKU 15 **Ch.19**｜PDF 12 → 10 頁｜作者：Irvin Oh, Ilda Molloy
 >
-> **來源說明：**掃描檔，本頁根據 OCR 文字整理。
+> **來源說明：** 掃描檔，本頁根據 OCR 文字整理。
 >
 > **閱讀方式：**🆕 新增；🔄 改變；✅ 一致；❌ OKU 15 不再涵蓋。
 >
-> 💡 **本版定位：**從「病原依致病機轉分類＋抗生素療程矩陣」轉為「**各部位 PJI（髖膝、肩、踝）的診斷與術式選擇**＋**NGS 分子診斷**＋**局部抗生素（骨水泥、calcium sulfate、vancomycin powder）證據**」。
+> 💡 **本版定位：** 從「病原依致病機轉分類＋抗生素療程矩陣」轉為「**各部位 PJI（髖膝、肩、踝）的診斷與術式選擇**＋**NGS 分子診斷**＋**局部抗生素（骨水泥、calcium sulfate、vancomycin powder）證據**」。
 
 ---
 

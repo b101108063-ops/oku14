@@ -8,9 +8,9 @@ weight: 59
 summary: "OKU 14 CH53 改寫（作者 Rajan、Rhee），10 → 16 頁。結構改為三大疾病：axial neck pain（keratan／chondroitin 比上升、atlantoaxial OA 常漏診、單純軸痛融合有爭議、2022 integrated vs plate 90 例都改善、122 例頸痛為主 ACDF 結果較差、CDR 對軸痛不優於 ACDF、severe facet 與不穩為 CDR 禁忌、C1–2 OA 後融合佳）；radiculopathy（paracentral 與孔狹窄同一根、54% 典型皮節、自然病程 70–90% 改善、牽引無強證據、前方優點、foraminotomy 需切 inferomedial facet 約 50%、FACET RCT 265 例：後方不劣、再手術 5% vs 3%、前 5 週頸痛較多；CDR vs ACDF 120 例 7 年無差、ASD 40% vs 43.9%；MoM 269 例 5 年無差；397 例兩節 4.2% vs 14.7%；599 例 17.3% vs 4.5%、21.0% vs 7.3%；18,614 例資料庫 foraminotomy 再手術 2.1% vs 0.6% vs 0.4%）；myelopathy（先天狹窄 <13 mm、漸進階梯式惡化、輕症才保守、1–2 節 ACDF、corpectomy 併發症多、多節 ACDF 假關節 40–50%、laminoplasty 在 kyphosis >13–15° 或節段 >5° 較差、OPLL 偏後方、C5 palsy 6 個月內多恢復、CSM-S RCT 163 例 1 年無差、前方併發症 48% vs 24%、吞嚥 41%、CDR vs ACDF 10 年 81.3% vs 66.3%、鄰節翻修 6.9% vs 11.7%）。刪除 OKU 14 的術後駝背 11–21%、53% 合併胸腰畸形、注射 <50% 成本效益、C2–C7 <7°。"
 ---
 
-> **對照：**OKU 14 [CH53 Cervical Degenerative Conditions]({{< relref "/chapter_53.md" >}}) → OKU 15 **Ch.59 Cervical Degenerative Diseases**（改名；作者 Prashant V. Rajan、John M. Rhee）｜PDF 16 頁
+> **對照：** OKU 14 [CH53 Cervical Degenerative Conditions]({{< relref "/chapter_53.md" >}}) → OKU 15 **Ch.59 Cervical Degenerative Diseases**（改名；作者 Prashant V. Rajan、John M. Rhee）｜PDF 16 頁
 >
-> **來源說明：**掃描檔，本頁根據 OCR 文字整理。
+> **來源說明：** 掃描檔，本頁根據 OCR 文字整理。
 >
 > **閱讀方式：**🆕 新增；🔄 改變；✅ 一致；❌ OKU 15 不再涵蓋。
 >
@@ -37,7 +37,7 @@ summary: "OKU 14 CH53 改寫（作者 Rajan、Rhee），10 → 16 頁。結構�
 | 🆕 **併發症與 C5 palsy** | — | 🆕 **前方：dysphagia、dysphonia；後方：傷口、感染、切口頸痛；laminoplasty：前凸流失；以往與長期軸痛相關，但適當選擇（前凸保留、術前輕度軸痛）不增加**；laminectomy＋fusion：假關節、ROM 限制（尤其跨頸胸交界）；🆕 **C5 palsy：前後方皆可，機轉推測為脊髓後漂牽拉 C5 根或中頸分水嶺；deltoid 無力 ± 感覺；預後佳，多數 6 個月內恢復** | 🆕 |
 | 🆕 **CSM-S trial** | — | 🆕 **唯一 RCT：163 例 CSM、前方（多節 ACDF 或 corpectomy，63）vs 後方（laminoplasty 或 laminectomy＋fusion，100）；排除 segmental 或 global kyphosis >5°**；🆕 **1 年臨床無差**；🆕 **併發症前方 48% vs 後方 24%；術後吞嚥困難最常（41%）** | 🆕 |
 | 🆕 其他前 vs 後比較 | — | 🆕 136 例 5.6 年：前方 vs laminoplasty 恢復率無差；**kyphotic 對位恢復較差，尤其 laminoplasty**；🆕 **2022（46 例、1–2 節）：前凸時兩者相同；kyphotic 時 ACDF 神經恢復較好**；🆕 **80 對 PSM：無差；前方吞嚥較多、後方 C5 palsy 較多** | 🆕 |
-| 🆕 **CDR 於 myelopathy** | — | 🆕 **仍有爭議（融合穩定的理論好處）**；🆕 **一節 myelopathy＋radiculopathy：CDR 242 vs ACDF 221、10 年 → 整體成功 81.3% vs 66.3%、鄰節翻修 6.9% vs 11.7%**；🆕 105 例 2 年 CDR 較好；多節 CSM 的 Level I 證據仍缺；🆕 **hybrid（CDR 或 laminoplasty＋融合）**依各節穩定度區別處理，仍在爭議 | 🆕 |
+| 🆕 **CDR 於 myelopathy** | — | 🆕 **仍有爭議（融合穩定的理論好處）**；🆕 **一節 myelopathy＋radiculopathy：CDR 242 vs ACDF 221、10 年 → 整體成功 81.3% vs 66.3%、鄰節翻修 6.9% vs 11.7%**；🆕 105 例 2 年 CDR 較好；多節 CSM 的 Level I 證據仍缺；🆕 **hybrid（CDR 或 laminoplasty＋融合）** 依各節穩定度區別處理，仍在爭議 | 🆕 |
 
 ---
 

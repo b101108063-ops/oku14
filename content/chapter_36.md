@@ -68,7 +68,7 @@ Mayo 分類將腕骨不穩定性依解剖與運動學機制分為四大主要類
 Garcia-Elias 依據韌帶破裂程度、舟骨姿態、可復位性及關節軟骨退化狀況，將 SL 撕裂分為 7 個臨床階段：
 
 | 期別 (Stage) | 病理特徵與解剖狀態 | 腕骨對位狀態 | 建議治療選項 |
-|--------------|-----------------------------------|--------------|
+|---|---|---|---|
 | **Stage 1** | Partial SL rupture（部分撕裂，通常累及 palmar/membranous，保留 dorsal 段） | 正常無姿態畸形 | 經皮 K-wire 固定、關節鏡清創 + 電熱縮緊（electrothermal shrinkage）、關節鏡 capsulodesis |
 | **Stage 2** | Complete SL rupture, reparable（完全撕裂，韌帶可修復） | 動態不穩定（受力時 diastasis），無靜態姿態畸形 | 6 週內開放性韌帶修復（K-wire/螺釘/縫線錨釘補強）、關節鏡輔助閉合復位固定、關節鏡 capsulodesis |
 | **Stage 3** | Complete SL rupture, irreparable, normal alignment（完全撕裂，不可修復） | 姿態正常（無靜態折疊） | 背側關節囊固定術（Blatt、Mayo 或 Szabo capsulodesis）、DIC/DRC 腱條軟組織重建 |
@@ -84,7 +84,7 @@ Garcia-Elias 依據韌帶破裂程度、舟骨姿態、可復位性及關節軟�
 月三角骨韌帶（LT）損傷常因手掌著地受力伴隨腕關節伸展、尺偏與前臂旋前所致。
 
 | 臨床階段 / 病變狀態 | 影像與生物力學表現 | 典型處置方向 |
-|----------------------|-----------------------------------|
+|---|---|---|
 | **Acute LT Injury (無靜態不穩定)** | LT 間隙局限性壓痛，Regan ballottement 試驗（+），X 光對位正常 | 保守治療：短臂護木或石膏固定 <span style="color:#60a5fa">4–6 週</span> |
 | **Chronic LT Injury (無靜態不穩定)** | 持續尺側腕痛，關節鏡下見 2–3 級 LT 撕裂 | 關節鏡清創（arthroscopic débridement）+ 電熱縮緊、或經皮 K-wire 固定 |
 | **Chronic LT Dissociation (伴 VISI 姿態)** | 靜態 **VISI 姿態**（月骨掌屈，radiolunate angle > 15° flexion，SL angle < 30°） | LT 關節融合術（LT arthrodesis）或掌背側韌帶重腱術 |
@@ -94,7 +94,7 @@ Garcia-Elias 依據韌帶破裂程度、舟骨姿態、可復位性及關節軟�
 ### 2.3 非分離性與複合型不穩定（CIND / CIC / CIA）診斷矩陣
 
 | 分類名稱 | 病理亞型 | 臨床表徵與影像特徵 | 建議手術處置 |
-|----------|----------|-----------------------------------|
+|---|---|---|---|
 | **CIND** | **CIND-VISI**（最常見） | 多見於青年女性或關節過度鬆弛（hyperlaxity）者，腕關節尺偏時出現顯著**喀答聲（snapping/clunking）** | 保守物理治療為主；嚴重的可做 Midcarpal fusion（四角或 SC 融合）或背側關節囊重疊術 |
 | **CIND** | **CIND-DISI** | 常次發於外傷或背側韌帶弛緩，中腕關節滑脫 | 中腕關節融合術或腱重塑術 |
 | **CIC** | **Perilunate Dislocation** | 圍月骨脫位，Mayfield I–IV 期，月骨或腕骨結構嚴重錯位 | 緊急開放復位內固定（ORIF）+ 韌帶修復 |
@@ -132,7 +132,7 @@ Garcia-Elias 依據韌帶破裂程度、舟骨姿態、可復位性及關節軟�
 當 SL 韌帶不可直接修復（Stage 3–5）時，多種背側重建術式各有優缺點：
 
 | 重建術式名稱 | 手術步驟與解剖構造 | 臨床優勢與限制 |
-|--------------|-------------------------------------|
+|---|---|---|
 | **Blatt Capsulodesis** | 取近端基底之背側關節囊帶，固定於舟骨遠端背側脊，作為 checkrein 防止舟骨屈曲 | 歷史悠久，但會限制腕關節屈曲角度（平均喪失 <span style="color:#f87171">15°–20°</span> 屈曲），長期仍有 carpal collapse 風險 |
 | **Mayo Capsulodesis** | 切取 DIC 韌帶之三角骨附著端，轉移固定至月骨背側 | 比 Blatt 更接近解剖向量，減少舟骨旋轉畸形 |
 | **Szabo Capsulodesis** | 將 DIC 韌帶在舟骨背側脊的附著點向前推進至舟骨頸橈側 | 能有效提拉舟骨橈側 |

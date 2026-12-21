@@ -27,9 +27,9 @@ summary: "本章系統整理骨科常用影像檢查的原理、適應症與選�
 | <span style="color:#60a5fa">發炎性關節病</span> | 結合實驗室與臨床檢查診斷與追蹤 |
 | <span style="color:#60a5fa">軟組織鈣化</span> | 痛風、偽痛風、腫瘤性鈣化症、<span style="color:#22d3ee">骨化性肌炎</span>（Figure 4）、異位性骨化 |
 
-**創傷特別提醒**：便攜式 AP X 光（Figure 2）可同時顯示近端與遠端股骨、假體周圍骨折、髓內裝置斷裂與遠端鎖定螺絲、幹骺端骨折合併股骨頸骨折。若懷疑**節段不穩定（segment instability）**，可加拍**延伸片（extension films）**協助判斷。
+**創傷特別提醒**：便攜式 AP X 光（Figure 2）可同時顯示近端與遠端股骨、假體周圍骨折、髓內裝置斷裂與遠端鎖定螺絲、幹骺端骨折合併股骨頸骨折。若懷疑**節段不穩定（segment instability）**，可加拍**延伸片（extension films）** 協助判斷。
 
-**判讀重點**：X 光對**關節間隙、對位、骨贅（osteophyte）**與其他退變後遺征象非常準確；負重位影像是評估骨性關節炎與退變的**黃金標準**。腫瘤方面，**轉變區廣（wide zone of transition）**提示惡性或侵襲性，**界線清楚（well-marginated）**提示良性；<span style="color:#60a5fa">骨肉瘤</span>與<span style="color:#60a5fa">軟骨肉瘤</span>可由 X 光診斷，<span style="color:#60a5fa">內生軟骨瘤（enchondroma）</span>多為偶然發現但必須與惡性病變區分。
+**判讀重點**：X 光對**關節間隙、對位、骨贅（osteophyte）** 與其他退變後遺征象非常準確；負重位影像是評估骨性關節炎與退變的**黃金標準**。腫瘤方面，**轉變區廣（wide zone of transition）** 提示惡性或侵襲性，**界線清楚（well-marginated）** 提示良性；<span style="color:#60a5fa">骨肉瘤</span>與<span style="color:#60a5fa">軟骨肉瘤</span>可由 X 光診斷，<span style="color:#60a5fa">內生軟骨瘤（enchondroma）</span>多為偶然發現但必須與惡性病變區分。
 
 > **Pearl**：X 光看到的鈣化型態往往改變鑑別方向——「爆米花狀鈣化」提示軟骨來源，「骨化性肌炎」的**骨外成熟骨化**與骨肉瘤的骨膜反應不同。
 
@@ -37,7 +37,7 @@ summary: "本章系統整理骨科常用影像檢查的原理、適應症與選�
 
 <span style="color:#e2e8f0">Fluoroscopy</span>（透視）指**即時的 X 光影像**，讓臨床醫師在活體操作過程中同步取得影像資訊。
 
-- **評估不穩定骨折型態**：如 <span style="color:#22d3ee">髖臼</span>骨折術後以活體 X 光 **loading 髖關節**評估穩定性；或於踝骨折固定後**施壓遠端脛腓聯合（syndesmosis）**檢查韌帶複合體完整性。
+- **評估不穩定骨折型態**：如 <span style="color:#22d3ee">髖臼</span>骨折術後以活體 X 光 **loading 髖關節**評估穩定性；或於踝骨折固定後**施壓遠端脛腓聯合（syndesmosis）** 檢查韌帶複合體完整性。
 - **最常見的用途是術中導引**：脊椎與創傷手術的螺絲置入、骨折復位可即時回饋，使**微創與經皮手術**得以實現；亦用於**影像導引關節抽吸與注射**。
 
 ### 1.3 雙能 X 光吸收測量 (Dual-Energy X-ray Absorptiometry, DXA)
@@ -60,7 +60,7 @@ CT 以**旋轉的 X 光束**產生橫斷面影像：X 光管位於環形 gantry 
 
 > **Pearl**：傳統 CT 即便使用假影抑制技術，仍受金屬假影限制而降低影像品質；雙能 CT 的價值不只在「看得見」，更在於**辨識關節置換假體周圍的骨與軟組織病變**。
 
-**錐狀射束 CT（Cone-beam CT）**：使用**錐狀 X 光束與平面探測器**（相較傳統 CT 的扇形束與線狀探測器），X 光管與探測器繞病人旋轉，影像可重建於三個平面。優點為肢體**負重 CT**、高空間解析度、**劑量低於傳統 CT**；限制為軟組織評估能力有限、**視野（FOV）小**。適應症包括放射學隱匿性骨折、負重位骨性關節炎評估、慢性骨髓炎的**死骨（sequestrum）**評估。
+**錐狀射束 CT（Cone-beam CT）**：使用**錐狀 X 光束與平面探測器**（相較傳統 CT 的扇形束與線狀探測器），X 光管與探測器繞病人旋轉，影像可重建於三個平面。優點為肢體**負重 CT**、高空間解析度、**劑量低於傳統 CT**；限制為軟組織評估能力有限、**視野（FOV）小**。適應症包括放射學隱匿性骨折、負重位骨性關節炎評估、慢性骨髓炎的**死骨（sequestrum）** 評估。
 
 ### 1.5 磁振造影 (Magnetic Resonance Imaging, MRI)
 
@@ -106,7 +106,7 @@ MRI 掃描機以**強磁場**作用於目標組織的質子；質子與磁場對
 
 ### 2.2 骨科常用的四種序列
 
-骨科影像的主幹序列為 **T1 加權、T2 加權、質子密度（proton density）與梯度回波（gradient echo）**。**脂肪抑制（fat suppression）**是藉由射頻脈衝「關掉」序列中的明亮脂肪訊號。
+骨科影像的主幹序列為 **T1 加權、T2 加權、質子密度（proton density）與梯度回波（gradient echo）**。**脂肪抑制（fat suppression）** 是藉由射頻脈衝「關掉」序列中的明亮脂肪訊號。
 
 
 | 組織 | T1 | T2 | STIR | T1 FS + 對比劑 |
@@ -133,7 +133,7 @@ MRI 掃描機以**強磁場**作用於目標組織的質子；質子與磁場對
 | <span style="color:#60a5fa">T2 加權（流體序列）</span> | 液體與水腫呈**高訊號** | <span style="color:#22d3ee">水腫</span>、積液、病灶的整體評估 |
 | <span style="color:#60a5fa">T1 加權（軟組織序列）</span> | 脂肪（含骨髓脂肪）**明亮**；單純液體**暗** | 解剖構造；**對比劑 T1 + 脂肪抑制**用於評估各組織的**強化型態** |
 | <span style="color:#60a5fa">質子密度 (PD)</span> | 介於 T1 與 T2 之間，權重反映質子實際密度 | 關節檢查；<span style="color:#22d3ee">液體</span>與<span style="color:#22d3ee">軟骨</span>對比最佳 |
-| <span style="color:#60a5fa">梯度回波 (GRE)</span> | 以梯度磁場成像，對**磁場不均質高度敏感** | 偵測含**鈣化**或**血鐵質（hemosiderin）**的病灶，如<span style="color:#60a5fa">色素絨毛結節性滑膜炎 (PVNS)</span> |
+| <span style="color:#60a5fa">梯度回波 (GRE)</span> | 以梯度磁場成像，對**磁場不均質高度敏感** | 偵測含**鈣化**或**血鐵質（hemosiderin）** 的病灶，如<span style="color:#60a5fa">色素絨毛結節性滑膜炎 (PVNS)</span> |
 
 > **Pearl**：GRE 序列的「暗暈（dark blooming）」假影雖是雜訊，卻是**金屬、鈣化與血鐵質沉積的線索**——這是它最常被使用的理由。
 
@@ -170,7 +170,7 @@ MRI 掃描機以**強磁場**作用於目標組織的質子；質子與磁場對
 
 MRI 磁場強度以 **Tesla (T)** 為單位。技術進步使 **3T（而非 1.5T）** 的檢查更普遍，帶來**更好的影像解析度**與**更短的掃描時間**。針對嚴重**幽閉恐懼症（claustrophobia）**可提供**開放式 MRI**，但其解析度**顯著下降**
 
-**骨密度評估與骨質紋理分析**：DXA 仍是骨質疏鬆評估的主流，但以電腦輔助分析 X 光片的**骨紋理分析（bone texture analysis）**可評估骨小樑的質地與強度，準確度較佳並逐漸被接受。**定量 CT（quantitative CT）**則以 CT 技術達成相似目標，以更高的準確度決定骨結構與強度<sup>20,21</sup>。
+**骨密度評估與骨質紋理分析**：DXA 仍是骨質疏鬆評估的主流，但以電腦輔助分析 X 光片的**骨紋理分析（bone texture analysis）** 可評估骨小樑的質地與強度，準確度較佳並逐漸被接受。**定量 CT（quantitative CT）** 則以 CT 技術達成相似目標，以更高的準確度決定骨結構與強度<sup>20,21</sup>。
 
 ---
 
@@ -224,7 +224,7 @@ CT 亦可評估植入硬體，判斷**鬆動、骨溶解、骨長入與不癒合
 | <span style="color:#60a5fa">CT 導引針頭活檢</span> | 可取得多數解剖部位的組織，**可取代併發症較高的開放活檢** |
 | <span style="color:#60a5fa">CT 導引射頻燒灼 (RFA)</span> | **骨樣骨瘤的標準治療（standard of care）**<sup>17</sup>（Figure 6） |
 | <span style="color:#60a5fa">疼痛受器消融</span> | 脊椎或其他部位的疼痛受器消融<sup>18</sup> |
-| <span style="color:#60a5fa">微波消融與冷凍消融</span> | 適應症持續擴展；系統性回顧分析 36 篇研究報告**整體成功率 92%**，RFA 與冷凍消融**成功率無差異**，但**冷凍消融副作用較少**<sup>18</sup>；冷凍消融因**可見的冰球（ice ball）**利於安全地對準鄰近重要構造的病灶<sup>19</sup> |
+| <span style="color:#60a5fa">微波消融與冷凍消融</span> | 適應症持續擴展；系統性回顧分析 36 篇研究報告**整體成功率 92%**，RFA 與冷凍消融**成功率無差異**，但**冷凍消融副作用較少**<sup>18</sup>；冷凍消融因**可見的冰球（ice ball）** 利於安全地對準鄰近重要構造的病灶<sup>19</sup> |
 
 > **Danger zone**：**CT 對比劑禁忌**——對含碘對比劑**過敏**者不建議使用；接受對比劑增強 CT 前應**測量腎小球濾過率（GFR）**。**GFR 低於 30 mL/min** 者，必須仔細評估**風險與效益並與病人討論後**再決定是否施打靜脈對比劑。
 
@@ -235,7 +235,7 @@ CT 亦可評估植入硬體，判斷**鬆動、骨溶解、骨長入與不癒合
 | <span style="color:#60a5fa">PET-CT</span> | <span style="color:#fbbf24">轉移或多中心腫瘤</span>；捕捉一般 CT 可能漏掉的小轉移灶；腫瘤科用於淋巴瘤或小兒肉瘤的**治療反應**評估<sup>33</sup> | 昂貴、**游離輻射量可觀**、**敏感度極高但特異度差**，偽陽性多 |
 | <span style="color:#60a5fa">骨掃描（三階段）</span> | 骨轉移、壓力性骨折、發炎或感染（骨髓炎）<sup>34</sup> | **解析度較低**；良性病灶常偽陽性 |
 | <span style="color:#60a5fa">骨掃描—偽陽性陷阱</span> | <span style="color:#f87171">內生軟骨瘤（enchondroma）</span> **一定會顯影**，因此**不適合、也無助於**此診斷 | — |
-| <span style="color:#60a5fa">骨掃描—偽陰性陷阱</span> | <span style="color:#f87171">多發性骨髓瘤</span> 顯影**不可靠**<sup>35</sup> | 此時應以**骨系列 X 光（bone survey radiographs）**作為較合適的篩檢工具 |
+| <span style="color:#60a5fa">骨掃描—偽陰性陷阱</span> | <span style="color:#f87171">多發性骨髓瘤</span> 顯影**不可靠**<sup>35</sup> | 此時應以**骨系列 X 光（bone survey radiographs）** 作為較合適的篩檢工具 |
 
 **PET 數值的客觀化**：以 **Standard Uptake Value (SUV)** 單位量測，可將一次掃描與另一次掃描**客觀比較**。
 

@@ -8,13 +8,13 @@ weight: 29
 summary: "由 OKU 14 CH28 拆出的投擲肩＋不穩定章（作者 Marcaccio、Boduch、Lin）。投擲肩：GIRD 病理門檻 >20–25°（但 11–18° 已有受傷）、sleeper 與 cross-body stretch、後下關節囊放鬆；scapular dyskinesis；SLAP I–X、type VIII 最常見、保守完成者 RTP 72%、棒球選手 SLAP 修補 RTP 38%、職業投手同級 7%、tenodesis 投手 17%；internal impingement（posterior impingement sign 95%／100%、投手同級僅 10%）。不穩定：IGHL 各束功能表、circle method、critical GBL 從 25% 降到 13.5%（>20% 需骨性手術）、glenoid track 0.83D − d、distance to dislocation、near-track <8 mm、remplissage（ER 少 11°）、首次脫位手術 vs 保守復發約 10% vs 70%、四顆錨釘、ISIS 與 GTIMS、Latarjet 復發 0.8% 但併發症 30%、distal tibial allograft、criteria-based RTS（5% vs 22%）；後方不穩（後唇病變 64.9%、dynamic posterior instability test 94.4%／95%、RTP 同級 35–56%）；MDI。"
 ---
 
-> **對照：**OKU 14 [CH28 Rotator Cuff Disease, Calcific Tendinitis, Adhesive Capsulitis, Throwing Shoulder, and Instability]({{< relref "/chapter_28.md" >}}) → OKU 15 **Ch.29**（**拆分**：本章為投擲肩＋盂肱不穩定；cuff、鈣化、冰凍肩見 [Ch.28]({{< relref "/oku15/chapter_28.md" >}})）｜PDF 14 頁｜作者：Stephen E. Marcaccio, Abigail N. Boduch, Albert Lin
+> **對照：** OKU 14 [CH28 Rotator Cuff Disease, Calcific Tendinitis, Adhesive Capsulitis, Throwing Shoulder, and Instability]({{< relref "/chapter_28.md" >}}) → OKU 15 **Ch.29**（**拆分**：本章為投擲肩＋盂肱不穩定；cuff、鈣化、冰凍肩見 [Ch.28]({{< relref "/oku15/chapter_28.md" >}})）｜PDF 14 頁｜作者：Stephen E. Marcaccio, Abigail N. Boduch, Albert Lin
 >
-> **來源說明：**掃描檔，本頁根據 OCR 文字整理。
+> **來源說明：** 掃描檔，本頁根據 OCR 文字整理。
 >
 > **閱讀方式：**🆕 新增；🔄 改變；✅ 一致；❌ OKU 15 不再涵蓋。
 >
-> 💡 **讀法建議：**OKU 14 用一張決策樹（<14.5% Bankart、合併 off-track 加 remplissage、>15% Latarjet）帶過不穩定；OKU 15 **改用 glenoid track、distance to dislocation、near-track、GTIMS** 等量化概念，並把 **critical GBL 降到 13.5%（subcritical）、>20% 才是明確骨性手術門檻**。投擲肩部分新增 **SLAP I–X**、internal impingement 與「**職業投手預後很差**」的一系列數字。
+> 💡 **讀法建議：** OKU 14 用一張決策樹（<14.5% Bankart、合併 off-track 加 remplissage、>15% Latarjet）帶過不穩定；OKU 15 **改用 glenoid track、distance to dislocation、near-track、GTIMS** 等量化概念，並把 **critical GBL 降到 13.5%（subcritical）、>20% 才是明確骨性手術門檻**。投擲肩部分新增 **SLAP I–X**、internal impingement 與「**職業投手預後很差**」的一系列數字。
 
 ## 0. 考點變更總表
 

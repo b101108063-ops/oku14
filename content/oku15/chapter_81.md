@@ -8,9 +8,9 @@ weight: 81
 summary: "OKU 14 CH73 改寫（作者 Hess、Peabody；18 頁）。流行病學（2024 美國 >200 萬新癌、終生男 1/2 女 1/3、骨為肺肝後第三、BLT with a Kosher Pickle、乳癌 >30 萬、攝護腺 <30 萬、2030 近 20 萬轉移攝護腺 89% 骨、ICI 與標靶改善 NSCLC 與 RCC）；評估（肺腎常以骨病灶首發、多伴內臟、軸骨多、溶骨 vs 成骨（攝護腺、膀胱）vs 混合、>40 歲未知病灶：轉移 > MM > lymphoma、原發骨：chondrosarcoma、DLBCL、UPS、plasmacytoma、病理骨折轉移比原發肉瘤多約 500 倍、標準流程 85% 找到原發 vs 單靠切片 65% 找不到、CT CAP、bone scan、MM 冷 → skeletal survey、FDG PET-CT、情境：已知癌但無轉移 → 走流程、已知內臟轉移新單發骨病灶 → 切片、已知骨轉移多病灶 → 不必切、frozen 慎用、等病理時有限固定或 brace）；機轉（RANK-RANKL、乳 PTHrP-TGF-β 惡性循環、肺 PTHrP、腎與甲狀腺 VEGF 血管多 → 術前栓塞、攝護腺 endothelin-1 成骨）；疾病（乳 5% 初診轉移、ER＋偏骨、HER2 trastuzumab；NSCLC 2024 573 人 ICI 42.4% 骨轉移、骨病灶反應差；甲狀腺 follicular 較常、RAI；RCC 1/3 初診轉移、20–40% 2 年內、冷凍 43 人 13 年局部控制 100%、單發完整切除改善存活、VEGF TKI 與 ICI；攝護腺 ADT、radium-223 2013、SRE 定義、PSA 倍增 <6 個月；MM 與 lymphoma 放療化療敏感、ASCT；melanoma 11–17%、2024 481 人 1 年半數 SRE、1/3 骨折）；預後（內臟或腦轉移、肺結腸膀胱、sarcopenia、SORG ML 隨時間下降、<4–6 週非手術、6 週–6 個月 IM nail 或 hemi、>6 個月耐久重建）；骨折預測（預防固定優於骨折後、Mirels ≥9、不含原發、MM 修正、MRI 無證據）；oligometastatic 3–5、synchronous vs metachronous ≥3 個月、MSTS RCT；非手術（Sarmiento、運動、BMA：bisphosphonate vs denosumab、ONJ、AFF、每 12 週可行、denosumab 低血鈣、停藥反彈、腎安全、延後 SRE 與存活較佳、RCC 與 medullary thyroid、AFF 應力反應預防固定；放療 4–8 週、單次 vs 分次（分次骨折少）、SBRT RCC 寡轉移首選、術後全骨放療；經皮 RFA、MWA、HIFU、冷凍、栓塞、electrochemotherapy、vertebroplasty）；手術（三類、RCC 甲狀腺 MM 術前栓塞 48–72 小時內手術、切除：單發、寡轉移、RCC；上肢 20%、肱骨第二常見、reverse TSA、intercalary 失敗；股骨頸 arthroplasty、轉子周 CMN、PFR、遠端股骨刮除骨水泥、不必全股骨保護、retrograde、短 CMN、2022 nail 不增加肺轉移；骨盆 photodynamic nail、經皮螺釘消融骨水泥、Harrington、pedestal cup）。"
 ---
 
-> **對照：**OKU 14 [CH73 Metastatic Tumors of Bone]({{< relref "/chapter_73.md" >}}) → OKU 15 **Ch.81**（章名相同；作者 Matthew C. Hess、Terrance D. Peabody）｜PDF 18 頁
+> **對照：** OKU 14 [CH73 Metastatic Tumors of Bone]({{< relref "/chapter_73.md" >}}) → OKU 15 **Ch.81**（章名相同；作者 Matthew C. Hess、Terrance D. Peabody）｜PDF 18 頁
 >
-> **來源說明：**掃描檔，本頁根據 OCR 文字整理；Table 1（各癌別比較）部分欄位 OCR 錯亂。
+> **來源說明：** 掃描檔，本頁根據 OCR 文字整理；Table 1（各癌別比較）部分欄位 OCR 錯亂。
 >
 > **閱讀方式：**🆕 新增；🔄 改變；✅ 一致；❌ OKU 15 不再涵蓋。
 >

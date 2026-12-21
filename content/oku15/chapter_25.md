@@ -8,9 +8,9 @@ weight: 25
 summary: "作者改為 Jankowski、Comadoll、Yoon。架構相同（股骨頸 → 轉子間 → 轉子下 → 股骨幹 → 遠端股骨 → 髕骨 → 脛骨平台 → 脛骨幹 → pilon → 踝 → 後足 → 中足），但多數研究更新。新增：年輕股骨頸骨折 26 中心研究（多支空心螺絲失敗 55%、fixed-angle 36%、加 antirotation screw 或 buttress plate 11%）、Pauwels 與 Garden 定義、WHITE 5 骨水泥柄、短 vs 長 CMN RCT（220 人，3 cm 轉子下延伸）、AFF 風險效益、老人遠端股骨強化固定（雙鋼板、nail-plate）可立即負重、MET 試驗（80% FiO2、vancomycin powder）、遠端螺旋脛骨骨折合併後踝骨折 70.4%（CT）、pilon 早期固定、腓骨固定移除率 7.29 倍、高風險老人踝骨折 TTC nail、跟骨 sinus tarsi。刪除：HIP ATTACK、HOPE、半髖入路 MA、轉子下 nonunion 三危險因子、DFR vs ORIF、Cerament、脛骨平台六機轉、縫線鈕扣 vs 螺絲。"
 ---
 
-> **對照：**OKU 14 [CH24 Lower Extremity Trauma]({{< relref "/chapter_24.md" >}}) → OKU 15 **Ch.25**（同名）｜作者：Jaclyn M. Jankowski, Shea M. Comadoll, Richard S. Yoon
+> **對照：** OKU 14 [CH24 Lower Extremity Trauma]({{< relref "/chapter_24.md" >}}) → OKU 15 **Ch.25**（同名）｜作者：Jaclyn M. Jankowski, Shea M. Comadoll, Richard S. Yoon
 >
-> **來源說明：**掃描檔，本頁根據 OCR 文字整理。
+> **來源說明：** 掃描檔，本頁根據 OCR 文字整理。
 >
 > **閱讀方式：**🆕 新增；🔄 改變；✅ 一致；❌ OKU 15 不再涵蓋。
 >

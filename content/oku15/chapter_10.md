@@ -8,7 +8,7 @@ weight: 10
 summary: "由 OKU 14 CH11 拆出的機器人／導航／AR／VR 章（10 頁）。新增 levels of autonomy（Level 0–5）分類、open vs closed platform、美國 robotic TKA 系統總表、AR 硬體差異（marker vs markerless、holographic vs pass-through）與 AR 的 TKA／THA／rTSA／spine／trauma 數據。"
 ---
 
-> **對照：**OKU 14 [CH11 New Technology（Robotics, AI, ML）]({{< relref "/chapter_11.md" >}}) 的機器人與 AR 部分 → OKU 15 **Ch.10**；AI／ML 部分另成 [Ch.11]({{< relref "/oku15/chapter_11.md" >}})｜作者群全新｜PDF 10 頁
+> **對照：** OKU 14 [CH11 New Technology（Robotics, AI, ML）]({{< relref "/chapter_11.md" >}}) 的機器人與 AR 部分 → OKU 15 **Ch.10**；AI／ML 部分另成 [Ch.11]({{< relref "/oku15/chapter_11.md" >}})｜作者群全新｜PDF 10 頁
 >
 > **閱讀方式：**🆕 新增；🔄 改變；✅ 一致；❌ OKU 15 不再涵蓋。
 
@@ -37,7 +37,7 @@ summary: "由 OKU 14 CH11 拆出的機器人／導航／AR／VR 章（10 頁）�
 - 🆕 **骨科是 FDA 核准手術機器人數量最多的專科**，而且幾乎都經 **510(k)** 途徑核准。
 
 ### 1.2 優點與缺點 🔄
-- **優點：**提高精準度與準確度，減少技術上的離群值，對高 volume 和低 volume 醫師都有幫助。過了學習曲線後，可以減輕人體工學負擔（例如不用固定切骨導板）和心理壓力，因為切骨前就能用數字確認 gap balance。
+- **優點：** 提高精準度與準確度，減少技術上的離群值，對高 volume 和低 volume 醫師都有幫助。過了學習曲線後，可以減輕人體工學負擔（例如不用固定切骨導板）和心理壓力，因為切骨前就能用數字確認 gap balance。
 - **臨床數據：**
   - 一項 188 例 TKA 研究中，機器人組的 **MUA 發生率低 4 倍**。
   - 另一研究 3 個月時 **KSS 17 vs 15.5**（機器人 vs 傳統）。
@@ -121,13 +121,13 @@ summary: "由 OKU 14 CH11 拆出的機器人／導航／AR／VR 章（10 頁）�
 - 裝置當機時，必須能立刻改回傳統方法。
 
 ### 2.5 AR／VR 用於復健 🆕
-- **AR-PT：**可以示範動作、依能力調整進度，並記錄時間、次數、困難項目等配合度數據。**限制是無法讀取病人的非語言線索**（疼痛、不適），戴 HMD 也不舒服，且有跌倒風險。
-- **VR-PT：**更沉浸，可以第一人稱看到肢體，例如用於 **phantom limb pain**。但看不到真實環境，**受傷風險比 AR 更高**。
+- **AR-PT：** 可以示範動作、依能力調整進度，並記錄時間、次數、困難項目等配合度數據。**限制是無法讀取病人的非語言線索**（疼痛、不適），戴 HMD 也不舒服，且有跌倒風險。
+- **VR-PT：** 更沉浸，可以第一人稱看到肢體，例如用於 **phantom limb pain**。但看不到真實環境，**受傷風險比 AR 更高**。
 
 ---
 
 ## 3. Virtual reality 用於訓練 🆕
-- **優點：**成本低、病人沒有風險，並提供完成時間、錯誤率等客觀指標。住院醫師認為 VR 最適合 intern 和 junior 學習解剖、暴露和手術步驟。
+- **優點：** 成本低、病人沒有風險，並提供完成時間、錯誤率等客觀指標。住院醫師認為 VR 最適合 intern 和 junior 學習解剖、暴露和手術步驟。
 - **限制：**
   - 多數使用一般商用硬體，**缺乏觸覺回饋**，所以會出現 **ceiling effect**。
   - 難以模擬骨骼畸形、血管變異等少見解剖。

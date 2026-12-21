@@ -8,13 +8,13 @@ weight: 36
 summary: "OKU 14 CH34 的改寫版（作者 Kluemper、Wilson、Osterman）。感染改成逐疾病寫：SSI 危險因子（CKD、糖尿病、抽菸；HbA1c 7.8%）、🆕 SSI 定義不同 → 8.9%／2.3%／0.4%、procedure room（WALANT）與 OR 感染率相同；🆕 cellulitis、abscess（血液培養無助、住院較久）、paronychia（最常見手部感染）與 felon；🆕 化膿性屈肌腱鞘炎（Kanavel 四徵只有 54% 全有、S aureus 最多、大切口 vs 小切口導管無差）；壞死性筋膜炎（LRINEC >8 → >75%、🆕 手術麻醉外需要升壓劑 = 死亡最強獨立因子、LRINEC 不預測死亡）；🆕 xylazine（tranq，費城 2021 >90% 樣本、快速壞死常截肢）；🆕 septic arthritis（50,000、>75% PMN、glucose 低 40%；17,500 更好）；fight bite；動物咬傷（貓 50% 需 IV 或手術、1,438 兒童狗咬 9.8%）；骨髓炎（MRI 較好、IV 6 週、截肢 39%）；M marinum 79%、梅毒、herpetic whitlow（3 週、復發 20%、禁手術）。血管：DBI >0.7 = 血流足夠、arteriogram 確定性、交感神經切除、🆕 hypothenar hammer（DBI >0.7 → 交感切除＋切除）、栓塞、🆕 Buerger、🆕 Raynaud disease vs phenomenon。刪除 OKU 14 的骨髓炎延遲 86%、真菌 30% 復發、血管造影分類、肉毒研究數字、移植通暢率等。"
 ---
 
-> **對照：**OKU 14 [CH34 Bone and Soft-Tissue Infections and Vascular Conditions of the Hand and Wrist]({{< relref "/chapter_34.md" >}}) → OKU 15 **Ch.36**（章名相同；**作者更換**；新增 **xylazine、化膿性屈肌腱鞘炎、septic arthritis、Buerger、Raynaud disease vs phenomenon**）｜PDF 8 頁｜作者：Chase T. Kluemper, Matthew S. Wilson, Meredith N. Osterman
+> **對照：** OKU 14 [CH34 Bone and Soft-Tissue Infections and Vascular Conditions of the Hand and Wrist]({{< relref "/chapter_34.md" >}}) → OKU 15 **Ch.36**（章名相同；**作者更換**；新增 **xylazine、化膿性屈肌腱鞘炎、septic arthritis、Buerger、Raynaud disease vs phenomenon**）｜PDF 8 頁｜作者：Chase T. Kluemper, Matthew S. Wilson, Meredith N. Osterman
 >
-> **來源說明：**掃描檔，本頁根據 OCR 文字整理。
+> **來源說明：** 掃描檔，本頁根據 OCR 文字整理。
 >
 > **閱讀方式：**🆕 新增；🔄 改變；✅ 一致；❌ OKU 15 不再涵蓋。
 >
-> 💡 **讀法建議：**Key Study Points 五句全是新的：**xylazine、procedure room 與 OR 感染率相同、貓咬比狗咬更常需手術、手術麻醉以外需要升壓劑 = 壞死性筋膜炎死亡獨立預測因子、肉毒治療 Raynaud 越來越流行**。另外補齊經典數字：**Kanavel 四徵只有 54% 全有、septic arthritis 50,000／>75% PMN（降到 17,500 更好）、herpetic whitlow 禁手術、Buerger = 年輕男性吸菸者**。OKU 14 的大量血管研究數字（移植通暢率、肉毒試驗、血管造影分類）本版全部刪除。
+> 💡 **讀法建議：** Key Study Points 五句全是新的：**xylazine、procedure room 與 OR 感染率相同、貓咬比狗咬更常需手術、手術麻醉以外需要升壓劑 = 壞死性筋膜炎死亡獨立預測因子、肉毒治療 Raynaud 越來越流行**。另外補齊經典數字：**Kanavel 四徵只有 54% 全有、septic arthritis 50,000／>75% PMN（降到 17,500 更好）、herpetic whitlow 禁手術、Buerger = 年輕男性吸菸者**。OKU 14 的大量血管研究數字（移植通暢率、肉毒試驗、血管造影分類）本版全部刪除。
 
 ## 0. 考點變更總表
 

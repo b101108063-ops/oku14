@@ -8,9 +8,9 @@ weight: 72
 summary: "OKU 14 CH64 改寫（作者 Coe、Goodbody；20 頁）。🆕 旋轉（foot progression angle、femoral anteversion 出生約 40° 至 8–10 歲下降、tibial torsion 出生約 5° 內 → 8 歲 10–15° 外、thigh-foot angle、雙平面直立 slot scanning、PT 與 orthosis 不改變自然史、殘餘扭轉不致 OA、接近成熟才手術、supramalleolar osteotomy、guided growth 證據不足）；冠狀面（出生 10–15° varum → 18–24 個月中立 → 3 歲 10–15° valgus → 6–8 歲成人 7–8°、patellae 朝前站立全長片、MAD 0–3 mm 理想、內側 >15 mm varus、guided growth vs 截骨）；genu valgum（8 歲前生理性、Cozen 不需常規篩檢、>4° 加內側幹骺 gap 密追、MAD 超過外側平台才手術、急性矯正 peroneal palsy）；genu varum（1 歲最高、>2 歲持續要查）；🔄 Blount：infantile <5 歲、早走、高 BMI、非裔與拉丁裔、約半數雙側、🔄 MDA <10° 會好、>16° 會進展、11–16° 密追（OKU 14 9° 95%）、Langenskiöld、<3 歲 1–2 期 brace、guided growth 需 4 歲前完全矯正、>3 歲或 3–6 期截骨過矯 10–15°、hexapod、hemiplateau elevation；adolescent >10 歲、肥胖、非裔、多單側、合併遠端股骨 varus、brace 無效、hemiepiphysiodesis 失敗因子（嚴重、高 BMI、TBP 用 cannulated screws）；juvenile 5–10 歲；先天肢差（Shh、ZPA）；CFD 1–2／100,000、50% 伴 fibular hemimelia、近 15% 雙側、Aitken、Gillespie、Paley 1A–4、SUPERhip、SUPERknee、pelvic support osteotomy、Paley sling；fibular hemimelia 1／40,000–135,000、Birch（≥3 rays 可保留）、Achterman-Kalamchi、Paley 1–4、SHORDT、SUPERankle；tibial hemimelia 1／1,000,000、Jones 與 Paley、無伸肌 → 膝離斷；posteromedial bowing（第一年快速改善、4 歲後有限、>50% 需處理腿長差）；anterolateral bowing 1／150,000–200,000、NF1 50–80%、NF1 中 2–10%、guided growth、Paley cross union、diphosphonate；clubfoot 1／1,000、50% 雙側、complex、Ponseti 3–6 石膏、4–5 歲後復發少、TATT 至 lateral cuneiform、flat-top talus；CVT 1／10,000、強制蹠屈側位、Dobbs 微創；coalition（anteater、C sign、3D 導板、關節鏡、導航）；cavovarus（單側 → MRI、雙側進行性 → CMT、Coleman、第一蹠骨背側 hemiepiphysiodesis＋plantar fascia release）；flatfoot（2022 SR orthotics 不優於自選鞋）；juvenile hallux valgus（DMAA <10°）。"
 ---
 
-> **對照：**OKU 14 [CH64 Pediatric Lower Extremity and Foot Disorders]({{< relref "/chapter_64.md" >}}) → OKU 15 **Ch.72**（章名相同；作者 Kelsie M. Coe、Christine M. Goodbody）｜PDF 20 頁
+> **對照：** OKU 14 [CH64 Pediatric Lower Extremity and Foot Disorders]({{< relref "/chapter_64.md" >}}) → OKU 15 **Ch.72**（章名相同；作者 Kelsie M. Coe、Christine M. Goodbody）｜PDF 20 頁
 >
-> **來源說明：**掃描檔，本頁根據 OCR 文字整理。
+> **來源說明：** 掃描檔，本頁根據 OCR 文字整理。
 >
 > 💡 **讀法建議：**⚠️ **Blount 進展門檻改了**：OKU 14 寫「MDA ≤9° 95% 自癒、≥9° 95% 病理性」；OKU 15 寫「**<10° 會好、>16° 會進展、11–16° 密追**」。🆕 新增**旋轉變異、柔性扁平足、juvenile hallux valgus** 三段；先天肢差改以 **Paley 分類**為主軸（CFD、fibular hemimelia、tibial hemimelia）。CPT 合併 NF1 由 **50% → 50–80%**。✅ Clubfoot 1／1,000、50% 雙側；機械軸理想 0–3 mm、內側 >15 mm 為 varus。
 >

@@ -8,13 +8,13 @@ weight: 45
 summary: "OKU 14 CH41 的改寫版（12 → 8 頁，作者 Rosas、Ryan），以「概念＋近年研究」為主，大量 OKU 14 數字刪除。外展肌（髖的 rotator cuff、危險因子、夜間痛、Ober、Trendelenburg、MRI 金標準、🆕 OA 髖外展肌變小、🆕 58 例 71 個月 34% MRI 進展但與症狀不相關、🆕 英國 RCT：教育＋負荷管理＋運動優於類固醇與觀察、內視鏡 5 與 10 年結果好、GTPS 手術 70–100%）；GTPS（6 個 bursa、女性較多、注射可協助診斷）；snapping hip（內側 iliopsoas、動態超音波、難治 → 關節鏡部分延長）；iliopsoas 肌腱炎與 THA（杯未被覆蓋、殘留骨水泥、骨贅、股骨 collar → 超音波導引 fractional lengthening、過度後傾與前懸 → 翻修杯）；deep gluteal（排除診斷、影像導引注射）；ischiofemoral（coxa valga、伸直外旋、MRI 水腫、🆕 CT 導引注射、開放或內視鏡減壓）；subspine（深屈內旋、🆕 2 年 >85% 回運動）；神經（血管 vs 神經病因線索、🆕 DAA 建議在 ASIS 外側 3 cm、pudendal Nantes 五標準、🆕 810 例止痛 67%）。刪除 OKU 14 的 enthesophyte OR 21、多重 iliopsoas 18%、IFS／QFS 切點、AIIS 分型、THA 杯突出 8 mm、梨狀肌測試、DGS 30 分鐘、外展肌再撕裂 9% vs 0%、心理健康數字等。"
 ---
 
-> **對照：**OKU 14 [CH41 Muscular, Neurovascular, and Soft-Tissue Conditions of the Hip]({{< relref "/chapter_41.md" >}}) → OKU 15 **Ch.45**（章名相同；頁數 **12 → 8**；作者 Samuel Rosas, Sean P. Ryan）｜PDF 8 頁
+> **對照：** OKU 14 [CH41 Muscular, Neurovascular, and Soft-Tissue Conditions of the Hip]({{< relref "/chapter_41.md" >}}) → OKU 15 **Ch.45**（章名相同；頁數 **12 → 8**；作者 Samuel Rosas, Sean P. Ryan）｜PDF 8 頁
 >
-> **來源說明：**掃描檔，本頁根據 OCR 文字整理。
+> **來源說明：** 掃描檔，本頁根據 OCR 文字整理。
 >
 > **閱讀方式：**🆕 新增；🔄 改變；✅ 一致；❌ OKU 15 不再涵蓋。
 >
-> 💡 **讀法建議：**OKU 15 本章明顯變薄、**幾乎沒有切點數字**；OKU 14 那些高頻數字（**enthesophyte OR 21／PPV 94%、多重 iliopsoas 18%、IFS ≤15 mm、QFS ≤10 mm、AIIS type 1–3、THA 杯突出 8 mm、梨狀肌測試 91%、外展肌開放再撕裂 9% vs 內視鏡 0%**）全部不在 OKU 15 —— 若考 OKU 14 範圍請保留舊筆記。OKU 15 的新考點：**外展肌撕裂 34% 進展但與症狀不相關 → 先保守、教育＋負荷管理＋運動最好、subspine 2 年 >85% 回運動、DAA 時在 ASIS 外側 3 cm、Nantes 五標準、pudendal 止痛 67%**。
+> 💡 **讀法建議：** OKU 15 本章明顯變薄、**幾乎沒有切點數字**；OKU 14 那些高頻數字（**enthesophyte OR 21／PPV 94%、多重 iliopsoas 18%、IFS ≤15 mm、QFS ≤10 mm、AIIS type 1–3、THA 杯突出 8 mm、梨狀肌測試 91%、外展肌開放再撕裂 9% vs 內視鏡 0%**）全部不在 OKU 15 —— 若考 OKU 14 範圍請保留舊筆記。OKU 15 的新考點：**外展肌撕裂 34% 進展但與症狀不相關 → 先保守、教育＋負荷管理＋運動最好、subspine 2 年 >85% 回運動、DAA 時在 ASIS 外側 3 cm、Nantes 五標準、pudendal 止痛 67%**。
 
 ## 0. 考點變更總表
 

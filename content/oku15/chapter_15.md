@@ -8,9 +8,9 @@ weight: 15
 summary: "PDF 14 → 16 頁。加強基礎力學與骨材料測試（Newton 三定律、load–displacement 四參數、material vs structural property、cartilage biphasic），動作分析改為光學／IMU／markerless／wearable／EMG／OpenSim／FEA 的技術比較；OKU 14 的髖膝步態運動學、接觸力表與 DFIS 臨床結果大幅刪除。"
 ---
 
-> **對照：**OKU 14 [CH14 Musculoskeletal Mechanics and Kinesiology]({{< relref "/chapter_14.md" >}}) → OKU 15 **Ch.15**｜PDF 14 → 16 頁｜作者：Steven M. Tommasini, Aidin Eslam Pour
+> **對照：** OKU 14 [CH14 Musculoskeletal Mechanics and Kinesiology]({{< relref "/chapter_14.md" >}}) → OKU 15 **Ch.15**｜PDF 14 → 16 頁｜作者：Steven M. Tommasini, Aidin Eslam Pour
 >
-> **來源說明：**掃描檔，本頁根據 OCR 文字整理。
+> **來源說明：** 掃描檔，本頁根據 OCR 文字整理。
 >
 > **閱讀方式：**🆕 新增；🔄 改變；✅ 一致；❌ OKU 15 不再涵蓋。
 >
@@ -68,7 +68,7 @@ summary: "PDF 14 → 16 頁。加強基礎力學與骨材料測試（Newton 三�
 | **Work-to-fracture** | **曲線下面積** | whole-bone **toughness** |
 
 - **Yield point** 左側 = 彈性（卸載可回復）；右側 = **塑性（永久變形、損傷）**
-- 三點彎曲測的是**中段骨幹（幾乎全皮質骨）**的 structural property
+- 三點彎曲測的是**中段骨幹（幾乎全皮質骨）** 的 structural property
 - **Stiffness 與 max load 高度相關**；**displacement 與兩者獨立**；work-to-fracture 受 displacement 與 max load 影響
 
 **臨床對照**

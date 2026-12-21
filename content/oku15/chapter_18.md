@@ -8,13 +8,13 @@ weight: 18
 summary: "PDF 16 → 14 頁。幾乎全面改寫。OKU 14 是「轉譯科學」取向（SMA 基因治療、ALS 基因、CP 基因體、BPBI bortezomib、MS GWAS）；OKU 15 改成骨科醫師會遇到、會誤診的臨床神經肌肉疾病：MS、transverse myelitis、AFM、myasthenia gravis、inflammatory myopathy、Parsonage-Turner、neurofibromatosis、GBS、CRPS（Budapest criteria）。"
 ---
 
-> **對照：**OKU 14 [CH17 Muscle and Nerve Disorders]({{< relref "/chapter_17.md" >}}) → OKU 15 **Ch.18**｜PDF 16 → 14 頁｜作者：Stephanie A. Russo, Timothy J. Irwin（手外科／周邊神經背景）
+> **對照：** OKU 14 [CH17 Muscle and Nerve Disorders]({{< relref "/chapter_17.md" >}}) → OKU 15 **Ch.18**｜PDF 16 → 14 頁｜作者：Stephanie A. Russo, Timothy J. Irwin（手外科／周邊神經背景）
 >
-> **來源說明：**掃描檔，本頁根據 OCR 文字整理。
+> **來源說明：** 掃描檔，本頁根據 OCR 文字整理。
 >
 > **閱讀方式：**🆕 新增；🔄 改變；✅ 一致；❌ OKU 15 不再涵蓋。
 >
-> 💡 **本版定位：****幾乎全面改寫**。OKU 14 是「轉譯科學」取向（SMA 基因治療、ALS 基因、CP 基因體、BPBI bortezomib、MS GWAS）；OKU 15 改成**骨科醫師會遇到、會誤診的臨床神經肌肉疾病**：MS、transverse myelitis、AFM、myasthenia gravis、inflammatory myopathy、**Parsonage-Turner**、**neurofibromatosis**、**GBS**、**CRPS（Budapest criteria）**。
+> 💡 **本版定位：** **幾乎全面改寫**。OKU 14 是「轉譯科學」取向（SMA 基因治療、ALS 基因、CP 基因體、BPBI bortezomib、MS GWAS）；OKU 15 改成**骨科醫師會遇到、會誤診的臨床神經肌肉疾病**：MS、transverse myelitis、AFM、myasthenia gravis、inflammatory myopathy、**Parsonage-Turner**、**neurofibromatosis**、**GBS**、**CRPS（Budapest criteria）**。
 
 ---
 
@@ -174,7 +174,7 @@ summary: "PDF 16 → 14 頁。幾乎全面改寫。OKU 14 是「轉譯科學」�
 | 基因／蛋白 | **NF1（chr 17）→ neurofibromin** | **NF2（chr 22）→ merlin（schwannomin）** | **SMARCB1、LZTR1** |
 | 遺傳 | AD；**50% 新突變** | AD；**50% 新突變** | 複雜 |
 | 特徵 | café au lait、neurofibroma、**plexiform neurofibroma** | **雙側 vestibular schwannoma**；meningioma、spinal schwannoma、ependymoma；café au lait 與皮膚 neurofibroma 較少 | 多發周邊 schwannoma，**無 vestibular schwannoma**；**神經病變痛最嚴重、對一般止痛藥抗性** |
-| 治療 | 多科監測；**MEK inhibitor（selumetinib）治療無法手術的 plexiform neurofibroma**；症狀性或毀容病灶切除可預防惡變 | MRI 監測；聽力保留（手術、radiosurgery、cochlear implant）；**bevacizumab（VEGF 抑制）**縮小腫瘤、保留聽力 | gabapentin、pregabalin；**症狀性或增大腫瘤切除有效**；無系統性治療 |
+| 治療 | 多科監測；**MEK inhibitor（selumetinib）治療無法手術的 plexiform neurofibroma**；症狀性或毀容病灶切除可預防惡變 | MRI 監測；聽力保留（手術、radiosurgery、cochlear implant）；**bevacizumab（VEGF 抑制）** 縮小腫瘤、保留聽力 | gabapentin、pregabalin；**症狀性或增大腫瘤切除有效**；無系統性治療 |
 
 **NF1 診斷（修訂 NIH criteria，≥2 項）**
 - **≥6 個 café au lait**

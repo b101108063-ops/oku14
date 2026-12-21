@@ -8,9 +8,9 @@ weight: 40
 summary: "OKU 14 CH37 的改寫版（作者 Crook、Richard）。屈肌腱：🆕 FDS 淺層（中、無名）深層（食、小）、腕隧道層次、A0 pulley、拇指 Av pulley、Parona space；🆕 癒合三期（48–72 小時、2–28 天、1–4 個月）；≥4 股、🆕 3-0 比 4-0 強、epitendinous 增強 10–50%、斷端兩側 7–10 mm、結打在外；Leddy-Packer I–V（🔄 type I 7–10 天、type II 可延到 6 週、錨釘較快回工作、>6 週可保守、DIP 融合或 tenodesis）；zone II（<50% 修邊、A4 全部與 A2 2/3 可切、vent 長度、切一條 FDS）、zone III（放 A0 與 A1）、IV（放腕隧道）、V（由深到淺）；部分撕裂 <1/3 修邊、33–60% 只做 epitendinous、>60% core；two-stage 間隔 🔄 6–8 週、side-to-side 取代 Pulvertaft；🔄 復健：Cochrane 證據不足、2022 與 2023 RCT 無差、meta：EAM TAM 較好但 2 股不能早動；再斷 8.7%、lumbrical plus、quadriga（前移 >1 cm）。伸肌腱：Zone I–VIII 與 T I–V、mallet（Doyle、副木 6–8 週＋夜間 4 週、>50% 關節面 → 固定）、zone II–VIII 處理、EPL 用 EIP、🆕 RMO 對 zone V–VI 較好。肌腱病：trigger（2–3%、60% 合併 CTS、副木 40–87%、注射 60–90%、第 2 次 79.4%、第 3 次 79.6%、注射後 90 天內手術感染略增、🆕 A0 是 47% 主因、percutaneous 不適合拇、食、小指）、🆕 FCR 肌腱炎、de Quervain（副木只有 14–18%、注射 62–100%、第 1／2／3 次 71.9／66.3／60.5%、只有 11.6% 手術）、第 4 管腱鞘炎（tuck sign）、intersection（腕近端 5–7 cm）、ECU（synergy test、subsheath 重建）。"
 ---
 
-> **對照：**OKU 14 [CH37 Tendon Injuries and Tendinopathies of the Hand and Wrist]({{< relref "/chapter_37.md" >}}) → OKU 15 **Ch.40**（章名相同；**作者更換**）｜PDF 14 頁｜作者：Bryan S. Crook, Marc J. Richard
+> **對照：** OKU 14 [CH37 Tendon Injuries and Tendinopathies of the Hand and Wrist]({{< relref "/chapter_37.md" >}}) → OKU 15 **Ch.40**（章名相同；**作者更換**）｜PDF 14 頁｜作者：Bryan S. Crook, Marc J. Richard
 >
-> **來源說明：**掃描檔，本頁根據 OCR 文字整理。
+> **來源說明：** 掃描檔，本頁根據 OCR 文字整理。
 >
 > **閱讀方式：**🆕 新增；🔄 改變；✅ 一致；❌ OKU 15 不再涵蓋。
 >
@@ -226,7 +226,7 @@ summary: "OKU 14 CH37 的改寫版（作者 Crook、Richard）。屈肌腱：�
 - 🆕 **遠端橈骨骨折後 EPL 磨損斷裂**：無法直接縫 → **EIP 轉位**。
 - 🆕 **第 6 管外傷性斷裂造成症狀性 ECU 半脫位 → 用鄰近 retinaculum 重建第 6 管**。
 
-**Zone VIII**：肌肉肌腱交界 → 近端肌腹抓線困難；**盡量保留筋膜**，利用**肌內腱縫（tendinous raphe）**增加抓力。
+**Zone VIII**：肌肉肌腱交界 → 近端肌腹抓線困難；**盡量保留筋膜**，利用**肌內腱縫（tendinous raphe）** 增加抓力。
 
 ### 2.4 伸肌復健 🆕
 

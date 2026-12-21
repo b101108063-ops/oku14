@@ -64,7 +64,7 @@ summary: "本章系統梳理肩關節炎的病因分類、臨床評估與影像�
 <!-- FIG: Figure 2 — 肩部四標準 X 光投影：True AP (A)、AP (B)、axillary (C)、scapular Y (D) -->
 ![Figure 2 — 肩部四標準 X 光投影：True AP (A)、AP (B)、axillary (C)、scapular Y (D)](/images/oku14/ch29_p0375_fig4.jpg)
 *Figure 2 — 肩部四標準 X 光投影：True AP (A)、AP (B)、axillary (C)、scapular Y (D)*
-**CT 的角色**：可量化複雜關節炎病例的骨質與骨幾何形態；<span style="color:#e2e8f0">Walch classification</span>（Walch 肩胛盂分型，依磨損型態與版本角 version）以 CT 評估最佳；亦可用於**三維術前規劃**與**病人特製植入物（patient-specific implants）**的製造。
+**CT 的角色**：可量化複雜關節炎病例的骨質與骨幾何形態；<span style="color:#e2e8f0">Walch classification</span>（Walch 肩胛盂分型，依磨損型態與版本角 version）以 CT 評估最佳；亦可用於**三維術前規劃**與**病人特製植入物（patient-specific implants）** 的製造。
 
 **MRI／CT arthrogram／超音波**：僅在旋轉袖評估會改變處置時才執行；在盂肱關節炎的情境下，**病史、理學檢查與 X 光通常已足以評估旋轉袖**。
 
@@ -175,7 +175,7 @@ summary: "本章系統梳理肩關節炎的病因分類、臨床評估與影像�
 
 ### 3.5 反式全肩置換（<span style="color:#e2e8f0">Reverse shoulder arthroplasty</span>，縮寫 RSA）
 
-**原理**：1980 年代為處理 RCA 而發展。藉由**將旋轉中心遠側化與內側化（distalizing and medializing the center of rotation）**並使用限制性假體（<span style="color:#e2e8f0">constrained prosthesis</span>），讓三角肌在旋轉袖缺損病人身上產生主動前舉。
+**原理**：1980 年代為處理 RCA 而發展。藉由**將旋轉中心遠側化與內側化（distalizing and medializing the center of rotation）** 並使用限制性假體（<span style="color:#e2e8f0">constrained prosthesis</span>），讓三角肌在旋轉袖缺損病人身上產生主動前舉。
 
 **適應症擴張歷程**
 
@@ -221,7 +221,7 @@ summary: "本章系統梳理肩關節炎的病因分類、臨床評估與影像�
 
 **旋轉袖失效**：為 TSA 另一主要併發症與翻修原因。**孤立性肩胛下肌缺損**較後上方旋轉袖失效少見，但可造成顯著失能；報告率差異極大，因為並非所有肩胛下肌缺損都有臨床意義。近期單一機構研究顯示**肩胛下肌失效占 TSA 翻修的 11%，其中 36% 以外傷為原因**。
 
-**感染**：TSA 與 RSA 皆 **< 1%**；**年輕男性**是初次 TSA 後感染的最高危險族群。處置可為**單階段或兩階段翻修**，或以**抗生素間隔器（antibiotic spacer）**作為確定性處理。
+**感染**：TSA 與 RSA 皆 **< 1%**；**年輕男性**是初次 TSA 後感染的最高危險族群。處置可為**單階段或兩階段翻修**，或以**抗生素間隔器（antibiotic spacer）** 作為確定性處理。
 
 ### 4.2 RSA 特有併發症
 

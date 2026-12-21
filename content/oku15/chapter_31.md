@@ -8,9 +8,9 @@ weight: 31
 summary: "OKU 14 CH30 的改寫版（作者 Simcox、Roach）。新增：trochoginglymoid、正常與功能 ROM、trochlea 軸向與 carrying angle、capitellum 承受約 60% 軸向負荷、radial head cam effect、coronoid 前囊 6 mm 與 sublime tubercle 18 mm、≥50% coronoid 高度、UCL anterior band 0–90° 主要／>90° 共同、LCL 只抗約 10% varus、LCL 缺損肘旋後最不穩、anconeus；三張表：PLRI 檢查（push-up 87.5%／prone 100%、tabletop relocation）、UCL 檢查（moving valgus 100%／75%、milking 87.5%／NPV 100%）、常見診斷影像首選；hook test 96%／67%、biceps squeeze、modified Thompson、PIN vs radial tunnel、pronator vs AIN；影像：FABS、FEVER、LCL 20° posterior oblique coronal、MRA 81–100%／91–100%、Panner vs capitellar OCD、T sign、超音波內側 gapping >1 mm／>2.5 mm。刪除 OKU 14 的序列切斷角度數字、CT 骨贅敏感度、MRI 脫位研究、MUCL 附著變異等。"
 ---
 
-> **對照：**OKU 14 [CH30 Anatomy, Biomechanics, Physical Examination, and Imaging of the Elbow]({{< relref "/chapter_30.md" >}}) → OKU 15 **Ch.31**（章名相同、**作者更換、內容幾乎全部改寫**）｜PDF 14 頁｜作者：Trevor G. Simcox, Ryan P. Roach
+> **對照：** OKU 14 [CH30 Anatomy, Biomechanics, Physical Examination, and Imaging of the Elbow]({{< relref "/chapter_30.md" >}}) → OKU 15 **Ch.31**（章名相同、**作者更換、內容幾乎全部改寫**）｜PDF 14 頁｜作者：Trevor G. Simcox, Ryan P. Roach
 >
-> **來源說明：**掃描檔，本頁根據 OCR 文字整理；三張表格已核對原書頁面圖像。
+> **來源說明：** 掃描檔，本頁根據 OCR 文字整理；三張表格已核對原書頁面圖像。
 >
 > **閱讀方式：**🆕 新增；🔄 改變；✅ 一致；❌ OKU 15 不再涵蓋。
 >

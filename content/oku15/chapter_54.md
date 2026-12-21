@@ -8,9 +8,9 @@ weight: 54
 summary: "OKU 14 CH48 改寫（作者 Kadakia、Bariteau 等）。拇僵直（足部最常見 OA、1887、Coughlin-Shurnas 0–4 完整表、grade 3 vs 4 看中段痛、carbon plate、cheilectomy 滿意 75%、翻修約 10%、Moberg、polyhydrogel 後續併發症高、MTP 融合不癒合最高 20%）；Freiberg（第二常見 osteochondrosis、年輕女運動員、DM／SLE／高凝、rigid 第二列、長第二三蹠骨、腓腸緊、高跟鞋、15 例 81% 滿意、證據不足）；中足（TMT 為第二常見、第一 TMT 1–2° vs 第五 10°、>60 歲 X 光 20%、類固醇 6 個月內復發、融合不癒合 2–12%、單用鋼板、吸菸、非解剖對位）；後足（10–35%、跟骨骨折距下 OA 最多 17%、3–32% 融合、距骨頸 50–100%、類固醇三分之一 >6 個月、三分之一 2 年手術、距下融合 CC 與 TN 動作減半、TN 融合 <8%、三關節後踝 OA 40–100%、中足一半 → 選擇性融合）；踝（失能如心衰竭、旋轉骨折最常、反覆扭傷第二、Arizona brace、融合 22 年同側足 OA、前方鋼板生物力學 vs 全螺釘、TAA 2009–2019 增 121%、7–10 年 90–95%）；距骨 ON（70% 關節面、tarsal canal 供應三分之二體部、四分之三有骨折、crescent sign、MRI、Ficat、BMA 優於 core decompression、core 只適用非創傷、血管化骨移植、bulk allograft TTC 不癒合 32% 但保肢高、3D 鈦籠、陶瓷全距骨 10 例、161 例併發症 9.3%）；舟骨 ON（Kohler 2–9 歲、Mueller-Weiss 中年女、短第一列或長第二列、comma-shaped）。"
 ---
 
-> **對照：**OKU 14 [CH48 Degenerative Conditions and Osteonecrosis of the Foot and Ankle]({{< relref "/chapter_48.md" >}}) → OKU 15 **Ch.54**（章名相同；作者 Rishin J. Kadakia、Jason T. Bariteau、Kevin Kane、Trevor Ottofaro）｜PDF 10 頁
+> **對照：** OKU 14 [CH48 Degenerative Conditions and Osteonecrosis of the Foot and Ankle]({{< relref "/chapter_48.md" >}}) → OKU 15 **Ch.54**（章名相同；作者 Rishin J. Kadakia、Jason T. Bariteau、Kevin Kane、Trevor Ottofaro）｜PDF 10 頁
 >
-> **來源說明：**掃描檔，本頁根據 OCR 文字整理。
+> **來源說明：** 掃描檔，本頁根據 OCR 文字整理。
 >
 > **閱讀方式：**🆕 新增；🔄 改變；✅ 一致；❌ OKU 15 不再涵蓋。
 >

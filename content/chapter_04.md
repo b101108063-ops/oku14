@@ -188,7 +188,7 @@ FDA 針對 **21 CFR 1271.10(a)** 定義的 HCT/Ps，於 2020 年 7 月發布指�
 
 - 符合 21 CFR 1271.10(a) 的 **361 HCT/P** 常見骨科應用：**骨、脂肪、羊膜、皮膚、筋膜、軟骨、骨髓**。
 - **Milling、grinding** 等塑形與修整骨髓的方法，若未改變骨髓原有與支撐身體、保護內部構造之特性，屬**最小操作**。
-- **去礦化骨基質（demineralized bone matrix）**若與 **sodium hyaluronate、glycerol 或 calcium phosphate** 等成分混合以製成糊狀或膏狀以便操作，**不符合**僅依第 361 條管制；此類產品置於骨空腔或缺損中，改依 FD&C Act **醫材條款**管制。
+- **去礦化骨基質（demineralized bone matrix）** 若與 **sodium hyaluronate、glycerol 或 calcium phosphate** 等成分混合以製成糊狀或膏狀以便操作，**不符合**僅依第 361 條管制；此類產品置於骨空腔或缺損中，改依 FD&C Act **醫材條款**管制。
 - **培養軟骨細胞（cultured cartilage cells）**是**不適用第 361 條**的實例：任何培養步驟通常視為**超過最小操作**，因培養會改變**表現型（phenotype）**。
 
 ### 3.3 BLA、NDA 與生物製劑的臨床試驗
@@ -227,7 +227,7 @@ FDA 透過上市後監測工具追蹤器材表現，其中 **MDR** 用於識別�
 
 ### 4.3 召回的定義與分級 (Device Recalls)
 
-- **Correction（更正）**：在器材**使用所在處**處理問題；**Removal（移除）**：將器材自使用所在處移除；**Recall（召回）**可指任一行動。
+- **Correction（更正）**：在器材**使用所在處**處理問題；**Removal（移除）**：將器材自使用所在處移除；**Recall（召回）** 可指任一行動。
 - 召回通常由製造商**自願**發起，罕見情況下**也可能由 FDA 要求**；發起後會完成 **Health Hazard Evaluation** 以判定分級：
 
 | 分級 | 定義 |
@@ -236,7 +236,7 @@ FDA 透過上市後監測工具追蹤器材表現，其中 **MDR** 用於識別�
 | <span style="color:#fbbf24">Class II</span> | 使用或接觸違規產品**可能**造成暫時性或可醫療上逆轉的不良健康後果，或造成嚴重後果的可能性**遠端（remote）** |
 | <span style="color:#34d399">Class III</span> | 使用或接觸違規產品**不太可能**造成不良健康後果 |
 
-- **召回策略（recall strategy）**包括：判定召回深度、發布公開警示與溝通，以及檢查成效；召回可於 FDA 公開的 **Medical Device Recalls Database** 查詢。
+- **召回策略（recall strategy）** 包括：判定召回深度、發布公開警示與溝通，以及檢查成效；召回可於 FDA 公開的 **Medical Device Recalls Database** 查詢。
 
 ### 4.4 外科醫師的因應指引 (AAOS Surgeon Guidelines)
 

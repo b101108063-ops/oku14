@@ -8,13 +8,13 @@ weight: 66
 summary: "OKU 14 CH58 改寫（作者 Karkenny、Sheffer；16 頁）。🆕 新增 SC 關節（<5% 肩帶傷、後脫位 3–5%、三分之一延遲診斷、內側鎖骨骺 18–20 歲骨化 23–25 歲閉合、81% 為骨骺骨折、50% 呼吸吞嚥症狀、serendipity view 40°、顯影 CT、延遲 2–10 天閉鎖失敗、50% brachiocephalic vein 受壓、90% 開放復位、需胸腔外科待命、縫線固定）與鎖骨（7–15%、新生兒 0.2–3.5%、臂叢 4–40%、中段 90%、保守 3–6 週、不癒合 0.6–1.6%、青少年移位手術增加但結果相同、外側 5% 多為骨骺分離、遠端骨骺約 25 歲閉合）。肩脫位（20% ≤20 歲、<2% ≤10 歲、腋神經 42%、復發 ≥70%、閉合 physis 復發較高、男 <14／女 <13 保守、接觸運動＋Bankart＋閉合 physis → 穩定、復發 → 穩定）；近端肱骨（2%、上肢骨折 14%、<18 個月想 NAT、85% 無或輕移位、80% 生長、女 14–17／男 16–18 閉合、Neer-Horowitz、<12 歲可重塑 60°、<2 年生長＋>40° 或 Neer III–IV 手術、10% 開放、2.5 mm K-wire 4 週）；肱骨幹（2–5%、雙峰、NAT 佔延遲 14%、6 週、<3 歲 45°、>12 歲中段 >15° 或近端 >20–25° 不重塑、短縮 1–2 cm）；髁上（3%、5–7 歲、extension 98%、Wilkins IIa／IIb、神經 11%：AIN 5.3%、radial 4.5%、median 3.3%、ulnar 2.3%、flexion 型 ulnar 16%、floating elbow 3–13% 但併發症不高、IIa >90% 可保守、1 週追蹤、II 兩針 III 三針、無脈 3% 其中 14% 需血管處置、3A、<90° 石膏、cubitus varus 較常）；外髁（12–20%、internal oblique、<2 mm 石膏、2–4 mm 關節攝影、>4 mm ORIF、避免後方剝離、ON 1.4%、lateral spur 73%）；內上髁（>0.5 cm 或伴脫位考慮手術、卡入關節必開、保守 fibrous union 最高 70%）；鷹嘴（5%、OI）；橈骨頸（>10 歲 30°、Patterson、Israeli、Métaizeau、開放併發症 40%）；肘脫位（3%、90% 後或後外、64–78% 合併骨折、33–55% 內上髁、每多固定一天優良結果 odds 降 4%）；transphyseal（<3 歲、NAT 0.4%、<1 歲 30%、transphyseal 83% 為 NAT、後內側移位、超音波、cubitus varus）。"
 ---
 
-> **對照：**OKU 14 [CH58 Pediatric Shoulder, Upper Arm, and Elbow Trauma]({{< relref "/chapter_58.md" >}}) → OKU 15 **Ch.66**（章名相同；作者 Alexa J. Karkenny、Benjamin Sheffer）｜PDF 16 頁
+> **對照：** OKU 14 [CH58 Pediatric Shoulder, Upper Arm, and Elbow Trauma]({{< relref "/chapter_58.md" >}}) → OKU 15 **Ch.66**（章名相同；作者 Alexa J. Karkenny、Benjamin Sheffer）｜PDF 16 頁
 >
-> **來源說明：**掃描檔，本頁根據 OCR 文字整理。
+> **來源說明：** 掃描檔，本頁根據 OCR 文字整理。
 >
 > **閱讀方式：**🆕 新增；🔄 改變；✅ 一致；❌ OKU 15 不再涵蓋。
 >
-> 💡 **讀法建議：**OKU 15 **新增 SC 關節與鎖骨兩大段**，並在每個骨折加入更多「NAT 線索、神經損傷比例、治療門檻」。必背新數字：**SC 後脫位 81% 為骨骺骨折、serendipity 40°、2–10 天；鎖骨不癒合 0.6–1.6%；肩脫位腋神經 42%、復發 ≥70%；近端肱骨 <2 年生長＋>40°；髁上神經 AIN 5.3%／radial 4.5%／median 3.3%／ulnar 2.3%、無脈 3% 中 14% 需血管處置、IIa >90% 可保守；外髁 2／4 mm、lateral spur 73%；肘脫位每多固定一天 odds −4%；<1 歲肘骨折 30% 為 NAT、transphyseal 83% 為 NAT**。
+> 💡 **讀法建議：** OKU 15 **新增 SC 關節與鎖骨兩大段**，並在每個骨折加入更多「NAT 線索、神經損傷比例、治療門檻」。必背新數字：**SC 後脫位 81% 為骨骺骨折、serendipity 40°、2–10 天；鎖骨不癒合 0.6–1.6%；肩脫位腋神經 42%、復發 ≥70%；近端肱骨 <2 年生長＋>40°；髁上神經 AIN 5.3%／radial 4.5%／median 3.3%／ulnar 2.3%、無脈 3% 中 14% 需血管處置、IIa >90% 可保守；外髁 2／4 mm、lateral spur 73%；肘脫位每多固定一天 odds −4%；<1 歲肘骨折 30% 為 NAT、transphyseal 83% 為 NAT**。
 
 ## 0. 考點變更總表
 
@@ -115,7 +115,7 @@ summary: "OKU 14 CH58 改寫（作者 Karkenny、Sheffer；16 頁）。🆕 新�
 ## 4. 近端肱骨骨折 🔄
 
 - ✅ **約 2% 小兒骨折**；🆕 **佔小兒上肢骨折 14%**。
-- 機轉：**FOOSH（肘伸、肩外旋）**或直接撞擊；產傷（同新生兒鎖骨處理）。
+- 機轉：**FOOSH（肘伸、肩外旋）** 或直接撞擊；產傷（同新生兒鎖骨處理）。
 - 🆕 **非產傷、<18 個月 → 考慮 NAT**。
 - 🆕 **UBC、ABC 可致病理骨折**。
 - 腫、壓痛、肩 ROM 受限；**AP、scapular Y、axillary 或 Velpeau**。

@@ -56,7 +56,7 @@ summary: "本章整理胸腰椎退行性疾病：腰薦椎與胸椎椎間盤突�
 
 ### 1.5 退行性與峽部性脊椎滑脫的病理機轉
 
-**退行性脊椎滑脫**的退化路徑：起始事件被認為是**椎間盤退變**，導致**前柱下沉（settling）**；接著後柱可能出現**黃韌帶與小關節增生**，作為穩定已退化椎節的代償反應。當**小關節複合體完整性受損**即產生**微不穩定（microinstability）**，導致 **anterolisthesis（前滑脫）**或 **retrolisthesis（後滑脫）**。
+**退行性脊椎滑脫**的退化路徑：起始事件被認為是**椎間盤退變**，導致**前柱下沉（settling）**；接著後柱可能出現**黃韌帶與小關節增生**，作為穩定已退化椎節的代償反應。當**小關節複合體完整性受損**即產生**微不穩定（microinstability）**，導致 **anterolisthesis（前滑脫）** 或 **retrolisthesis（後滑脫）**。
 
 - 腰椎的**後滑脫通常穩定**，很少造成動態神經壓迫。
 - **前滑脫**依動態不穩定的程度，可在**椎間孔**或**側隱窩（subarticular zone）**造成明顯神經壓迫，沿受累神經根的**皮節或肌節**產生放射症狀。
@@ -180,7 +180,7 @@ Meyerding 分級是**最廣為接受**的滑脫量化系統，以**站立中立�
 |------|------|
 | **適應症** | 至少 **6 週**保守治療後疼痛持續難治（refractory）；或嚴重／進行性惡化的神經缺損；或 myelopathy |
 | **為何不能用腰椎式標準後路** | 胸椎內含**脊髓**，標準後路椎間盤切除**神經併發症風險高**，因此不可行 |
-| **Posterolateral（transpedicular，後外側／經椎弓根）** | 常用於**非鈣化、偏側（lateralized）**的胸椎椎間盤突出 |
+| **Posterolateral（transpedicular，後外側／經椎弓根）** | 常用於**非鈣化、偏側（lateralized）** 的胸椎椎間盤突出 |
 | **Lateral（costotransversectomy，側路／肋橫突切除）** | 側方入路選項 |
 | **Anterior（transthoracic，前路／經胸）** | 推薦用於**中央型鈣化**椎間盤突出，但**可能帶來顯著肺部併發症（significant pulmonary morbidity）** |
 
@@ -205,7 +205,7 @@ Meyerding 分級是**最廣為接受**的滑脫量化系統，以**站立中立�
 | 手術造成**醫源性不穩定**（pars 骨折或該節點小關節破壞） | 該節進行 **arthrodesis（關節融合）** |
 | 某些**椎孔型腰椎狹窄**型態（即使無不穩定證據） | 可能仍**需要融合** |
 | **前後向（front-back）椎孔狹窄**且由**小關節增生**造成 | 以 **Kerrison rongeur** 直接減壓可能**困難且／或無效**；應改做 **facetectomy（切除小關節）＋後續器械固定融合**，以更可靠地減壓椎孔 |
-| **由椎間盤退變造成的嚴重「top-down」狹窄** | 採用可**恢復椎孔高度**的**椎間融合（interbody fusion）**最為適當 |
+| **由椎間盤退變造成的嚴重「top-down」狹窄** | 採用可**恢復椎孔高度**的**椎間融合（interbody fusion）** 最為適當 |
 
 ### 3.6 脊椎滑脫的保守治療
 
@@ -282,9 +282,9 @@ Meyerding 分級是**最廣為接受**的滑脫量化系統，以**站立中立�
 
 **整體排列的量測與影像檢查**：
 
-- **36 吋全長（full-length）**脊椎側彎 X 光，PA 與側位，評估冠狀與矢狀排列，**至少需包含從外耳道（external auditory meatus）到髖關節**的脊柱段。
+- **36 吋全長（full-length）** 脊椎側彎 X 光，PA 與側位，評估冠狀與矢狀排列，**至少需包含從外耳道（external auditory meatus）到髖關節**的脊柱段。
 - 若可行，**納入全身**以評估**下肢代償**，包括**骨盆後傾、膝屈曲與踝背屈**。
-- **骨盆傾斜（pelvic obliquity）**可能意味著**雙腿長度差異**；任何腿長差異都應以**站立墊塊（standing blocks）**校正後，才能正確理解脊柱排列。
+- **骨盆傾斜（pelvic obliquity）** 可能意味著**雙腿長度差異**；任何腿長差異都應以**站立墊塊（standing blocks）** 校正後，才能正確理解脊柱排列。
 - **側彎 X 光（side-bending films）**可區分**僵硬的結構性曲線**與**可活動的代償性曲線**。
 
 **併發症與矯正量的兩難**：
@@ -298,7 +298,7 @@ Meyerding 分級是**最廣為接受**的滑脫量化系統，以**站立中立�
 
 > **Danger zone**：**所需矯正量應依每位病人的畸形驅動因子（年齡、共病等）個別決定**；「越多越好」並不成立——不足與過度各有一致的不良預後證據。
 
-> **Pearl**：**International Spine Study Group** 建立的**成人脊椎畸形共病評分（comorbidity score）**納入了多項術前變數：**年齡、共病、Charlson Comorbidity Index、American Society of Anesthesiologists 功能分級，以及 ODI**，用以準確辨識可能發生重大術後外科與內科併發症的病人。
+> **Pearl**：**International Spine Study Group** 建立的**成人脊椎畸形共病評分（comorbidity score）** 納入了多項術前變數：**年齡、共病、Charlson Comorbidity Index、American Society of Anesthesiologists 功能分級，以及 ODI**，用以準確辨識可能發生重大術後外科與內科併發症的病人。
 
 ### 4.5 整體治療原則
 

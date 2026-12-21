@@ -8,13 +8,13 @@ weight: 43
 summary: "OKU 14 CH39 的擴寫版（10 → 14 頁，作者 Smith、Bonaddio、Clegg）。🆕 骨性發育（三個次級骨化中心、後壁骨化中心較大且較晚、Wiberg 25–35°、髖臼前傾 19.9°（女 21.3°、男 18.5°）、physis 貢獻股骨長度約 30%、Ward triangle、calcar、200 具骨：頸前傾 9.73°、頸幹角 129.23°）；🆕 關節囊（zona orbicularis 為中央與周邊腔分界、pubofemoral 控制伸直時外展外旋、ischiofemoral 兩束、iliofemoral Y 韌帶與 Marion tubercle、iliofemoral 與 gluteus minimus、iliopsoas 腱膜相連 → 動態穩定、2024 SR 支持 capsulotomy 修補、iliocapsularis 是獨立肌肉）；labrum（I、III 型膠原、1–2 mm 移行區、repair 優於清創）；🔄 ligamentum teres（I、III、IV、V 型膠原、2024 缺損時牽引力下降但破壞強度弱）；🆕 神經（股神經第一支在 calcar 遠端 1–2 cm、90° 位置拉鉤最危險；LFCN 三型 sartorius 36%、posterior 32%、fan 32%；SGN 在大轉子上 5 cm；pudendal 牽引）；🆕 血管（MFCA 主供、部分人 inferior gluteal 為主、LFCA 上升支可結紮）；🔄 生物力學（屈髖伸膝 100°／屈膝 140°、伸 15–20°、步態屈 10–59°、爬樓梯 19.6–67.8°、蹲 120°、馬桶 112°、2–4 倍體重、絆倒 >8 倍）；🆕 spinopelvic（坐下骨盆後傾 20–35°、股骨屈 55–70°、每 0.8° pelvic tilt = 1° 前傾、stiff spine <10° sacral slope 變化）；檢查（四大疼痛來源、前外後鑑別、scour、Stinchfield、Ling、Ober、Thomas、Beighton）；影像（spinopelvic 站坐側位、超音波、注射後 PJI 風險、CT subspine、MRA 為 labral 標準、T1 骨折 99%、MARS MRI、CNN）。"
 ---
 
-> **對照：**OKU 14 [CH39 Anatomy and Biomechanics, Evaluation, Clinical Examination, and Imaging of the Hip]({{< relref "/chapter_39.md" >}}) → OKU 15 **Ch.43**（章名相同；頁數 **10 → 14**；作者 Eric L. Smith, Vincenzo Antonio Bonaddio, Stephanie Marie Clegg）｜PDF 14 頁
+> **對照：** OKU 14 [CH39 Anatomy and Biomechanics, Evaluation, Clinical Examination, and Imaging of the Hip]({{< relref "/chapter_39.md" >}}) → OKU 15 **Ch.43**（章名相同；頁數 **10 → 14**；作者 Eric L. Smith, Vincenzo Antonio Bonaddio, Stephanie Marie Clegg）｜PDF 14 頁
 >
-> **來源說明：**掃描檔，本頁根據 OCR 文字整理；Table 1 肌肉表 OCR 錯位，僅摘要分區。
+> **來源說明：** 掃描檔，本頁根據 OCR 文字整理；Table 1 肌肉表 OCR 錯位，僅摘要分區。
 >
 > **閱讀方式：**🆕 新增；🔄 改變；✅ 一致；❌ OKU 15 不再涵蓋。
 >
-> 💡 **讀法建議：**OKU 14 偏重 labrum／ligamentum teres 與 ROM；OKU 15 **大幅擴充骨性發育、關節囊韌帶、神經血管（手術風險）與 spinopelvic**。最常考的新數字：**LFCN 三型（36／32／32%）、SGN 大轉子上 5 cm、股神經 calcar 遠端 1–2 cm 與 90° 拉鉤、MFCA 主供、每 0.8° pelvic tilt = 1° 前傾、stiff spine <10°、頸前傾 9.73°／頸幹角 129.23°**。另注意本章 **Wiberg 正常 25–35°**，而 [Ch.44]({{< relref "/oku15/chapter_44.md" >}}) 寫 25–40°。
+> 💡 **讀法建議：** OKU 14 偏重 labrum／ligamentum teres 與 ROM；OKU 15 **大幅擴充骨性發育、關節囊韌帶、神經血管（手術風險）與 spinopelvic**。最常考的新數字：**LFCN 三型（36／32／32%）、SGN 大轉子上 5 cm、股神經 calcar 遠端 1–2 cm 與 90° 拉鉤、MFCA 主供、每 0.8° pelvic tilt = 1° 前傾、stiff spine <10°、頸前傾 9.73°／頸幹角 129.23°**。另注意本章 **Wiberg 正常 25–35°**，而 [Ch.44]({{< relref "/oku15/chapter_44.md" >}}) 寫 25–40°。
 
 ## 0. 考點變更總表
 

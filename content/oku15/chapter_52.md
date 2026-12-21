@@ -8,13 +8,13 @@ weight: 52
 summary: "OKU 15 新章（作者 Alaia、Magister）。對位：mechanical axis（股骨頭 → 距骨中心）、mLDFA 與 mMPTA 正常 85–90°；評估（生長、骨齡、痛 vs 不穩、thrust、contracture、WB AP／lateral／patellar／30° PA＋long-leg AP、矢狀需 lateral long-leg）；保守（unloader brace 兩個 RCT、可作為截骨的診斷模擬）；四種截骨 DFO、HTO、TTO、SRO（opening、closing、redirectional）；三類適應症（OA 或變形、offloading、不穩）；在變形部位截骨、joint line obliquity 不良；varus → HTO、valgus → DFO，>10° 或雙處 → dual-level；適應症（活躍、BMI <30、單腔室、能配合）；絕對禁忌（多腔室、半脫位、>10° 屈曲攣縮或 <90° 屈曲、發炎性）；相對禁忌（>60 歲、骨鬆、opening wedge 吸菸）；opening vs closing 優缺點、外側 closing HTO 需腓骨截骨；矯正角計算、Fujisawa 62%；SRO（ACLR 失敗、前移 >5 mm、PTS >12–13° 矯正到 <4–8°、supra／trans／infratubercular）；TTO（TT-TG <20 mm 正常、45° 1:1、60° 偏前移、Maquet、Elmslie-Trillat）；固定與植骨（無優劣）；結果（早期併發症 40–50%、5 年存活 75–90%、HTO 10 年 75%、RTS 60–80%、SRO 再斷 4–8%、TTO RTS 80–90%、失敗 5–8%、併發症 10–30%、骨折 <5%、TTO 腔室症候群）；合併軟骨修復 >1,000 例再手術減少；PSI（CT、精準、減少時間與輻射，但結果與準確度與傳統無差，複雜多平面可能有益）。"
 ---
 
-> **對照：**OKU 14 無對應章節（截骨內容散見於 [CH44 Cartilage]({{< relref "/chapter_44.md" >}})、[CH46 Knee Arthritis]({{< relref "/chapter_46.md" >}})）→ OKU 15 **Ch.52**（🆕 新章；作者 Michael Alaia、Steven Magister）｜PDF 16 頁
+> **對照：** OKU 14 無對應章節（截骨內容散見於 [CH44 Cartilage]({{< relref "/chapter_44.md" >}})、[CH46 Knee Arthritis]({{< relref "/chapter_46.md" >}})）→ OKU 15 **Ch.52**（🆕 新章；作者 Michael Alaia、Steven Magister）｜PDF 16 頁
 >
-> **來源說明：**掃描檔，本頁根據 OCR 文字整理。
+> **來源說明：** 掃描檔，本頁根據 OCR 文字整理。
 >
-> **閱讀方式：**本章為全新章節，以 high-yield 考點整理呈現。
+> **閱讀方式：** 本章為全新章節，以 high-yield 考點整理呈現。
 >
-> 💡 **讀法建議：**整章是「截骨原則」，數字題很集中：**mLDFA／mMPTA 85–90°、BMI <30、>10° 屈曲攣縮或 <90° 屈曲 = 絕對禁忌、>60 歲相對禁忌、>10° 變形考慮 dual-level、Fujisawa 62%、SRO（前移 >5 mm、PTS >12–13° → <4–8°）、TTO 45° = 1:1、60° 偏前移、TT-TG <20 mm 正常、5 年存活 75–90%、HTO 10 年 75%、併發症 10–30%、骨折 <5%**。注意 **Ch.51 的 TTO 與 Ch.47 的 SRO 在這裡有更完整的參數**。
+> 💡 **讀法建議：** 整章是「截骨原則」，數字題很集中：**mLDFA／mMPTA 85–90°、BMI <30、>10° 屈曲攣縮或 <90° 屈曲 = 絕對禁忌、>60 歲相對禁忌、>10° 變形考慮 dual-level、Fujisawa 62%、SRO（前移 >5 mm、PTS >12–13° → <4–8°）、TTO 45° = 1:1、60° 偏前移、TT-TG <20 mm 正常、5 年存活 75–90%、HTO 10 年 75%、併發症 10–30%、骨折 <5%**。注意 **Ch.51 的 TTO 與 Ch.47 的 SRO 在這裡有更完整的參數**。
 
 ## 0. High-yield 速覽
 

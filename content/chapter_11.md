@@ -28,15 +28,15 @@ summary: "本章回顧電腦輔助骨科手術的核心建構元素、三維定�
 | 建模流程 | **segmentation（分割）** → **3D reconstruction（三維重建）** | 以 atlas 版本進行 **parametrization（參數化）** 與 **morphing（形變調整）** |
 | 精度來源 | 病人專屬解剖，誤差少 | 需靠 kinematics registration 逼近病人解剖 |
 
-**分割**以演算法從影像資料中取出代表一或多個骨或組織的資料點子集；以骨為例，因密度高，可將 CT 中 <span style="color:#22d3ee">Hounsfield unit（HU）</span> 高於某一門檻的所有點納入，軟組織位於較低 HU 區間，金屬植入物則位於相反極端。**重建**於分割後資料上建立虛擬 3D 模型：**Volumetric model（體積模型）**由大量極小立方塊（voxels）構成；**Surface model（表面模型）**較常用且運算效率高，為中空模型僅含表面，由互連的平面三角形組成。CT、MRI 乃至一般 X 光資料，皆可透過 <span style="color:#e2e8f0">DICOM</span>（Digital Imaging and Communications in Medicine）格式存取或傳輸。
+**分割**以演算法從影像資料中取出代表一或多個骨或組織的資料點子集；以骨為例，因密度高，可將 CT 中 <span style="color:#22d3ee">Hounsfield unit（HU）</span> 高於某一門檻的所有點納入，軟組織位於較低 HU 區間，金屬植入物則位於相反極端。**重建**於分割後資料上建立虛擬 3D 模型：**Volumetric model（體積模型）** 由大量極小立方塊（voxels）構成；**Surface model（表面模型）** 較常用且運算效率高，為中空模型僅含表面，由互連的平面三角形組成。CT、MRI 乃至一般 X 光資料，皆可透過 <span style="color:#e2e8f0">DICOM</span>（Digital Imaging and Communications in Medicine）格式存取或傳輸。
 
 ### 1.2 病人專屬 PSI 與 Kinematic Registration
 
-在影像式骨模型之上，可用一般或客製化的 CAD 工具為病人準備手術計畫，產物可以是**一個或多個 PSI**（patient-specific instrumentation，病人專屬器械），形式如帶槽的切骨塊（例如 TKA 用），通常以**積層製造（3D 列印）**打造，使其在手術中以單一方向吻合病人的骨輪廓。
+在影像式骨模型之上，可用一般或客製化的 CAD 工具為病人準備手術計畫，產物可以是**一個或多個 PSI**（patient-specific instrumentation，病人專屬器械），形式如帶槽的切骨塊（例如 TKA 用），通常以**積層製造（3D 列印）** 打造，使其在手術中以單一方向吻合病人的骨輪廓。
 
 > **Pearl**：PSI 的最大優勢在於**手術室內不需要追蹤或機器人系統**——只需一套客製切骨塊即可取代傳統器械組中動輒數百件的器械；但**術前規劃與 PSI 製造必須 involve 商業製造商**。
 
-在非影像式系統中，術中測量值協助 morphing，包括髖關節中心與膝關節線的**位置與距離**、每一髁（condyle）的**最遠端點**、上髁（epicondyles）之間的**距離**。此過程稱為 <span style="color:#e2e8f0">kinematic registration（運動學註冊）</span>**，本質是骨模型的近似縮放與形變；再藉由追蹤不同骨段之間相對位姿（relative pose，即位置與方向）的運動，估計髖、膝、踝關節中心，並據此在虛擬電腦空間中決定機械軸。
+在非影像式系統中，術中測量值協助 morphing，包括髖關節中心與膝關節線的**位置與距離**、每一髁（condyle）的**最遠端點**、上髁（epicondyles）之間的**距離**。此過程稱為 <span style="color:#e2e8f0">kinematic registration（運動學註冊）</span>，本質是骨模型的近似縮放與形變；再藉由追蹤不同骨段之間相對位姿（relative pose，即位置與方向）的運動，估計髖、膝、踝關節中心，並據此在虛擬電腦空間中決定機械軸。
 
 ### 1.3 三維定位與追蹤 (Three-Dimensional Localization and Tracking)
 
@@ -48,7 +48,7 @@ summary: "本章回顧電腦輔助骨科手術的核心建構元素、三維定�
 
 ### 1.4 註冊 (Registration)
 
-**註冊**是量測與運算過程，用以在 3D 空間中把虛擬骨模型與病人實體解剖相互對應；每個參考座標架也須先註冊到其所附著元件的幾何形狀。**Point-to-point（點對點）**將預選 fiducial points（基準點）逐一對應到實體解剖地標；**Surface-to-surface matching（表面對表面配對）**則將實體表面數位化，運算其與骨虛擬模型等價表面區塊的最高相關（最小誤差）匹配位置。
+**註冊**是量測與運算過程，用以在 3D 空間中把虛擬骨模型與病人實體解剖相互對應；每個參考座標架也須先註冊到其所附著元件的幾何形狀。**Point-to-point（點對點）** 將預選 fiducial points（基準點）逐一對應到實體解剖地標；**Surface-to-surface matching（表面對表面配對）** 則將實體表面數位化，運算其與骨虛擬模型等價表面區塊的最高相關（最小誤差）匹配位置。
 
 > **Danger zone（判讀陷阱）**：註冊誤差是整條「影像 → 規劃 → 執行」鏈路的共同上游來源；註冊品質不佳時，後續再精確的機器人機械精度也無法補償。因此**任何報告單一數值（如角度誤差）的機器人研究，都應檢視其註冊方式與追蹤視線條件是否可重現**。
 
@@ -79,7 +79,7 @@ ROBODOC 後來停止生產，由現代更新版本 **TSolution® One Robot**（T
 *圖 3 — Graphical models of the Monogram innovative nonce- mented tibial compo*
 此類系統中**術者以手部操作末端執行器**（攜帶旋轉磨頭、近期為 TKA 骨鋸或 THA 擴髓器）。系統同樣預先載入手術計畫（通常為 CT 影像式骨模型加上磨頭／切除器械尖端模型，呈現於電腦螢幕）。術者手部與末端執行器之間設置**六自由度 load cell**，感測術者欲移動機器人末端方向上的力與力矩。
 
-> **Pearl**：此類系統的哲學是**「術者主導方向，機器人守住邊界」**——電腦依術者動作是否遵循術前計畫與預核准切割區域，決定「允許」或「抵抗」該動作。此概念在美國由 **Mako** 大力商業化。
+> **Pearl**：此類系統的哲學是 **「術者主導方向，機器人守住邊界」**——電腦依術者動作是否遵循術前計畫與預核准切割區域，決定「允許」或「抵抗」該動作。此概念在美國由 **Mako** 大力商業化。
 
 Mako 起家以旋轉磨頭執行**單髁膝置換（unicompartmental knee arthroplasty）**骨切除，近期進展至控制髖關節置換的**擴髓器（reamer）**、膝關節磨頭，最終並在膝關節置換中由機器人末端固定**擺動式動力鋸（oscillating power saw）**。Mako 使用者介面允許術者執行表面切除；現代系統的外周器械可協助引導術者進行韌帶張力調整與間隙平衡（gap balancing）。
 

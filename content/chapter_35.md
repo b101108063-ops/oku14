@@ -29,7 +29,7 @@ summary: "本章涵蓋上肢壓迫性神經病變與手部小關節炎的診斷�
 | **<span style="color:#e2e8f0">Parsonage-Turner Syndrome</span>**<br>特發性臂神經叢炎 | 臂神經叢及其分支（肩胛上神經、腋神經、AIN、PIN 等） | 突發性劇烈肩部疼痛（71%），數天至數週後出現跨神經支配區之多發性肌無力與萎縮 | MRI 顯示神經叢/周邊神經水腫（高訊號）、束狀增厚或固有狹窄，以及肌肉萎縮 |
 
 > **Pearl（尺神經感覺保留位點之解剖鑑別）**：
-> 評估尺神經病變時，須仔細檢查手背尺側感覺。**手背尺側皮神經（<span style="color:#22d3ee">Dorsal ulnar cutaneous nerve</span>）**自手腕近端約 <span style="color:#34d399">6 cm</span> 處由尺神經主幹分出；若手背尺側感覺完整，提示壓迫部位位於較遠端的 <span style="color:#22d3ee">Guyon canal</span>；若手背尺側感覺喪失，則高機率壓迫於肘關節水平（Cubital tunnel）。
+> 評估尺神經病變時，須仔細檢查手背尺側感覺。**手背尺側皮神經（<span style="color:#22d3ee">Dorsal ulnar cutaneous nerve</span>）** 自手腕近端約 <span style="color:#34d399">6 cm</span> 處由尺神經主幹分出；若手背尺側感覺完整，提示壓迫部位位於較遠端的 <span style="color:#22d3ee">Guyon canal</span>；若手背尺側感覺喪失，則高機率壓迫於肘關節水平（Cubital tunnel）。
 
 > **Danger zone（神經不穩定與解剖束縛）**：
 > 肘隧道解離術中若需行前移術（Anterior transposition），須廣泛解剖以避免神經受到次級牽拉與束縛（tethering）。潛在束縛構造包括：內側前臂皮神經（<span style="color:#22d3ee">Medial antebrachial cutaneous nerve</span>）分支、尺動脈分支、內側肌間隔（<span style="color:#22d3ee">Medial intermuscular septum</span>）、屈肌-旋前肌起點及淺屈肌筋膜（<span style="color:#22d3ee">FDS fascia</span>）。
@@ -120,7 +120,7 @@ summary: "本章涵蓋上肢壓迫性神經病變與手部小關節炎的診斷�
 
 > **Danger zone（MCP 關節置換脫位陷阱）**：
 > MCP 關節置換術後脫位平均發生於術後 <span style="color:#34d399">1.3 年</span>，絕大多數（36/37 例）發生於**類風濕關節炎或其他發炎性關節炎**病人，主因為軟組織包膜鬆弛與缺損。
-> 若僅單純行**軟組織重建（Soft-tissue reconstruction）**來處置脫位，**成功率僅 28%**（多數再次脫位）；而改行**矽膠人工關節再置換（Revision arthroplasty to silicone）**結合軟組織穩定，成功率高達 **71%**。
+> 若僅單純行**軟組織重建（Soft-tissue reconstruction）** 來處置脫位，**成功率僅 28%**（多數再次脫位）；而改行**矽膠人工關節再置換（Revision arthroplasty to silicone）** 結合軟組織穩定，成功率高達 **71%**。
 
 <!-- FIG: 掌側背側入路與 MCP 關節 Dorsal capsule interposition 示意圖 -->
 ![掌側背側入路與 MCP 關節 Dorsal capsule interposition 示意圖](/images/oku14/ch35_p0454_fig2.jpg)
@@ -149,16 +149,16 @@ summary: "本章涵蓋上肢壓迫性神經病變與手部小關節炎的診斷�
    - WALANT 術式可降低麻醉與止血帶併發症，滿意度高。
 
 2. **Cubital Tunnel Syndrome 與神經轉移**：
-   - 區分 Guyon canal 與 Cubital tunnel 壓迫的關鍵在於**手背尺側皮神經（Dorsal ulnar cutaneous nerve）**之感覺是否保留。
+   - 區分 Guyon canal 與 Cubital tunnel 壓迫的關鍵在於**手背尺側皮神經（Dorsal ulnar cutaneous nerve）** 之感覺是否保留。
    - 原位減壓（In situ）與前移術（Anterior transposition）總體療效相當；前移術適用於神經不穩定脫位者。
    - 對於嚴重內在肌萎縮與軸突流失患者，**Supercharge end-to-side AIN 轉移至尺神經運動支**能顯著救補握力與捏力。
 
 3. **DIP 關節炎處置金標準**：
-   - **關節融合術（Arthrodesis）**為金標準，融合率 >90%。關節固定會使手部握力下降 12%-25%。
+   - **關節融合術（Arthrodesis）** 為金標準，融合率 >90%。關節固定會使手部握力下降 12%-25%。
 
 4. **PIP 關節炎處置原則**：
    - 融合術提供高度穩定度；置換術可維持部分活動度，但再手術率顯著高於融合術。
-   - **矽膠植入物（Silicone）**在 PIP 關節之長期存活率與滿意度優於非約束型熱解碳（Pyrolytic Carbon）及金屬-聚乙烯植入物。
+   - **矽膠植入物（Silicone）** 在 PIP 關節之長期存活率與滿意度優於非約束型熱解碳（Pyrolytic Carbon）及金屬-聚乙烯植入物。
    - 類風濕關節炎（RA）患者切忌使用非約束型植入物。
 
 5. **MCP 關節炎與脫位處置**：

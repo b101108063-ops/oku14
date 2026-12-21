@@ -8,9 +8,9 @@ weight: 23
 summary: "作者群全換，改寫為教科書式架構：分型 → 抗生素（時間、選擇、期間）→ 清創時機與技術 → 傷口輔助（NPWT、bead pouch）→ 局部抗生素 → 骨骼穩定 → 關閉時機 → 軟組織覆蓋（reconstructive ladder → elevator）。重要方向改變：Type III 回到「加 gram-negative 覆蓋」，可用 piperacillin-tazobactam 取代 aminoglycoside；土壤污染加 penicillin G、海水加 fluoroquinolone；清創 12–24 小時（IIIC 立即）；軟組織覆蓋 7 天內、超過 7 天每天感染風險 +16%；新增 VANCO trial、局部 aminoglycoside、白色結構需皮瓣。"
 ---
 
-> **對照：**OKU 14 [CH22 Management of Open Fractures]({{< relref "/chapter_22.md" >}}) → OKU 15 **Ch.23**（同名）｜作者：Kevin Y. Wang, Seth A. Phillips, Arun Aneja（作者群全換）
+> **對照：** OKU 14 [CH22 Management of Open Fractures]({{< relref "/chapter_22.md" >}}) → OKU 15 **Ch.23**（同名）｜作者：Kevin Y. Wang, Seth A. Phillips, Arun Aneja（作者群全換）
 >
-> **來源說明：**掃描檔，本頁根據 OCR 文字整理。
+> **來源說明：** 掃描檔，本頁根據 OCR 文字整理。
 >
 > **閱讀方式：**🆕 新增；🔄 改變；✅ 一致；❌ OKU 15 不再涵蓋。
 >

@@ -8,9 +8,9 @@ weight: 28
 summary: "OKU 14 CH28（cuff＋鈣化＋冰凍肩＋投擲肩＋不穩定）拆成兩章，本章只留 cuff、鈣化性肌腱炎、沾黏性肩囊炎（投擲肩與不穩定移到 Ch.29）。作者 Noble、Galasso、Denard。新增：無症狀撕裂盛行率、anterior cable 與脂肪退化（每 5 mm 加倍）、CSA >35°、partial tear（articular 比 bursal 多 2–3 倍、>50% 進展 4%）、in situ vs takedown、retear 危險因子 MA 與 Rotator Cuff Healing Index（≤4 分 6%、≥10 分 86.2%）、雙排 MA、rip-stop、PRP（16% vs 24%）與 BMAC、acromioplasty 11 年 RCT 翻轉（type II／III 不做 → 再手術增加）、不例行 DCE、partial repair、SCR、biologic tuberoplasty、balloon（IDE vs RCT 相反）、肌腱轉移、RSA；鈣化反應性三期、80% supraspinatus、ESWT、清創＋修補長期較好；冰凍肩四期、糖尿病盛行 13.4%、乳癌術後 ≥10%、早期手術不差、hydrodilatation、MUA vs release。刪除：Moosmayer、Avanzi、UGN vs ESWT、rESWT、COVID、PRP 補片細節。"
 ---
 
-> **對照：**OKU 14 [CH28 Rotator Cuff Disease, Calcific Tendinitis, Adhesive Capsulitis, Throwing Shoulder, and Instability]({{< relref "/chapter_28.md" >}}) → OKU 15 **Ch.28**（**拆分**：本章只含 cuff、鈣化性肌腱炎、沾黏性肩囊炎；投擲肩與不穩定見 [Ch.29]({{< relref "/oku15/chapter_29.md" >}})）｜PDF 16 頁｜作者：Matthew B. Noble, Lisa A. Galasso, Patrick J. Denard
+> **對照：** OKU 14 [CH28 Rotator Cuff Disease, Calcific Tendinitis, Adhesive Capsulitis, Throwing Shoulder, and Instability]({{< relref "/chapter_28.md" >}}) → OKU 15 **Ch.28**（**拆分**：本章只含 cuff、鈣化性肌腱炎、沾黏性肩囊炎；投擲肩與不穩定見 [Ch.29]({{< relref "/oku15/chapter_29.md" >}})）｜PDF 16 頁｜作者：Matthew B. Noble, Lisa A. Galasso, Patrick J. Denard
 >
-> **來源說明：**掃描檔，本頁根據 OCR 文字整理。
+> **來源說明：** 掃描檔，本頁根據 OCR 文字整理。
 >
 > **閱讀方式：**🆕 新增；🔄 改變；✅ 一致；❌ OKU 15 不再涵蓋。
 >
