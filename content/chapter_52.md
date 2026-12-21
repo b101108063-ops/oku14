@@ -48,16 +48,16 @@ summary: "本章整理脊椎病變的評估流程：紅旗徵狀分流、活動�
 ### 1.3 觸診 (Palpation)
 
 - 棘突（spinous process）觸診應**自枕骨基底（base of the occiput）向下至骶骨**依序進行。
-- 必須將**中線壓痛（midline tenderness）**與周圍軟組織壓痛區分開。
+- 必須將**中線壓痛（midline tenderness）** 與周圍軟組織壓痛區分開。
 - 腰椎棘突若可觸及**階梯狀落差（step-off）**，可能提示**脊椎滑脫（spondylolisthesis）**。
-- 觸診**骶髂關節與大轉子（greater trochanter）**有助於找出可能同為背痛來源的病灶。
+- 觸診**骶髂關節與大轉子（greater trochanter）** 有助於找出可能同為背痛來源的病灶。
 
 ### 1.4 神經學檢查的核心地位
 
 完整的神經學檢查是脊椎理學檢查的**核心**：神經根與脊髓病變——如 <span style="color:#e2e8f0">radiculopathy（神經根病變）</span> 與 <span style="color:#e2e8f0">myelopathy（脊髓病變）</span>——是最常見的神經學表現。
 
 - 檢查應先以**快速檢查腦神經 II 至 XII** 開始，可提供任何既有**腦幹或上運動神經元病變**的線索。
-- 感覺檢查是神經學檢查的關鍵，必須徹底理解**感覺皮節（dermatome）**分佈。
+- 感覺檢查是神經學檢查的關鍵，必須徹底理解**感覺皮節（dermatome）** 分佈。
 
 <!-- FIG: 圖 1 — 上肢與下肢感覺皮節分佈示意圖（Reproduced with permission from Standaert G, Herring SA, Sinclair JD, in Rothman-Simeone and Herkowitz's The Spine, ed 7. Elsevier, 2018. Also special credit to American Spinal Injury Association: International Standards for Neurological Classification of Spinal Cord Injury, revised 2019.） -->
 ![圖 1 — 上肢與下肢感覺皮節分佈示意圖（Reproduced with permission from Standaert G, Herring SA, Sinclair JD, in Rothman-Simeone and Herkowitz's The Spine, ed 7. Elsevier, 2018. Also special credit to American Spinal Injury Association: International Standards for Neurological Classification of Spinal Cord Injury, revised 2019.）](/images/oku14/ch52_p0667_fig1.jpg)
@@ -121,7 +121,7 @@ summary: "本章整理脊椎病變的評估流程：紅旗徵狀分流、活動�
 | **S2** | 趾屈曲 | 足外側、小趾 | — |
 
 
-- **深部肌腱反射**（deep tendon reflexes）可協助定位病灶並區分上、下運動神經元損傷：**反射減弱**見於下運動神經元疾病，**反射亢進（brisk）**見於上運動神經元疾病；反射以 **0+ 至 4+** 分級，**2+ 為正常**。
+- **深部肌腱反射**（deep tendon reflexes）可協助定位病灶並區分上、下運動神經元損傷：**反射減弱**見於下運動神經元疾病，**反射亢進（brisk）** 見於上運動神經元疾病；反射以 **0+ 至 4+** 分級，**2+ 為正常**。
 
 > **Danger zone**：臨床常見「肌力正常、反射減弱」的組合；若只做肌力而未測反射，容易漏掉下運動神經元（神經根）病變。
 

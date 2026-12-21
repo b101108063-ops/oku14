@@ -8,13 +8,13 @@ weight: 34
 summary: "OKU 15 新增章（作者 Garrett、Rothermich），OKU 14 沒有對應章。重點：早期 18 年回顧輕微併發症 11%；北美最常見適應症 = 游離體、亞洲 = OCD；仰臥／側躺／俯臥優缺點；先從 soft spot 打 30 mL；七個 portal 的定位與神經距離（PAL 橈神經 34／36 mm、DAL PIN 28 mm、soft spot LABCN 21 mm、anteromedial MABCN 約 5 mm、PAM 尺神經約 13 mm、posterior 尺神經約 20 mm、posterolateral PABCN 14／13 mm）；最常見併發症 = 術後僵硬、最常傷尺神經。Capitellar OCD：男女比 42:4、55% 需手術、X 光 50% 正常、MRI 96% vs CT 100%（游離體 65% vs 90%）、CT 抓到 89 個次發變化 MRI 只抓 57%；分類（1979 X 光三級、Timmerman-Andrews 20–200、1998 關節鏡五級、ICRS 四級、2014 MRI 五期）；穩定未成熟保守 50–90% 癒合；清創＋microfracture 復健 26 週、投手 8–9 個月、RTS 71–85%、小病灶 85% vs 大病灶 OA 75%、長期 46% 日常痛；骨軟骨移植（<1 cm² 單一 plug、inferior medial trochlear ridge、autograft 回原等級 94%、RTS 95%、5.9 個月）。VEO：內側 64 N·m、外側 500 N、5,000°/s、bounce 與 arm bar test、UCL 不足 = 相對禁忌、關閉吸引保護尺神經、可切 ≤3 mm 有爭議、RTP >80%／97%／77%（18% 之後 UCL 不足）。Arthrofibrosis：關節鏡鬆解 ROM +60°、92% 好或優。"
 ---
 
-> **對照：**OKU 14 **無對應章節** → OKU 15 **Ch.34**（🆕 全新）。相關內容在 OKU 14 分散於 [CH31]({{< relref "/chapter_31.md" >}})（關節鏡 osteocapsular arthroplasty、四步驟）與 [CH32]({{< relref "/chapter_32.md" >}})（VEO 機轉）。｜PDF 16 頁｜作者：Christopher H. Garrett, Marcus A. Rothermich
+> **對照：** OKU 14 **無對應章節** → OKU 15 **Ch.34**（🆕 全新）。相關內容在 OKU 14 分散於 [CH31]({{< relref "/chapter_31.md" >}})（關節鏡 osteocapsular arthroplasty、四步驟）與 [CH32]({{< relref "/chapter_32.md" >}})（VEO 機轉）。｜PDF 16 頁｜作者：Christopher H. Garrett, Marcus A. Rothermich
 >
-> **來源說明：**掃描檔，本頁根據 OCR 文字整理。
+> **來源說明：** 掃描檔，本頁根據 OCR 文字整理。
 >
-> **閱讀方式：**全新章節，以 high-yield 摘要呈現；🆕 標示 OKU 14 完全沒有的考點，🔄 標示與 OKU 14 其他章或 OKU 15 Ch.32–33 說法不同之處。
+> **閱讀方式：** 全新章節，以 high-yield 摘要呈現；🆕 標示 OKU 14 完全沒有的考點，🔄 標示與 OKU 14 其他章或 OKU 15 Ch.32–33 說法不同之處。
 >
-> 💡 **讀法建議：**本章三大考點：**① Table 1 portal 定位與神經距離**（必背：PAL 對橈神經、DAL 對 PIN、anteromedial 離 MABCN 只有約 5 mm、曾轉位尺神經是相對禁忌）；**② capitellar OCD**（X 光 50% 正常、CT 抓次發變化比 MRI 好、五套分類、清創 vs 骨軟骨移植的 RTS 數字）；**③ VEO**（UCL 不足是切骨刺的相對禁忌、切太多 → UCL 應力增加）。注意與 Ch.33 的數字並存（VEO 77%／18%、OCD 1 cm 規則）。
+> 💡 **讀法建議：** 本章三大考點：**① Table 1 portal 定位與神經距離**（必背：PAL 對橈神經、DAL 對 PIN、anteromedial 離 MABCN 只有約 5 mm、曾轉位尺神經是相對禁忌）；**② capitellar OCD**（X 光 50% 正常、CT 抓次發變化比 MRI 好、五套分類、清創 vs 骨軟骨移植的 RTS 數字）；**③ VEO**（UCL 不足是切骨刺的相對禁忌、切太多 → UCL 應力增加）。注意與 Ch.33 的數字並存（VEO 77%／18%、OCD 1 cm 規則）。
 
 ## 0. 本章考點總表
 

@@ -8,9 +8,9 @@ weight: 33
 summary: "OKU 14 CH32 的改寫版（作者 Dugas、Hardaway）。外上髁炎：危險因子、無症狀者 37% MRI 異常、1–2 年自然緩解、wrist extension splint 優於 counterforce strap、≥3 次術前類固醇 = 翻修最大危險因子、PRP vs CSI（1 個月 CSI 好、3 與 6 個月 PRP 好）、release 比 débridement 晚 2 週回工作、約 10% 需手術；🆕 內上髁炎（五條肌腱、>90% 保守成功、>65 歲與肥胖需手術、尺神經病變為唯一影響結果因子、成功 66–100%、併發症 4.3%）；🆕 三頭肌腱病（30–50 歲男、fleck sign、部分撕裂 <50% 保守、再手術 13.1%）；二頭肌（抽菸最大危險因子、<50% 保守、單切口 LABCN 多且屈曲力少 10%、LABCN 達 20%、indomethacin 異位骨連接 0.96% vs 37.5%）；🆕 投擲傷：肘 45 N·m、UCL 三束、moving valgus 120–70°、GIRD、超音波 2.4 mm 與 1 mm、部分撕裂 PRP 2 次 RTS 96%、flexor mass strain、lacertus syndrome、VEO（RTS 77%、18% 之後做 UCL 重建）、投手尺神經炎（皮下轉位、MLB 原等級 56%）、olecranon stress fracture（6.5／7.3 mm 螺絲、65.7%、314 天）、capitellar OCD（ROM 少 >20° = 不穩、≤1 cm 單一 plug、自體骨軟骨 RTS 97%）、內上髁撕脫（≥5 mm 固定、96% 癒合）；UCL repair 復活（近端或遠端、組織好）、modified Jobe vs docking、重建 RTP 83% vs repair 92%（6.7 個月）。刪除 LUCL／PLRI 重建與 palmaris 缺如率。"
 ---
 
-> **對照：**OKU 14 [CH32 Tendinopathy, Throwing Injuries, and Elbow Ligament Reconstruction]({{< relref "/chapter_32.md" >}}) → OKU 15 **Ch.33**（章名改為 Elbow Tendinopathy…，**作者更換**；投擲傷擴寫成 7 個疾病；**LUCL／PLRI 重建移除**）｜PDF 18 頁｜作者：Jeffrey R. Dugas, Austin T. Hardaway
+> **對照：** OKU 14 [CH32 Tendinopathy, Throwing Injuries, and Elbow Ligament Reconstruction]({{< relref "/chapter_32.md" >}}) → OKU 15 **Ch.33**（章名改為 Elbow Tendinopathy…，**作者更換**；投擲傷擴寫成 7 個疾病；**LUCL／PLRI 重建移除**）｜PDF 18 頁｜作者：Jeffrey R. Dugas, Austin T. Hardaway
 >
-> **來源說明：**掃描檔，本頁根據 OCR 文字整理。
+> **來源說明：** 掃描檔，本頁根據 OCR 文字整理。
 >
 > **閱讀方式：**🆕 新增；🔄 改變；✅ 一致；❌ OKU 15 不再涵蓋。
 >
@@ -209,7 +209,7 @@ summary: "OKU 14 CH32 的改寫版（作者 Dugas、Hardaway）。外上髁炎�
 - X 光：後內側骨刺、游離體；MRI 看游離體與其他軟組織。
 - **保守**（看賽季與病程）：休息、停投、消炎藥、可考慮關節內類固醇。
 - **手術**：過去開放，**現在偏好關節鏡**（仰臥、俯臥或側躺）。
-  - 由 **soft spot lateral portal（radial head、外上髁、olecranon 之間）**注入生理食鹽水；先看前區、外側溝，再用 posterolateral 與 direct posterior portal 看後區。
+  - 由 **soft spot lateral portal（radial head、外上髁、olecranon 之間）** 注入生理食鹽水；先看前區、外側溝，再用 posterolateral 與 direct posterior portal 看後區。
   - 先取游離體，再用 burr（必要時窄骨鑿）切除後內側骨刺。
   - 🆕 **只切骨刺、不切原生 olecranon，否則會造成不穩定**。
   - 術後 sling、早期 ROM；**6 週後上肢 plyometrics** → interval throwing。

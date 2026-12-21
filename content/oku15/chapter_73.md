@@ -8,9 +8,9 @@ weight: 73
 summary: "OKU 14 CH65 改寫（作者 Pearce、Nasreddine；18 頁）。🆕 sport specialization 與 burnout（2024 SR 早專項短期表現好但長期負相關；1,283 人：overuse 與私人教練 → 焦慮憂鬱）；🆕 Little Leaguer's shoulder（平均 12.8 歲、66.6% 壓痛、MRI 96% 陽性、GIRD 16–30%、休 2–3 個月、93% 回原水準）；🆕 GIRD（15–25°、sleeper stretch）；前方不穩（15–20%、12–16 歲復發最高、復位前先照片排除 physis 骨折、14–18 歲保守 70% vs 手術 13%、Hill-Sachs 與 <16 歲高風險、年齡最強預測、engaging Hill-Sachs → remplissage、骨缺損 → Latarjet）；🆕 MDI（PT ≥6 個月）；🆕 SLAP（2024 meta repair = tenodesis、精英過頭運動員 tenodesis 較差）；Little Leaguer's elbow（≤10 歲、late cocking、PT 4–8 週、肩 ROM 差 5–10° 內再漸進回投 4–8 週）；內上髁（9–14 歲投手、絕對：卡關節、開放、尺神經、相對：不穩、2–10 mm、prone 多約 30 分鐘、2024 propensity 無差、AP 約 8 mm 保守痛較少外觀較好 95 vs 87、手術 15% 降級）；🆕 UCL（RTP 84.3%、併發症 3.9%、再手術 1.8%）；🆕 capitellar OCD（13–16 歲、2.2／100,000 vs 膝 9.5–29、踝 2–4.6、45° radiocapitellar view、穩定 3–6 個月、<2 cm² OAT 由外側 trochlear flange、>2 cm² OCA、in situ 77%）；骨盆撕脫（>3 cm 不癒合、2023 719 例 14.6 歲、男 78%、足球 38%、AIIS 最常、高 BMI）；ACL（>12 週延遲 → 半月板軟骨傷、allograft 增強失敗較多、對側 7%、BEAR 2 年非劣、2024 repair 再斷與取內固定多、guided growth、LET 股骨固定在 physis 遠側、適應：年幼、recurvatum >10°、Beighton >5、碰撞、高級 pivot、brace 一半）；🆕 多韌帶（應力片區分 physis、PLC 52% 但完全 14%、5,174 例年齡 BMI 接觸）；tibial spine（2024 SR 男、12 歲、arthrofibrosis 最常、螺釘 = 縫線、328 例前緣殘餘移位不影響、半月板 40–70%、35% 合併傷、近 90% 需處理）；discoid（股骨外髁 squaring、外側關節間隙、腓骨頭高度、MRI 敏感 75% 特異 50% → 關節鏡）；膝 OCD（9.5／100,000、男 15.4 女 3.3、12–13 歲、1,004 膝、多項運動 68.1%、籃球與足球、保守 3–6 個月 49–100%、6 週內 drilling、RTS 8.1 vs 3.7 個月、MFC 較好、in situ 11.3 年 72%、LFC 失敗）；踝 OCD（保守 46–67%、2022 67%、年齡與 grade III、<150 mm² microfracture、drilling 79% vs fixation 50% vs reconstruction 20%）；🆕 心理準備（約 55% 因生活或心理、怕再傷最常）。"
 ---
 
-> **對照：**OKU 14 [CH65 Pediatric Athletic Injuries]({{< relref "/chapter_65.md" >}}) → OKU 15 **Ch.73**（章名相同；作者 Stephanie S. Pearce、Adam Nasreddine）｜PDF 18 頁
+> **對照：** OKU 14 [CH65 Pediatric Athletic Injuries]({{< relref "/chapter_65.md" >}}) → OKU 15 **Ch.73**（章名相同；作者 Stephanie S. Pearce、Adam Nasreddine）｜PDF 18 頁
 >
-> **來源說明：**掃描檔，本頁根據 OCR 文字整理。
+> **來源說明：** 掃描檔，本頁根據 OCR 文字整理。
 >
 > **閱讀方式：**🆕 新增；🔄 改變；✅ 一致；❌ OKU 15 不再涵蓋。
 >

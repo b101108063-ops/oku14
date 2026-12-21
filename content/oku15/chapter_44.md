@@ -8,13 +8,13 @@ weight: 44
 summary: "OKU 14 CH40（Early Degenerative Conditions of the Hip）改名為 Hip Preservation 並大幅縮短（12 → 8 頁，作者 Pettit、Salata）。保留影像量測（hip center 外移 >10 mm、coxa profunda vs protrusio、crossover、Tönnis 0–10°、LCEA 25–40°、ACEA <20°、alpha 角 X 光 >42° 提示異常、>55° = cam）；🆕 FAI 型態分布 cam 47.6%、mixed 44.5%、pincer 7.9%；多數 FAI 不會變 OA；🆕 手術適應症：labral 撕裂痛＋骨性異常＋關節間隙 ≥2 mm、保守 3 個月；🆕 10 年 PRO 改善但 1/3 轉 THA（高齡、間隙 ≤2 mm、需 acetabular microfracture）；labral repair 優於清創；🆕 dysplasia 定義（Tönnis >10°、LCEA <20°、ACEA <20°、borderline 20–25°）、dial test；🆕 osteonecrosis 移入（美國每年 2–3 萬例、Ficat／ARCO／UPenn 表、雙磷酸鹽證據少、statin＋core decompression、血管化骨移植 5 年 80%、一半要對側 THA）。刪除 OKU 14 的 Beck 分型、FASHIoN、預後因子、PAO 技術與存活率、Tönnis 分級對 PAO 結果等。"
 ---
 
-> **對照：**OKU 14 [CH40 Early Degenerative Conditions of the Hip]({{< relref "/chapter_40.md" >}}) → OKU 15 **Ch.44**（**改名為 Hip Preservation、頁數 12 → 8**；新增 **osteonecrosis of the femoral head**）｜PDF 8 頁｜作者：David P. Pettit, Michael J. Salata
+> **對照：** OKU 14 [CH40 Early Degenerative Conditions of the Hip]({{< relref "/chapter_40.md" >}}) → OKU 15 **Ch.44**（**改名為 Hip Preservation、頁數 12 → 8**；新增 **osteonecrosis of the femoral head**）｜PDF 8 頁｜作者：David P. Pettit, Michael J. Salata
 >
-> **來源說明：**掃描檔，本頁根據 OCR 文字整理。
+> **來源說明：** 掃描檔，本頁根據 OCR 文字整理。
 >
 > **閱讀方式：**🆕 新增；🔄 改變；✅ 一致；❌ OKU 15 不再涵蓋。
 >
-> 💡 **讀法建議：**本章變成「入門版」：影像量測與三大疾病（FAI、dysplasia、osteonecrosis）的定義與處理原則。OKU 14 的 **Beck 分型、FASHIoN RCT、預後因子、PAO 存活率與 Tönnis 對 PAO 結果、PAO 併發症**全部刪除 —— 考 OKU 14 範圍仍需看舊筆記。新必背：**FAI 型態比例 47.6／44.5／7.9%、手術需 ≥2 mm 關節間隙、10 年 1/3 轉 THA、dysplasia 定義（LCEA <20°、borderline 20–25°）、血管化骨移植 5 年 80%**。注意本章兩個 alpha 角數字：**X 光 >42° 提示 head-neck offset 異常；>55° 為 cam 形態**。
+> 💡 **讀法建議：** 本章變成「入門版」：影像量測與三大疾病（FAI、dysplasia、osteonecrosis）的定義與處理原則。OKU 14 的 **Beck 分型、FASHIoN RCT、預後因子、PAO 存活率與 Tönnis 對 PAO 結果、PAO 併發症**全部刪除 —— 考 OKU 14 範圍仍需看舊筆記。新必背：**FAI 型態比例 47.6／44.5／7.9%、手術需 ≥2 mm 關節間隙、10 年 1/3 轉 THA、dysplasia 定義（LCEA <20°、borderline 20–25°）、血管化骨移植 5 年 80%**。注意本章兩個 alpha 角數字：**X 光 >42° 提示 head-neck offset 異常；>55° 為 cam 形態**。
 
 ## 0. 考點變更總表
 
@@ -187,7 +187,7 @@ summary: "OKU 14 CH40（Early Degenerative Conditions of the Hip）改名為 Hip
 ## 5. OKU 14 CH40 中 OKU 15 不再列出的內容 ❌
 
 - ❌ False-profile 拍法（站立、骨盆後旋 65°）；仰臥屈髖 95–120°、屈 90° 測內外旋。
-- ❌ **PART（prone apprehension relocation test）**與 3 點鐘髖臼前傾相關。
+- ❌ **PART（prone apprehension relocation test）** 與 3 點鐘髖臼前傾相關。
 - ❌ **Beck 軟骨（malacia、debonding、cleavage、defect）與 labrum（degeneration、full-thickness tear、detached、ossified）分型**。
 - ❌ **無症狀志願者 69% MRI 有 labral 撕裂**。
 - ❌ Cam 與青少年高衝擊運動的骺板應力；pincer 1824 年 protrusio、女性較多。

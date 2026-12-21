@@ -8,13 +8,13 @@ weight: 38
 summary: "由 OKU 14 CH35 拆出的神經章（作者 Isaacs、Adsit），由壓迫症候群改寫成「神經生理＋正中、尺、橈、指神經的外傷與壓迫」。🆕 saltatory conduction、fascicle 是可操作的最小單位（perineurium = 血腦屏障延伸）、neurotmesis／axonotmesis／neurapraxia（約 3 個月恢復）、再生 1 mm/d；正中：開放傷 = 斷裂直到證明不是、3 週後才做 NCS／EMG、閉鎖傷觀察 3–6 個月；CTS 男 0.6–4.3%、女 3.0–5.8%、pronator 1/10；US CSA >10 mm² 支持診斷、EDS 較敏感但 US 較特異與 PPV 較高、US 確診者較早手術；Parsonage-Turner hourglass constriction；🆕 修補技術：microsuture、connector、Nerve Tape（FDA）、fibrin glue（約 1/3 失敗）；PNA 可到 7 cm、與 autograft 同效（另一系列 >3 cm 或 >3 mm 較差）、autograft >5–6 cm 也較差；ECRB→AIN、ADM 支→thenar；scar barrier（SIS、collagen、amnion、HA-alginate）；尺：遠端傷 pseudoclawing 較明顯、背側支感覺喪失 = 較近端病灶、AIN→ulnar（end-to-end vs supercharge）、opponens→deep ulnar、Zancolli lasso、pinch 重建；橈：肱骨幹骨折 12% 麻痺、4–6 個月探查、保守恢復 77%、晚探查 68.1% vs 早探查 87.2%、卡住 10.5%、斷裂 26.8%、sural 取腱 25% 持續痛、>6 cm 預後差、FCR／FDS→ECRB／PIN；指神經：conduit vs PNA ≤12 mm 相同、更長 PNA 較好、conduit 失敗 3 倍。OKU 14 的 CTS 注射、ECTR 成本、WALANT、Cochrane 等刪除。"
 ---
 
-> **對照：**OKU 14 [CH35 Neuropathies and Hand Arthritis]({{< relref "/chapter_35.md" >}}) → OKU 15 **Ch.38**（**拆分**：本章為神經；手腕關節炎見 [Ch.37]({{< relref "/oku15/chapter_37.md" >}})）｜PDF 12 頁｜作者：Jonathan E. Isaacs, Matthew H. Adsit
+> **對照：** OKU 14 [CH35 Neuropathies and Hand Arthritis]({{< relref "/chapter_35.md" >}}) → OKU 15 **Ch.38**（**拆分**：本章為神經；手腕關節炎見 [Ch.37]({{< relref "/oku15/chapter_37.md" >}})）｜PDF 12 頁｜作者：Jonathan E. Isaacs, Matthew H. Adsit
 >
-> **來源說明：**掃描檔，本頁根據 OCR 文字整理。
+> **來源說明：** 掃描檔，本頁根據 OCR 文字整理。
 >
 > **閱讀方式：**🆕 新增；🔄 改變；✅ 一致；❌ OKU 15 不再涵蓋。
 >
-> 💡 **讀法建議：**OKU 14 CH35 的神經部分以「壓迫症候群＋臨床研究數字」為主（CTS 注射 84% vs 97%、ECTR 貴 44%、SETS 93%）；OKU 15 **改成周邊神經外傷與重建的教科書章**。新考點：**神經損傷分類與 1 mm/d、外傷後 3 週才做電診斷、CTS 超音波 CSA >10 mm²、PNA vs autograft（≤5–7 cm 同效）、橈神經麻痺早探查 87.2% vs 晚探查 68.1%、指神經 conduit vs PNA 的 12 mm 切點**。肘管與橈隧道的細節請搭配 [Ch.32]({{< relref "/oku15/chapter_32.md" >}})。
+> 💡 **讀法建議：** OKU 14 CH35 的神經部分以「壓迫症候群＋臨床研究數字」為主（CTS 注射 84% vs 97%、ECTR 貴 44%、SETS 93%）；OKU 15 **改成周邊神經外傷與重建的教科書章**。新考點：**神經損傷分類與 1 mm/d、外傷後 3 週才做電診斷、CTS 超音波 CSA >10 mm²、PNA vs autograft（≤5–7 cm 同效）、橈神經麻痺早探查 87.2% vs 晚探查 68.1%、指神經 conduit vs PNA 的 12 mm 切點**。肘管與橈隧道的細節請搭配 [Ch.32]({{< relref "/oku15/chapter_32.md" >}})。
 
 ## 0. 考點變更總表
 

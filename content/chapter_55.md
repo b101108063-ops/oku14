@@ -154,7 +154,7 @@ MIS 的核心概念是**在達成相同手術目標的前提下，減少對後�
 | 1. 建立連結 | Mazor X 需將 **pin 置入後上髂棘（posterior superior iliac spine）**，或將 **clamp 夾在棘突（spinous process）** 上 |
 | 2. 連接機械臂 | **機器人機械臂**接上此 pin 或 clamp |
 | 3. 視覺參考系統 | 在手術床的**足側或頭側**放置 **visualization reference system**，用於偵測帶有參考座標標記的器械 |
-| 4. 三維追蹤 | **navigation cameras（導航相機）**在三維空間中偵測器械，即時得知各器械（例如 **pedicle probe、tap、screwdriver**）末端相對於病人骨性解剖的位置 |
+| 4. 三維追蹤 | **navigation cameras（導航相機）** 在三維空間中偵測器械，即時得知各器械（例如 **pedicle probe、tap、screwdriver**）末端相對於病人骨性解剖的位置 |
 | 5. 暴露與置入 | 完成規劃後以開放方式或 **stab incisions（點狀切口）** 暴露；已覆蓋無菌區的機械臂進入手術視野，IGN 系統將機械臂送至精確位置，使**擴張系統、椎弓根螺絲開孔器械、絲攻與螺絲**經機械臂末端的 **canula** 進入椎弓根 |
 | 6. 固定棒 | 所有螺絲置入後移除機械臂，可經由 **percutaneous towers（經皮連接塔）** 以 MIS 方式置棒，或採標準開放技術 |
 

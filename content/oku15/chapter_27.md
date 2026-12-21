@@ -8,9 +8,9 @@ weight: 27
 summary: "作者群全換（Boden、Gillespie 等）。架構改為：骨性解剖數值 → 四個關節 → 肌肉（含血供與神經）→ 神經血管（suprascapular、axillary nerve、axillary artery 三段）→ 理學檢查（逐項操作）→ 影像。新增：肱骨頭幾何數值（曲率半徑 24 mm、頸幹角 135°、後傾 30°、大結節低於頭 8 mm）、盂唇加深 50%、肩胛肱骨節律 2:1 與 RSA 失敗、AC 穩定韌帶主次、SC 後韌帶最強、subscapularis 上 60% 腱性、axillary nerve 距肩峰 6.8 cm、axillary artery 變異 25%、serendipity view、MRI 也可準確量盂骨缺損。刪除：盛行率數字、疼痛定位鑑別、各檢查敏感度、超音波 vs MRI、COR 3 mm、Bernageau／West Point view。"
 ---
 
-> **對照：**OKU 14 [CH27 Shoulder Anatomy, Biomechanics, Clinical Evaluation, and Imaging]({{< relref "/chapter_27.md" >}}) → OKU 15 **Ch.27**（章名改為 *Anatomy **and** Biomechanics*）｜PDF 12 → 10 頁｜作者：Kyle T. Boden, David P. Pettit, John M. Apostolakos, Raymond E. Chen, Jacob G. Calcei, Robert J. Gillespie（作者群全換）
+> **對照：** OKU 14 [CH27 Shoulder Anatomy, Biomechanics, Clinical Evaluation, and Imaging]({{< relref "/chapter_27.md" >}}) → OKU 15 **Ch.27**（章名改為 *Anatomy **and** Biomechanics*）｜PDF 12 → 10 頁｜作者：Kyle T. Boden, David P. Pettit, John M. Apostolakos, Raymond E. Chen, Jacob G. Calcei, Robert J. Gillespie（作者群全換）
 >
-> **來源說明：**掃描檔，本頁根據 OCR 文字整理。
+> **來源說明：** 掃描檔，本頁根據 OCR 文字整理。
 >
 > **閱讀方式：**🆕 新增；🔄 改變；✅ 一致；❌ OKU 15 不再涵蓋。
 >
@@ -225,7 +225,7 @@ summary: "作者群全換（Boden、Gillespie 等）。架構改為：骨性解�
 | **Grashey（true AP）** | 🆕 **病人往患側轉 30°–45°**、肩胛貼片、手臂內旋 | 盂肱關節整體、**bony Bankart**、**rotator cuff 病變的肱骨頭上移**、術後 |
 | **Scapular Y（lateral）** | 前肩貼片、肩胛與片 end-on | 肩胛骨折、脫位 |
 | **Axillary lateral** | 片放肩上、**外展 ≥45°** | **創傷必要**：肱骨頭與 glenoid 關係、**準確判斷脫位**；**復位後也要拍** |
-| **Velpeau** | 🆕 無法外展時：**站立、往後仰約 30°**靠在片上 | 替代 axillary |
+| **Velpeau** | 🆕 無法外展時：**站立、往後仰約 30°** 靠在片上 | 替代 axillary |
 | **Zanca** | 對準 AC、🔄 **頭傾 10°** | AC 關節炎、osteolysis |
 | 🆕 **Serendipity** | 對準胸骨柄、**頭傾 40°** | **SC 脫位**的不對稱 |
 | **Stryker notch** | 仰臥、手放頭上、片在肩胛後、**頭傾 10°** | **Hill-Sachs** |

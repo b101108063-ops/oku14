@@ -8,9 +8,9 @@ weight: 41
 summary: "由 OKU 14 CH38（手腕骨折與顯微再植）拆出的骨折章（作者 Wilson、Sabbag），顯微與再植另見 Ch.42。🆕 遠端橈骨骨折：>65 歲不一定要手術、2 mm 關節面標準受質疑、🆕 4 vs 6 週石膏無差（建議 4 週）、功能位 vs 傳統屈腕尺偏無差、500 人閉鎖 vs 經皮 pinning 1 年無差（13% 轉 pin）、WRIST 試驗（plate 早期恢復快、12 與 24 個月無差，但依活動量校正後手術較好）、14 RCT meta（60–80 歲手術 DASH、PRWE、握力較好）、volar plate vs cast（握力 +8.32%）、🆕 2 週內手術 DASH 較好、volar rim 併發症 14%（44% 屈肌腱）、外固定牽引垂直關節面、dorsal spanning plate（17 週取出、併發症 13%）、volar plate 後早期活動（1 週副木優於 5 週石膏）、滿意門檻 59% 握力與 79% ROM、column-specific 固定。🆕 Perilunate：佔腕傷 7%、intercarpal supination 進程、greater vs lesser arc（lesser 復位喪失 24.2% vs 7%）、SL = capitate 的 acetabulum、DIC = labrum、25% SL 延遲就醫、修正 Garcia-Elias（stage 4 STT、stage 5 掌側 RL）、急性併發症（OA 30%、不穩 15%、lunate 骨壞死 12%、CRPS 11%）、急性 CTS 28%、未鬆解術後 CTS 57%、同時掌背入路併發症 17.4% vs 8.4%、合併遠端橈骨骨折的 SLIL 修不修無差。🆕 掌骨：絕對與相對適應症（短縮 >5 mm）、併發症達 50%、K-wire 尺寸、髓內螺絲（逆行、掌骨頭背側 1/3 進入）。🆕 指骨：>10% 骨折、近節最常、角度 >10° 或短縮 >2 mm、bony mallet >25%（手術多為 >50%）、經皮 pin 伸直遲滯較少、lag screw 長斜、髓內短斜與橫、動態牽引外固定。刪除 OKU 14 的 scaphoid 骨折與不癒合、boxer 角度容許等。"
 ---
 
-> **對照：**OKU 14 [CH38 Hand and Wrist Injuries, Fractures, and Reconstruction: Microsurgery and Replantation]({{< relref "/chapter_38.md" >}}) → OKU 15 **Ch.41**（**拆分**：本章為骨折與固定，章名改為 Changing Fixation Paradigms；顯微外科與再植見 [Ch.42]({{< relref "/oku15/chapter_42.md" >}})）｜PDF 16 頁｜作者：C David J. Wilson, MAJ Casey M. Sabbag
+> **對照：** OKU 14 [CH38 Hand and Wrist Injuries, Fractures, and Reconstruction: Microsurgery and Replantation]({{< relref "/chapter_38.md" >}}) → OKU 15 **Ch.41**（**拆分**：本章為骨折與固定，章名改為 Changing Fixation Paradigms；顯微外科與再植見 [Ch.42]({{< relref "/oku15/chapter_42.md" >}})）｜PDF 16 頁｜作者：C David J. Wilson, MAJ Casey M. Sabbag
 >
-> **來源說明：**掃描檔，本頁根據 OCR 文字整理。
+> **來源說明：** 掃描檔，本頁根據 OCR 文字整理。
 >
 > **閱讀方式：**🆕 新增；🔄 改變；✅ 一致；❌ OKU 15 不再涵蓋。
 >

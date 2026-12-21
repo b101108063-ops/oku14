@@ -8,9 +8,9 @@ weight: 55
 summary: "OKU 14 CH49 改寫（作者 LeDuc、Hamid、Pinzur、Schiff），篇幅由 12 頁縮為 8 頁。🆕 大量流行病學（美國 3,840 萬 11.6%、四分之一未診斷、2050 年三分之一、前糖尿病 38.0%、≥65 歲 29.2%／48.8%、$412.9B、2.6 倍、潰瘍年發生 6%、終生 19–34%、50–60% 感染、16 萬截肢、5 年死亡 >30% 與 >70%）；HbA1c 5.7／6.4／6.5；basement membrane 與 microvascular disease；檢查（鞋子、毛髮、autonomic 乾皮與甲癬、motor 爪趾、10 g monofilament）；血管（可摸到脈搏 NPV 96%、ABI ≥0.5 癒合門檻、15% 假性 ≥1.0、toe pressure 不鈣化）；影像（X 光、MRI 需合併軟組織徵象、CT 不能分感染、核醫敏感不特異、FDG-PET 可能成金標準）；實驗室（ESR 60 mm/hr、CRP 7.9 mg/L；淋巴球 <1,500、albumin <3.5、zinc <5、transferrin <200）；潰瘍（Wagner 0–2 門診、3–5 住院、Brodsky depth-ischemia、TCC 金標準但併發症多、預防性爪趾 IP 切除成形、腓腸延長過度 → 跟部潰瘍、1 年 >75% 癒合、40% 復發、最強預測 = 先前潰瘍）；感染（直接接種、probe-to-bone）；截肢（85% 由不癒合傷口、3 年 30% 對側）；Charcot（1868 tabes、1936 DM、0.3／1,000、神經創傷 vs 神經血管理論、Eichenholtz、Brodsky、Schon、適應症 = 無法以護具容納的非 plantigrade、成功約 90%、superconstruct、環形外固定）；踝骨折併發症、血糖 >200 mg/dL SSI 11.9%。刪除 TcPO2 >40、SINBAD、HbA1c ≥8、albumin <3.0、血管重建降 30%、0.56%、ESR >70、12–16 週非負重。"
 ---
 
-> **對照：**OKU 14 [CH49 The Diabetic Foot]({{< relref "/chapter_49.md" >}}) → OKU 15 **Ch.55**（章名相同；作者 Ryan LeDuc、Kamran S. Hamid、Michael S. Pinzur、Adam Paul Schiff）｜PDF 8 頁
+> **對照：** OKU 14 [CH49 The Diabetic Foot]({{< relref "/chapter_49.md" >}}) → OKU 15 **Ch.55**（章名相同；作者 Ryan LeDuc、Kamran S. Hamid、Michael S. Pinzur、Adam Paul Schiff）｜PDF 8 頁
 >
-> **來源說明：**掃描檔，本頁根據 OCR 文字整理。
+> **來源說明：** 掃描檔，本頁根據 OCR 文字整理。
 >
 > **閱讀方式：**🆕 新增；🔄 改變；✅ 一致；❌ OKU 15 不再涵蓋。
 >

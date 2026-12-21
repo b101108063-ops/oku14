@@ -8,9 +8,9 @@ weight: 57
 summary: "OKU 14 CH51 改寫（作者 Xiong、Bono），架構相同（胚胎 → 脊髓與神經根 → 骨性 → 韌帶 → 肌肉 → 血管 → 椎間盤），以新的定量解剖數字為主。🆕 胚胎時程（day 18 gastrulation、19 neural plate、22 neural tube、23–25 開始閉合、前孔 day 25、後孔 day 28、somite 4／8／12／5／5／8–10、31 對保留、下胸椎 10 週最早骨化）；conus（3 個月填滿、出生 L3、3 歲 L1–2）；CSF 140–270 mL、每日約更換 4 次；C1 sulcus arteriosus 距後結節 1 cm、transverse ligament 400–1,100 N、C7 foramen 11–35% 含椎靜脈與神經、頸 facet 軸面 ≥60°、內側 facet 至硬膜外緣約 3 mm；T4 lamina 最窄 5.8 mm、T1 pedicle 27.4°、T3–T8 7.9°、T6–7 橫突與 pedicle 齊平；腰 pedicle 14–52°、移行椎 12.7–35.6%；ALL 三層、ligamentum flavum 覆蓋頭側椎板腹面 60%；ASA 供應 80%、三區、Adamkiewicz 左側 T9–T12 供下三分之二、T6–L4；椎動脈 V1–V4、5.4% 經 C7、6.6% C5、0.4% C4（OKU 14：7.5% C7）、ponticulus posticus 7.1–9.8%；Batson 三組；椎間盤每日 25% 水分、10–20 層、30° 與 120°、外 1–2 mm 神經血管、出生 5 年內血管、成人 1 mm 終板。"
 ---
 
-> **對照：**OKU 14 [CH51 Spine Anatomy]({{< relref "/chapter_51.md" >}}) → OKU 15 **Ch.57**（章名相同；作者 Grace X. Xiong、Christopher M. Bono）｜PDF 18 頁
+> **對照：** OKU 14 [CH51 Spine Anatomy]({{< relref "/chapter_51.md" >}}) → OKU 15 **Ch.57**（章名相同；作者 Grace X. Xiong、Christopher M. Bono）｜PDF 18 頁
 >
-> **來源說明：**掃描檔，本頁根據 OCR 文字整理。
+> **來源說明：** 掃描檔，本頁根據 OCR 文字整理。
 >
 > **閱讀方式：**🆕 新增；🔄 改變；✅ 一致；❌ OKU 15 不再涵蓋。
 >

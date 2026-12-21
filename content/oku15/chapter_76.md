@@ -8,13 +8,13 @@ weight: 76
 summary: "OKU 14 CH68 改寫（作者 Hardesty、Chen；12 頁）。CP 張力管理（全身 vs 局部、baclofen 為 GABA agonist、口服與 intrathecal、botulinum 阻斷 ACh 釋放但未必改善功能且可能纖維化與無力、SDR 切 L1–S1 背根 30–50%、2024 不走者 ventral rhizotomy、hamstring 無力 → 骨盆前傾、10 年：非 SDR 步態改善較多但骨科手術較多）；脊椎（GMFCS IV–V 較高）；🔄 髖（第二常見變形、約 35%、與 GMFCS 相關、軟組織 release 短期有效、長期遞減、近端股骨內側 hemiepiphysiodesis 新選項、MP >40–60% 骨性重建、2022 58 髖中位 8.6 年重塑、HRQOL 改善、proximal femoral resection 救援）；膝（crouch 自然史、<10° 攣縮 hamstring 延長但骨盆前傾增加、前方遠端股骨 hemiepiphysiodesis 每年 8–10° 且維持骨盆傾斜、成熟者 DFEO＋patellar tendon advancement、stiff knee：Duncan-Ely、rectus transfer 或 resection）；足（painless plantigrade braceable、偏癱 gastroc-soleus vs 雙癱 gastroc → 過度延長致醫源性 crouch、雙癱 planovalgus、偏癱 equinovarus、PTT 延長＋SPLATT、GMFCS I–II 跟骨截骨＋medial cuneiform、III–V 內柱融合、hallux valgus → MTP 融合 dorsal plate）；SEMLS；上肢（thumb in palm、肩內收內旋、腕屈旋前）；🆕 HSP 與遺傳模仿者（>80 基因、紅旗、COL4A1、biotinidase、arginase、Aicardi-Goutières）；MMC（最高 10% 染色體異常、葉酸、1–10／1,000、AFP 16 週 75%、超音波 18–20 週、24–48 小時關閉、MOMS、L3 → 走路但髖脫位、3–7 歲病理骨折、胸椎層級側彎 100%、先天後凸 10–15% → kyphectomy、足 60–90% 最常 clubfoot、避免融合、Chiari II、神經性膀胱、latex 過敏）；DMD（Xp21、約 1／4,000、2–3 歲診斷、hyperK 與 rhabdo 避免吸入麻醉與 succinylcholine、prednisone 與 deflazacort、eteplirsen、Cobb >20° 融合）；SMA（SMN1 第 5 號、全美新生兒篩檢、2016 nusinersen、risdiplam 口服、2019 Zolgensma、越早越好、2024 脊椎與髖仍是問題）；Friedreich 1／30,000、CMT 1／2,500。"
 ---
 
-> **對照：**OKU 14 [CH68 Pediatric Neuromuscular Disorders]({{< relref "/chapter_68.md" >}}) → OKU 15 **Ch.76**（章名相同；作者 Christina K. Hardesty、Stephanie N. Chen）｜PDF 12 頁
+> **對照：** OKU 14 [CH68 Pediatric Neuromuscular Disorders]({{< relref "/chapter_68.md" >}}) → OKU 15 **Ch.76**（章名相同；作者 Christina K. Hardesty、Stephanie N. Chen）｜PDF 12 頁
 >
-> **來源說明：**掃描檔，本頁根據 OCR 文字整理。
+> **來源說明：** 掃描檔，本頁根據 OCR 文字整理。
 >
 > **閱讀方式：**🆕 新增；🔄 改變；✅ 一致；❌ OKU 15 不再涵蓋。
 >
-> 💡 **讀法建議：**OKU 15 以 **CP 張力管理**開場，並新增 **HSP 與遺傳模仿者、SMA 疾病修飾治療（nusinersen、risdiplam、Zolgensma）**。數字改變：**CP 髖移位約 35%**（OKU 14：約 30%）、**骨性重建門檻 MP >40–60%**（OKU 14：>40%）、**DMD 脊椎融合門檻 Cobb >20°**（OKU 14：>30° 考慮早期手術）。✅ 成熟者屈膝攣縮仍是 **DFEO＋patellar tendon advancement**。🆕 **前方遠端股骨 hemiepiphysiodesis 每年 8–10°、可維持骨盆傾斜（hamstring 延長則骨盆前傾增加）**。
+> 💡 **讀法建議：** OKU 15 以 **CP 張力管理**開場，並新增 **HSP 與遺傳模仿者、SMA 疾病修飾治療（nusinersen、risdiplam、Zolgensma）**。數字改變：**CP 髖移位約 35%**（OKU 14：約 30%）、**骨性重建門檻 MP >40–60%**（OKU 14：>40%）、**DMD 脊椎融合門檻 Cobb >20°**（OKU 14：>30° 考慮早期手術）。✅ 成熟者屈膝攣縮仍是 **DFEO＋patellar tendon advancement**。🆕 **前方遠端股骨 hemiepiphysiodesis 每年 8–10°、可維持骨盆傾斜（hamstring 延長則骨盆前傾增加）**。
 
 ## 0. 考點變更總表
 
@@ -42,7 +42,7 @@ summary: "OKU 14 CH68 改寫（作者 Hardesty、Chen；12 頁）。CP 張力管
 ### 1.1 原則 🆕
 
 - CP：發育中腦損傷 → 肌張力、動作、運動技巧異常；表現多樣，隨生長改變。
-- 患者常為混合張力，但**張力增加（痙攣、肌張力不全）**造成從不適到關節脫位、嚴重側彎的問題。
+- 患者常為混合張力，但**張力增加（痙攣、肌張力不全）** 造成從不適到關節脫位、嚴重側彎的問題。
 - 🆕 **張力管理常是治療的第一步：即使手術延長肌肉或復位關節，肌肉的神經輸入並未改變**。
 - 🆕 **先分析痙攣範圍與表現：全身性 vs 局部性**。
 - 保守：**PT、OT、伸展、按摩、botulinum toxin 或其他化學去神經、石膏或 brace** → 任何階段皆可，兼具預防與治療。

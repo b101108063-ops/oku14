@@ -8,13 +8,13 @@ weight: 63
 summary: "OKU 14 CH57 改寫（作者 Shah、Schwab；18 頁）。重心由原發腫瘤與 en bloc 數據轉為「轉移為主＋影像切片＋預後模型」。轉移（20–70% 癌症病人、乳 20–30%、肺 15–20%、攝護腺 5–10%、腎 5–10%、胸 60–70%、腰 20–25%、頸 10–15%、脊髓壓迫 5–10%、延遲 >3 個月）；影像（X 光需 >50% 骨小樑破壞、winking owl、CT 看後方元素最佳、MRI 98.5%／98.9%、骨掃描對 myeloma 甲狀腺 RCC 低敏感、PET 62–100%／96–100%）；切片（FNA、core 11–14 G 至少三針、約 90%、open 與最終切口同線、transpedicular）；SINS（0–18、<6 穩定、7–12 不確定、>13 需固定、junctional = occiput–C2、C7–T2、T11–L1、L5–S1）；ESCC（1a–c、2、3）；NOMS；NESMS；SORG ML（AUC 0.83／0.85、外部 0.75／0.77、台灣與中國驗證）；separation surgery 2–3 mm；fenestrated screw、CFR-PEEK；Adamkiewicz 可安全犧牲；CEBRT 30 Gy／10、SBRT 1–5 次、局控 80–90%、I-125 brachytherapy、RFA 止痛 80–90%、bisphosphonate 降 SRE 30–40%、denosumab 再降 17%；原發（0.9／100,000、Enneking 1–3、osteoid osteoma 10–14% 且 10% 在椎體、RFA 需距神經 ≥1 cm、osteochondroma 頸 50%、myelopathy 27–64%、cap >1–3 cm、ABC fluid-fluid 55–85%、復發 10–44%、hemangioma 10–12% 只有 1% 有症狀、polka dot、GCT 2–7.5% 肺轉移、denosumab、AJCC 8 T1–T4、OS 3–5%、中位 15 個月、5 年 16.8%、chondrosarcoma 6.5–10%、ring-and-arc、≥60 Gy、5 年 52–64%、chordoma 5 年 65–80%、質子或碳離子、nivolumab）。刪除 OKU 14 的 en bloc 併發症 42%、內固定失效 3–40%、chondrosarcoma 7.5% vs 100% 復發等。"
 ---
 
-> **對照：**OKU 14 [CH57 Primary Benign, Primary Malignant, and Metastatic Tumors of the Spine]({{< relref "/chapter_57.md" >}}) → OKU 15 **Ch.63**（標題加 Current Concepts；作者 Romil Shah、Joseph H. Schwab）｜PDF 18 頁
+> **對照：** OKU 14 [CH57 Primary Benign, Primary Malignant, and Metastatic Tumors of the Spine]({{< relref "/chapter_57.md" >}}) → OKU 15 **Ch.63**（標題加 Current Concepts；作者 Romil Shah、Joseph H. Schwab）｜PDF 18 頁
 >
-> **來源說明：**掃描檔，本頁根據 OCR 文字整理。
+> **來源說明：** 掃描檔，本頁根據 OCR 文字整理。
 >
 > **閱讀方式：**🆕 新增；🔄 改變；✅ 一致；❌ OKU 15 不再涵蓋。
 >
-> 💡 **讀法建議：**OKU 15 **前半是轉移性腫瘤的完整流程**（流行病學 → 影像 → 切片 → SINS／ESCC／NOMS → 預後模型 → 手術技巧 → 放療與藥物），後半才是原發腫瘤（各自一段）。OKU 14 的 **en bloc 併發症 42%、內固定失效 3–40%、chondrosarcoma 整塊 vs 刮除復發 7.5% vs 100%、10 年存活 90% vs 60%** 全數刪除。OKU 15 新必背：**轉移來源比例、胸 60–70%、X 光 >50% 骨破壞、MRI 98.5／98.9、core 至少 3 針 90%、SINS 分界、ESCC 分級、SORG AUC、separation 2–3 mm、CEBRT 30 Gy／10、SBRT 局控 80–90%、denosumab 比 ZA 再降 17%、hemangioma 10–12% 只 1% 有症狀、OS 5 年 16.8%、chordoma 5 年 65–80%**。
+> 💡 **讀法建議：** OKU 15 **前半是轉移性腫瘤的完整流程**（流行病學 → 影像 → 切片 → SINS／ESCC／NOMS → 預後模型 → 手術技巧 → 放療與藥物），後半才是原發腫瘤（各自一段）。OKU 14 的 **en bloc 併發症 42%、內固定失效 3–40%、chondrosarcoma 整塊 vs 刮除復發 7.5% vs 100%、10 年存活 90% vs 60%** 全數刪除。OKU 15 新必背：**轉移來源比例、胸 60–70%、X 光 >50% 骨破壞、MRI 98.5／98.9、core 至少 3 針 90%、SINS 分界、ESCC 分級、SORG AUC、separation 2–3 mm、CEBRT 30 Gy／10、SBRT 局控 80–90%、denosumab 比 ZA 再降 17%、hemangioma 10–12% 只 1% 有症狀、OS 5 年 16.8%、chordoma 5 年 65–80%**。
 
 ## 0. 考點變更總表
 
@@ -304,7 +304,7 @@ summary: "OKU 14 CH57 改寫（作者 Shah、Schwab；18 頁）。重心由原�
 - 🆕 **高級別或不可切除 → 輔助放療 ≥60 Gy 漸增使用**（改善局控；對存活影響有爭議）。
 - 🆕 **化療多無效（慢長、抗藥），mesenchymal subtype 可能例外**。
 - 🆕 **預後依級別、margin、年齡；5 年 OS 約 52–64%**。
-- ❌ OKU 14 的**整塊 vs 刮除復發（7.5% vs 100%、3% vs 21%）、10 年 OS（約 90% vs 60%）**未列。
+- ❌ OKU 14 的**整塊 vs 刮除復發（7.5% vs 100%、3% vs 21%）、10 年 OS（約 90% vs 60%）** 未列。
 
 ### 4.5 Chordoma 🔄
 
@@ -326,7 +326,7 @@ summary: "OKU 14 CH57 改寫（作者 Shah、Schwab；18 頁）。重心由原�
 - 常需切除鄰近未受累結構：**神經根、椎動脈、肌肉**。
 - 主要併發症：**大量失血、神經缺損、CSF 漏、內固定失效**。
 - 🆕 **術前 CT 與 MRI 規劃**（範圍、重要神經血管、穩定性，2022）。
-- 常需**前後合併（有時分期）**以環狀接近腫瘤與重建 → 需血管、胸腔、一般外科協助。
+- 常需**前後合併（有時分期）** 以環狀接近腫瘤與重建 → 需血管、胸腔、一般外科協助。
 - 🆕 **應在專門中心由經驗豐富的多學科團隊執行**。
 - ❌ OKU 14 的「**圍術期併發症 42%**」「**內固定失效 3–40%（cage 塌陷、假關節）**」未列。
 

@@ -8,9 +8,9 @@ weight: 1
 summary: "篇幅 8 → 10 頁，由 Ch.2 的同一位作者重寫。研究設計從 OKU 14 的 CH2 移到這一章；新增 PICOT 與 FINER、bias 類型表、GRADE 的升級與降級規則、IOM 可信賴 CPG 標準、registry-based RCT 等新研究方法。Fixed vs random effects 和 Cochrane RoB 的細節不再涵蓋。"
 ---
 
-> **對照：**OKU 14 [CH1 Orthopaedic Research]({{< relref "/chapter_01.md" >}}) → OKU 15 **Ch.1**（同名）｜PDF 8 → 10 頁｜作者是 OKU 15 Ch.2 的同一人
+> **對照：** OKU 14 [CH1 Orthopaedic Research]({{< relref "/chapter_01.md" >}}) → OKU 15 **Ch.1**（同名）｜PDF 8 → 10 頁｜作者是 OKU 15 Ch.2 的同一人
 >
-> **來源說明：**OKU 15 這章是掃描檔，本頁根據 OCR 文字整理。
+> **來源說明：** OKU 15 這章是掃描檔，本頁根據 OCR 文字整理。
 >
 > **閱讀方式：**🆕 新增；🔄 改變；✅ 一致；❌ OKU 15 不再涵蓋。
 
@@ -99,18 +99,18 @@ summary: "篇幅 8 → 10 頁，由 Ch.2 的同一位作者重寫。研究設計
   - 例：**Therapeutic Level I 是 RCT**（有顯著差異，或無差異但 CI 夠窄）；**follow-up < 80% 的 RCT 降為 Level II**。
   - **Prognostic Level I 是 prospective inception cohort，且追蹤 > 80%**。
   - **Diagnostic Level I** 是在連續病人中驗證已建立的診斷標準，並普遍使用 gold standard。
-- 🆕 **Oxford CEBM（2011）**依臨床問題分級：盛行率、診斷或監測準確度、預後、治療的效益與傷害、篩檢。
+- 🆕 **Oxford CEBM（2011）** 依臨床問題分級：盛行率、診斷或監測準確度、預後、治療的效益與傷害、篩檢。
 
 ### 3.4 GRADE 🆕
 - **證據品質分四級：high、moderate、low、very low**，代表研究者有多大把握「真正的效果接近估計值」。
 - **起始等級：RCT 從 high 開始，observational study 從 low 開始。**
-- **降級因素（各 −1 或 −2）：**risk of bias、inconsistency、indirectness、imprecision、publication bias。
+- **降級因素（各 −1 或 −2）：** risk of bias、inconsistency、indirectness、imprecision、publication bias。
 - **升級因素（主要用於 observational study）：**
   - 效果很大（+1 或 +2）
   - 有 dose-response（+1）
   - 所有合理的干擾因子都會「削弱」所見的效果（+1）
 
-> **記法：**降級五項是「**偏、不一致、不直接、不精確、發表**」；升級三項是「**效果大、劑量反應、干擾因子反向**」。
+> **記法：** 降級五項是「**偏、不一致、不直接、不精確、發表**」；升級三項是「**效果大、劑量反應、干擾因子反向**」。
 
 ### 3.5 建議強度 ✅
 - **Strong、moderate、limited、consensus**，與 OKU 14 相同。

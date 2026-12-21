@@ -123,7 +123,7 @@ U 型骨折由**一個橫向（transverse）骶骨骨折成分**加上**雙側�
 **前環（anterior ring）**
 
 - 不穩定的恥骨聯合分離：可經由 <span style="color:#e2e8f0">Pfannenstiel／正中 rectus split</span> 入路，在後方張力帶完整的前提下完成前環復位與固定。
-- 側方壓迫型骨盆骨折：一般可經**前環間接手法（indirect manipulation of the anterior ring）**復位。
+- 側方壓迫型骨盆骨折：一般可經**前環間接手法（indirect manipulation of the anterior ring）** 復位。
 - 若僅固定前環，**不一定能減少骶髂關節的活動度**；當後方韌帶損傷未被偵測／未被診斷時，可導致固定失敗。
 - 復位後若骶髂關節在 AP 與頭尾（craniocaudal）平面上對位良好但仍偏寬，可沿**部分螺紋拉力螺絲（partially threaded lag screw）**的置入向量進行螺絲式復位；否則可經**側方窗口（lateral window）**（較少使用俯臥旁正中入路）對不穩定的骶髂關節進行開放復位。
 - **所需螺絲的數量與尺寸、以及是否需要經髂骨固定（transiliac fixation）**，仍是持續爭議的議題。

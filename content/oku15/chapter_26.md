@@ -8,9 +8,9 @@ weight: 26
 summary: "單一作者（Joshua A. Parry）改寫。新增：固定時機（>60 歲髖臼骨折每延遲 1 天併發症 +7%，48 小時內固定）、前方入路不必為了出血而延後、TXA 在骨盆手術無效、cell salvage、術前不要停 VTE 預防、術後 CT 與 3D fluoroscopy；不穩定骨盆出血死亡率約 30%，REBOA 主要併發症 54%，全國研究只有 angioembolization 降低死亡；完整分型（Tile、Young-Burgess、AO/OTA 61、Roy-Camille、Denis、AOSpine 骶骨與神經損傷率）；stress imaging（EUA 動態不穩 APC1 50%、LC1 37%、LC2 63%；lateral stress、binder 攝影）；S1／S2 inlet 角差 >10° 佔 60%、sacral dysmorphism 11–44%；恥骨聯合鋼板鬆動 43% 但翻修 3%；spinopelvic dissociation；脆性骨盆骨折；後壁骨折 70° 角；Stoppa vs ilioinguinal；俯臥 vs 側臥坐骨神經；經皮螺絲；HO 預防（放療與 indomethacin 無效且有害）。"
 ---
 
-> **對照：**OKU 14 [CH25 Pelvic Trauma]({{< relref "/chapter_25.md" >}}) → OKU 15 **Ch.26**（同名）｜作者：Joshua A. Parry（單一作者）
+> **對照：** OKU 14 [CH25 Pelvic Trauma]({{< relref "/chapter_25.md" >}}) → OKU 15 **Ch.26**（同名）｜作者：Joshua A. Parry（單一作者）
 >
-> **來源說明：**掃描檔，本頁根據 OCR 文字整理。
+> **來源說明：** 掃描檔，本頁根據 OCR 文字整理。
 >
 > **閱讀方式：**🆕 新增；🔄 改變；✅ 一致；❌ OKU 15 不再涵蓋。
 >
@@ -121,7 +121,7 @@ summary: "單一作者（Joshua A. Parry）改寫。新增：固定時機（>60 
 | **APC2** | **>2.5 cm**、**前 SI 韌帶斷裂** |
 | **APC3** | **前＋後 SI 韌帶斷裂** |
 | **LC1** | **骶骨骨折＋恥骨支骨折** |
-| **LC2** | **髂骨翼骨折（crescent fracture）**取代骶骨骨折 |
+| **LC2** | **髂骨翼骨折（crescent fracture）** 取代骶骨骨折 |
 | **LC3** | LC 型＋**對側 APC**（常為隱匿，CT 上 SI 可無移位 → 需高度懷疑） |
 | VS | 垂直不穩 |
 | Combined | 混合 |

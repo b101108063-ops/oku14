@@ -8,13 +8,13 @@ weight: 35
 summary: "OKU 14 CH33 的全面改寫版（作者 Fernandez）。除了拇指神經分叉的 U 形表面標記，其餘研究全換：🆕 人手演化（三種握法）；拇指掌骨頭 round 54%／flat 37%／biplanar 9%（flat 頭較像鉸鏈、UCL 伸長較少 → 可能較易受傷）；中節指骨掌側溝平均 0.4 mm、23% >1 mm（螺絲穿出）；🆕 dorsal critical corner：背側 DRUJ 關節面 40% 的碎片 → DRUJ 不穩；dorsal intercarpal 韌帶共同 triquetral 附著；deep radioulnar ligament 足跡在 fovea 橈側壁 2.1 mm、夾角 39°；尺神經運動支束排列；dorsal branch 阻斷點在 pisiform 與尺骨莖突中點；掌部皮神經三組；🆕 saddle syndrome（第 3 指蹼最常見）；fractional lengthening 有效區（FCU 最長、FCR 與小指 FDS 最短）；🆕 DRUJ ballottement 準確 80%（82%／77%）、NPV 89%；bilateral ulnar deviation supination stress view；負重 RaUl >10 mm 或差值 >6.5 mm = DRUJ 不穩；🆕 第二掌骨皮質百分比 <60% 要再檢查、<50% = 骨鬆高風險。刪除 OKU 14 的 hamate、scaphoid 血供 83%、PIP 神經支配、屈肌腱鞘炎軟組織厚度、各種影像研究。"
 ---
 
-> **對照：**OKU 14 [CH33 Anatomy, Clinical Examination, and Imaging of the Hand and Wrist]({{< relref "/chapter_33.md" >}}) → OKU 15 **Ch.35**（章名相同；**作者 John J. Fernandez**；除拇指指神經分叉圖外，**引用研究幾乎全換**）｜PDF 6 頁
+> **對照：** OKU 14 [CH33 Anatomy, Clinical Examination, and Imaging of the Hand and Wrist]({{< relref "/chapter_33.md" >}}) → OKU 15 **Ch.35**（章名相同；**作者 John J. Fernandez**；除拇指指神經分叉圖外，**引用研究幾乎全換**）｜PDF 6 頁
 >
-> **來源說明：**掃描檔，本頁根據 OCR 文字整理。
+> **來源說明：** 掃描檔，本頁根據 OCR 文字整理。
 >
 > **閱讀方式：**🆕 新增；🔄 改變；✅ 一致；❌ OKU 15 不再涵蓋。
 >
-> 💡 **讀法建議：**短章，但四個 Key Study Points 都是數字題：**flat 拇指掌骨頭、dorsal critical corner 40%、DRUJ ballottement 80%／NPV 89%、第二掌骨皮質 <50% = 骨鬆**。另外留意 **saddle syndrome（第 3 指蹼）** 與 **負重 RaUl 切點（>10 mm 或差 >6.5 mm）**。OKU 14 那些屍體解剖數字（hamate 9.8 mm、scaphoid 83%、PIP 神經）本版全部消失。
+> 💡 **讀法建議：** 短章，但四個 Key Study Points 都是數字題：**flat 拇指掌骨頭、dorsal critical corner 40%、DRUJ ballottement 80%／NPV 89%、第二掌骨皮質 <50% = 骨鬆**。另外留意 **saddle syndrome（第 3 指蹼）** 與 **負重 RaUl 切點（>10 mm 或差 >6.5 mm）**。OKU 14 那些屍體解剖數字（hamate 9.8 mm、scaphoid 83%、PIP 神經）本版全部消失。
 
 ## 0. 考點變更總表
 

@@ -8,13 +8,13 @@ weight: 51
 summary: "OKU 15 新章（作者 Campbell、Golant）。OKU 14 只在 CH43 用一節講 MPFL 與 Dejour，OKU 15 擴充為整章。重點：髕骨為伸肌 fulcrum、axial 吻合 sagittal 點接觸；MPFC（MPFL＋MQTFL）= 主要靜態 checkrein，208 N（ACL 約 1,700 N）、49% strain、斷前延長 26 mm；VMO 約 60° 向量；發育（鼠股四頭缺如 → 髕骨不分離、早期外移 → 平滑車、胎兒超音波 348 膝 17 例 dysplasia 與臀位相關）；IPSG 不用 patellofemoral syndrome；病史表；檢查（Beighton、grasshopper eyes、J sign 與 jumping J sign → dysplasia、alta、預後差、信度低；quadrant ≥3 鬆、<1 緊；伸直不穩 = 韌帶、屈曲不穩 = dysplasia；Ober；髖內旋 >60° → version；thigh-foot angle）；影像（lateral 20–30° 疊合後髁、Caton-Deschamps、spur、crossing sign 96%、double contour；Merchant 30°；首次脫位也做 MRI：軟骨傷最高 85%；TT-TG；CT 量 torsion）；IPSG：首次脫位保守（100%）、復發 → MPFC 重建（77–86%）、不單獨 lateral release（89%）；重建優於修補、MPFL＝MQTFL＝hybrid、inlay＝onlay、auto＝allo；股骨位置最重要（Schöttle、adductor tubercle 前 6.2 mm 遠 7.6 mm、epicondyle 後 5 mm 近 3.1 mm）；2 N vs 10 N、30–60° 固定、外移 1–1.5 quadrant；lateral lengthening 取代 release；JUPITER、再脫位 0–38%、合併 2%；失敗預測 CDI >1.3、version、J sign；TTO（TT-TG >20 mm 不是唯一指標、Roux 1888、Fulkerson AMZ、45° 等量、前移不超過 15 mm、開放 apophysis 與內側或近端 facet 軟骨病變相對禁忌）；股骨前傾 >20° 去旋轉；trochleoplasty 種類無優劣、PF OA 風險低。"
 ---
 
-> **對照：**OKU 14 無獨立章節；髕股不穩原為 [CH43 Ligament Injuries of the Knee]({{< relref "/chapter_43.md" >}}) 中的一節 → OKU 15 **Ch.51**（🆕 新章；作者 Abigail L. Campbell、Alexander Golant）｜PDF 12 頁
+> **對照：** OKU 14 無獨立章節；髕股不穩原為 [CH43 Ligament Injuries of the Knee]({{< relref "/chapter_43.md" >}}) 中的一節 → OKU 15 **Ch.51**（🆕 新章；作者 Abigail L. Campbell、Alexander Golant）｜PDF 12 頁
 >
-> **來源說明：**掃描檔，本頁根據 OCR 文字整理。
+> **來源說明：** 掃描檔，本頁根據 OCR 文字整理。
 >
 > **閱讀方式：**🆕 新增；🔄 改變（相對 OKU 14 CH43 的髕股段落）；✅ 一致；❌ OKU 15 不再涵蓋。
 >
-> 💡 **讀法建議：**這是 OKU 15 新增的獨立章節，值得整章讀。數字題集中在：**MPFC 208 N／26 mm、VMO 60°、crossing sign 96%、首次脫位 MRI 軟骨傷 85%、IPSG 共識 100%／77–86%／89%、Schöttle 6.2／7.6 mm 與 5／3.1 mm、2 N vs 10 N、30–60°、1–1.5 quadrant、合併再脫位 2%、CDI >1.3、TT-TG >20 mm、AMZ 前移 ≤15 mm、股骨前傾 >20°**。OKU 14 的 **Caton-Deschamps >1.2 定義 alta、TT-TG >15–20 mm、CT 與 MRI TT-TG 不可互換** 本章沒有明確重述，注意 **本章用 CDI >1.3 作為單獨軟組織重建失敗的預測因子**。
+> 💡 **讀法建議：** 這是 OKU 15 新增的獨立章節，值得整章讀。數字題集中在：**MPFC 208 N／26 mm、VMO 60°、crossing sign 96%、首次脫位 MRI 軟骨傷 85%、IPSG 共識 100%／77–86%／89%、Schöttle 6.2／7.6 mm 與 5／3.1 mm、2 N vs 10 N、30–60°、1–1.5 quadrant、合併再脫位 2%、CDI >1.3、TT-TG >20 mm、AMZ 前移 ≤15 mm、股骨前傾 >20°**。OKU 14 的 **Caton-Deschamps >1.2 定義 alta、TT-TG >15–20 mm、CT 與 MRI TT-TG 不可互換** 本章沒有明確重述，注意 **本章用 CDI >1.3 作為單獨軟組織重建失敗的預測因子**。
 
 ## 0. 與 OKU 14 CH43 髕股段落的比較
 

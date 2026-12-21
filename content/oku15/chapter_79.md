@@ -8,9 +8,9 @@ weight: 79
 summary: "OKU 14 CH71 改寫（作者 Avedian、Gurich；16 頁）。改以 lucent／cystic、軟骨、纖維、blastic、類腫瘤分類。UBC（<15 歲、男 3:1、切片骨腫瘤 3%、近端肱骨最常、其次近端股骨、中央膨脹、細隔、fallen-leaf、fluid-fluid 不典型、骨折後生長停止最高 10%、無最佳治療共識）；ABC（0.14／100,000、男女 1:1.04、骨腫瘤 2.5%、<20 歲、長骨顱面後柱、t(16;17) USP6、次發型無易位、偏心膨脹、fluid-fluid、需排除 telangiectatic OS、刮除植骨復發 10–25%、doxycycline sclerotherapy、栓塞、RANKL inhibitor 初步）；GCT（20–40 歲、遠端股骨近端脛骨遠端橈骨、女 2:1、罕見肺轉移、關節下延至幹骺、無硬化邊、H3F3A G34 >90%、刮除＋高速磨鑽為關鍵、2023 meta 復發 16.7%、輔助劑無確定益處、denosumab 適應未定、zoledronic acid 便宜且新輔助相近）；hemangioma（脊椎最常、corduroy、honeycomb、CT polka dot、aggressive vertebral hemangioma、cystic angiomatosis）；CMF（最罕見 3.7／10^7、男 2:1、近端脛骨幹骺、偏心硬化邊、復發約 25%、冷凍消融救援）；enchondroma（3% 骨腫瘤、13% 良性、手足最常、長骨不痛少進展、ACT、骨流失或軟組織成分 → 中級別軟骨肉瘤、popcorn、手足完全透亮）；osteochondroma（最常 20–50%、與皮質髓腔連續＋軟骨帽、MHO AD、帶蒂 vs 寬基、症狀才切）；chondroblastoma（青少年、骨骺、少量點狀鈣化、MRI 大範圍水腫、次發 ABC、WHO 不轉移但有報告、刮除磨鑽植骨）；NOF（1–2 十年、NF、Jaffe-Campanacci、soap bubble、漸硬化、大者病理骨折）；desmoplastic fibroma（<0.1%、骨的 desmoid、30 歲、刮除）；fibrous dysplasia（GNAS1、1／10,000、80% 單骨、McCune-Albright、Mazabraud、ground glass、rind sign、shepherd's crook、次發 ABC、bisphosphonate、預防固定、刮除植骨用處有限）；osteoid osteoma（5–25 歲、🔄 <2 cm、夜痛 NSAID、CT nidus、RFA、淺層或近重要構造不宜）；osteoblastoma（>2 cm、開放手術因經皮易復發）；類腫瘤（OM 血培養瓶送檢、CRMO、myositis ossificans 股四頭肌與 brachialis、FOP BMP、周邊到中央 zonal、CT 首選、穩定後切、renal osteodystrophy、hyperparathyroidism 與 brown tumor 類似骨髓瘤）。"
 ---
 
-> **對照：**OKU 14 [CH71 Benign Tumors and Tumor-Like Conditions of Bone]({{< relref "/chapter_71.md" >}}) → OKU 15 **Ch.79 Benign Bone Tumors and Tumorlike Conditions of Bone**（作者 Raffi Avedian、Richard Gurich Jr）｜PDF 16 頁
+> **對照：** OKU 14 [CH71 Benign Tumors and Tumor-Like Conditions of Bone]({{< relref "/chapter_71.md" >}}) → OKU 15 **Ch.79 Benign Bone Tumors and Tumorlike Conditions of Bone**（作者 Raffi Avedian、Richard Gurich Jr）｜PDF 16 頁
 >
-> **來源說明：**掃描檔，本頁根據 OCR 文字整理；osteoblastoma 組織學段落部分缺失。
+> **來源說明：** 掃描檔，本頁根據 OCR 文字整理；osteoblastoma 組織學段落部分缺失。
 >
 > **閱讀方式：**🆕 新增；🔄 改變；✅ 一致；❌ OKU 15 不再涵蓋。
 >

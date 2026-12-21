@@ -8,13 +8,13 @@ weight: 42
 summary: "由 OKU 14 CH38 拆出的顯微與再植章（作者 Morgan）。🆕 顯微基礎：1921 首用於耳科、loupe 2.5×（3.0、3.5、4.5×）、顯微鏡 10×（最高 63×）、掌弓以遠用顯微鏡；縫線（指動脈 10-0、腕 8-0、兒童 11-0／12-0、神經 9-0 最佳、fibrin glue 較適合當補強）；技術（不用止血帶吻合、Acland clamp、剝外膜、heparin 生理食鹽水、1% lidocaine 或 papaverine 1:20 外部沖洗、進針距 = 血管壁厚、6–8 針、先放遠端 clamp、heparin 5,000 U、避免 epinephrine）。再植：成功率成人 84.2–89%、兒童 74.1–97%、恢復 6–12 個月；🆕 記憶口訣（5 P：Pollux、Poly、Proximal、Pediatric、Profundus vs 8 S：Single、Starved、Segmental、Smashed、Sublimis、Sick、pSych、Soiled）；缺血時間（手指熱 <12、冷 <24 小時；腕前臂以上熱 <6、冷 <12；最晚 96 小時；沒冰減半）；🆕 ≥3 共病失敗率增加、ribbon sign、red-line sign、未嘗試再植較常被告；術前（濕紗布→密封袋→冰，不可直接泡冰水）、兩組團隊、區域阻斷、Foley、heparin；🆕 structure-by-structure 較有效率、數指時優先順序拇→中→無名→食→小；骨→伸肌→屈肌→血管→神經→皮膚；至少修 2 條靜脈；nail bed／fish-mouth、水蛭（hirudin、Aeromonas → ciprofloxacin、監測 Hb）；神經 conduit <5–10 mm、graft >10 mm；近端再植做筋膜切開、預防性 CTR、手部 10 個隔間；🔄 術後 heparin 或 dextran 40 → aspirin 81 mg 1–3 個月（但 2023：IV heparin 併發症與失敗較多）、ICU 48 小時、室溫 ≥80°F、戒尼古丁咖啡因巧克力 3 個月、與心臟同高、10% 二次救回、住院成本效益單指 1 天、多指 2 天。"
 ---
 
-> **對照：**OKU 14 [CH38 Hand and Wrist Injuries, Fractures, and Reconstruction: Microsurgery and Replantation]({{< relref "/chapter_38.md" >}}) → OKU 15 **Ch.42**（**拆分**：本章為顯微外科與再植；骨折見 [Ch.41]({{< relref "/oku15/chapter_41.md" >}})）｜PDF 12 頁｜作者：Joseph A. Morgan
+> **對照：** OKU 14 [CH38 Hand and Wrist Injuries, Fractures, and Reconstruction: Microsurgery and Replantation]({{< relref "/chapter_38.md" >}}) → OKU 15 **Ch.42**（**拆分**：本章為顯微外科與再植；骨折見 [Ch.41]({{< relref "/oku15/chapter_41.md" >}})）｜PDF 12 頁｜作者：Joseph A. Morgan
 >
-> **來源說明：**掃描檔，本頁根據 OCR 文字整理。
+> **來源說明：** 掃描檔，本頁根據 OCR 文字整理。
 >
 > **閱讀方式：**🆕 新增；🔄 改變；✅ 一致；❌ OKU 15 不再涵蓋。
 >
-> 💡 **讀法建議：**OKU 14 的再植內容（適應症、缺血時間、手術順序、抗凝研究）與 OKU 15 大致一致，但 OKU 15 **新增整段顯微基礎**（放大倍率、縫線大小、吻合技術、輔助藥）與 **5P／8S 口訣、ribbon／red-line sign、術後照護細節**。注意 **抗凝說法的變化**：OKU 14 說「Level II 證據：heparin／dextran 不提升存活，aspirin 81 mg 為標準」；OKU 15 寫「**建議術後 IV heparin 或 dextran 40，出院前轉 aspirin 81 mg 1–3 個月**」，但又引 2023 研究說 IV heparin 併發症與失敗較多 —— 兩者都可能考。
+> 💡 **讀法建議：** OKU 14 的再植內容（適應症、缺血時間、手術順序、抗凝研究）與 OKU 15 大致一致，但 OKU 15 **新增整段顯微基礎**（放大倍率、縫線大小、吻合技術、輔助藥）與 **5P／8S 口訣、ribbon／red-line sign、術後照護細節**。注意 **抗凝說法的變化**：OKU 14 說「Level II 證據：heparin／dextran 不提升存活，aspirin 81 mg 為標準」；OKU 15 寫「**建議術後 IV heparin 或 dextran 40，出院前轉 aspirin 81 mg 1–3 個月**」，但又引 2023 研究說 IV heparin 併發症與失敗較多 —— 兩者都可能考。
 
 ## 0. 考點變更總表
 

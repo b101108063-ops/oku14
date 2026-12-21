@@ -8,9 +8,9 @@ weight: 50
 summary: "OKU 14 CH46 的改寫版（作者 Lieberman、Cipriano），篇幅縮小、偏臨床。刪除 OKU 14 的分子機轉（MMP、Hoffa fat pad、senescence p16）、OA phenotypes、DMOADs（lorecivivint、sprifermin、M6495、metformin）、PRP vs HA meta。🆕 新增：發炎性關節炎（自體免疫 DMARD 增加併發症、痛風與偽痛風的骨破壞、感染後 PJI 風險）；完整理學檢查（varus thrust、joint line vs pes／ITB 壓痛、grind test 不敏感、檢查脊椎髖踝）；X 光 91%／86%、四張標準片、HKA 約 6° valgus 為平均、CPAK、KL 與保險 prior authorization；MRI 過度使用、CT 用於機器人與尺寸預測；三大指引（OARSI 有演算法、ACR 刻意無階層、capsaicin ACR 條件推薦而 OARSI 不推薦、AAOS 強烈反對口服 opioid 含 tramadol、HA 不建議常規、biologics 無組織再生證據）；UKA 約 4.2%、1989 Kozinn 標準已放寬、禁忌（發炎、敗血、曾 HTO）、mobile vs fixed 與 cemented 無優劣、早期翻修較高；cementless TKA 4%（2015）→ 20%（2023）；mobile-bearing TKA 8 年翻修風險增加、CR = PS、conforming（anterior lip）；個人化 alignment；AAOS 反對 PSI 與 CAS、accelerometer、robot 都未改善結果、AR／MR。"
 ---
 
-> **對照：**OKU 14 [CH46 Knee Arthritis and Reconstruction]({{< relref "/chapter_46.md" >}}) → OKU 15 **Ch.50**（章名相同；作者 Elizabeth Lieberman、Cara A. Cipriano）｜PDF 10 頁
+> **對照：** OKU 14 [CH46 Knee Arthritis and Reconstruction]({{< relref "/chapter_46.md" >}}) → OKU 15 **Ch.50**（章名相同；作者 Elizabeth Lieberman、Cara A. Cipriano）｜PDF 10 頁
 >
-> **來源說明：**掃描檔，本頁根據 OCR 文字整理。
+> **來源說明：** 掃描檔，本頁根據 OCR 文字整理。
 >
 > **閱讀方式：**🆕 新增；🔄 改變；✅ 一致；❌ OKU 15 不再涵蓋。
 >

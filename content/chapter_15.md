@@ -33,10 +33,10 @@ summary: "本章解析正常骨折癒合的發炎、修復與重塑三階段，�
 
 ### 1.2 修復期：骨痂模板與兩種成骨途徑 (Repair Phase)
 
-primary hematoma（原始血腫）形成後，形成富含纖維蛋白的肉芽組織（fibrin-rich granulation tissue），此組織是之後將進行**軟骨內成骨（endochondral ossification）**之骨痂的初始模板。
+primary hematoma（原始血腫）形成後，形成富含纖維蛋白的肉芽組織（fibrin-rich granulation tissue），此組織是之後將進行**軟骨內成骨（endochondral ossification）** 之骨痂的初始模板。
 
 - **膜內成骨（intramembranous ossification）**：同樣在此階段發生，但主要發生在骨折處的近端與遠端。
-- **軟骨內成骨**：來自骨髓與骨膜的 MSC 分化為**軟骨細胞（chondrocyte）**，促成柔軟的**軟骨性骨痂（soft cartilaginous callus）**形成。
+- **軟骨內成骨**：來自骨髓與骨膜的 MSC 分化為**軟骨細胞（chondrocyte）**，促成柔軟的**軟骨性骨痂（soft cartilaginous callus）** 形成。
 - **顯微活動度（micromotion）的決定性影響**：骨折處的顯微活動程度**強烈影響**軟骨骨痂的大小——微動越少，骨痂越小且越偏向直接骨化。
 - **血管化與硬化**：軟骨骨痂初期**無血管**，隨軟骨細胞肥大（hypertrophy）而發生血管侵入（vascular invasion）；軟骨骨痂被吸收並由成骨細胞（也可能由肥大軟骨細胞轉分化而來）以骨取代，**軟骨骨痂轉為硬骨痂（hard callus）**。
 - 此時中央硬骨痂橋接，骨折處達到**半剛性（semirigid）**。
@@ -49,11 +49,11 @@ primary hematoma（原始血腫）形成後，形成富含纖維蛋白的肉芽�
 
 ### 1.3 重塑期：骨小樑結構與髓腔恢復 (Remodeling Phase)
 
-硬骨痂形成後啟動吸收期（resorptive phase），將硬骨痂置換為**層狀骨（lamellar bone）**並在中央形成髓腔。
+硬骨痂形成後啟動吸收期（resorptive phase），將硬骨痂置換為**層狀骨（lamellar bone）** 並在中央形成髓腔。
 
 - **機制**：<span style="color:#22d3ee">破骨細胞（osteoclast）</span>的吸收與<span style="color:#22d3ee">成骨細胞（osteoblast）</span>的沉積**同時進行**。
 - **外部骨痂**被層狀骨取代；**內部骨痂**在骨幹骨折（diaphyseal fracture）中重新建立髓腔。
-- **癒合判定**：當中央髓腔重新建立且**皮質骨橋接（cortical bridging）**達成時，即視為骨折已癒合。
+- **癒合判定**：當中央髓腔重新建立且**皮質骨橋接（cortical bridging）** 達成時，即視為骨折已癒合。
 
 | 階段 | 主要產物 | 剛性 | 關鍵驅動因子 |
 |------|----------|------|--------------|
@@ -143,7 +143,7 @@ PTH 對骨與骨折癒合有多重作用。
 
 **神經纖維瘤病第一型（NF1）**
 
-- NF1 與**最難癒合的先天性假關節（congenital pseudarthrosis）**相關。
+- NF1 與**最難癒合的先天性假關節（congenital pseudarthrosis）** 相關。
 - 在小鼠骨折癒合模式中，於**骨母細胞前驅細胞（osteoprogenitor）**造成 NF1 功能基因喪失，導致：癒合延遲、成骨分化失敗、即使有 rhBMP2 仍**纖維母細胞分化增加**、<span style="color:#e2e8f0">EGFR</span> 訊號增加、<span style="color:#e2e8f0">Ras/MEK1/ERK1/2</span> 訊號增加、<span style="color:#e2e8f0">β-catenin</span> 訊號增加。
 - 治療方向：以藥理抑制 β-catenin 訊號（**(RS)-5-methyl-1-phenyl-1,3,4,6-tetrahydro-2,5-benzoxazocine**，即 <span style="color:#fb923c">nefopam</span>，中樞作用的非鴉片類止痛劑），或使用 <span style="color:#fb923c">trametinib</span>（MEK1 抑制劑），可改善 NF1 骨折骨痂的骨修復。
 

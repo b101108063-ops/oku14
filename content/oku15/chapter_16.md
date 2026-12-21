@@ -8,9 +8,9 @@ weight: 16
 summary: "PDF 8 → 10 頁。新增primary vs secondary healing 對照表（cutting cone、contact／gap healing、strain 與 gap 數值）、nonunion 分型、微環境代謝物（lactate、succinate）、糖尿病藥物（metformin、GLP-1 RA、DPP-4i）、微生物體、osteoporosis「three-in-one」策略；刪除 OKU 14 的吸菸、NF1、OI、PTH 劑型、NSAID／COX-2、bisphosphonate AFF、老化 inflamm-aging 詳細段落。"
 ---
 
-> **對照：**OKU 14 [CH15 Normal and Abnormal Fracture Healing]({{< relref "/chapter_15.md" >}}) → OKU 15 **Ch.16**｜PDF 8 → 10 頁｜作者：David Clever, Marschall B. Berkes
+> **對照：** OKU 14 [CH15 Normal and Abnormal Fracture Healing]({{< relref "/chapter_15.md" >}}) → OKU 15 **Ch.16**｜PDF 8 → 10 頁｜作者：David Clever, Marschall B. Berkes
 >
-> **來源說明：**掃描檔，本頁根據 OCR 文字整理。
+> **來源說明：** 掃描檔，本頁根據 OCR 文字整理。
 >
 > **閱讀方式：**🆕 新增；🔄 改變；✅ 一致；❌ OKU 15 不再涵蓋。
 >

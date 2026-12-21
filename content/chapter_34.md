@@ -19,7 +19,7 @@ summary: "本章整合手與腕的骨與軟組織感染及非創傷性血管疾�
 手部軟組織感染的臨床處置有兩條平行主線：
 
 - **預防性抗生素的邊界**：例行軟組織手部手術**不建議**常規使用預防性抗生素，直接服務於抗藥性管理目標。
-- **多菌種時代**：手部軟組織感染越來越多呈**多菌種（polymicrobial）**特性，**革蘭氏陰性**病原體在免疫抑制病人中更常見。
+- **多菌種時代**：手部軟組織感染越來越多呈**多菌種（polymicrobial）** 特性，**革蘭氏陰性**病原體在免疫抑制病人中更常見。
 
 > **Pearl**：辨識需緊急或急症處置（urgent or emergent）的嚴重感染是本章主軸；輕中度蜂窩性組織炎與深部感染的差別，常決定是否需進手術室。
 
@@ -117,7 +117,7 @@ summary: "本章整合手與腕的骨與軟組織感染及非創傷性血管疾�
 | 病原體 | 臨床表現與風險因子 |
 |------|------|
 | <span style="color:#c084fc">Mycobacterium tuberculosis</span> | 手與腕的**腱鞘結核（tenosynovial tuberculosis）**，可見**米粒體（rice bodies）**；危險因子：年齡 > 60 歲、營養不良、低社經地位、酗酒、糖尿病、免疫抑制、結核接觸史、局部類固醇注射 |
-| **非結核分枝桿菌（nontuberculous mycobacteria）** | 因臨床警覺低且表現 indolent（惰性）而**常延遲診斷**；<span style="color:#c084fc">M. marinum</span> 與**水生環境傷害**相關的慢性屈肌腱鞘炎；<span style="color:#c084fc">M. avium</span> 見於鳥類飼養者或 HIV 病人；<span style="color:#c084fc">M. leprae</span>（Hansen disease，漢生病）為慢性周邊神經感染，可經**西南部犰狳（armadillos）**傳播 |
+| **非結核分枝桿菌（nontuberculous mycobacteria）** | 因臨床警覺低且表現 indolent（惰性）而**常延遲診斷**；<span style="color:#c084fc">M. marinum</span> 與**水生環境傷害**相關的慢性屈肌腱鞘炎；<span style="color:#c084fc">M. avium</span> 見於鳥類飼養者或 HIV 病人；<span style="color:#c084fc">M. leprae</span>（Hansen disease，漢生病）為慢性周邊神經感染，可經**西南部犰狳（armadillos）** 傳播 |
 | **水生環境相關菌種** | <span style="color:#c084fc">Vibrio</span> spp.、<span style="color:#c084fc">Aeromonas hydrophila</span>、<span style="color:#c084fc">Erysipelothrix rhusiopathiae</span> |
 | **真菌感染** | 罕見，多見於免疫低下病人，可為**淺層或深層**；10 例真菌性腱鞘炎回顧中 **8 例為免疫低下**，**平均診斷延遲 6 個月**，**復發率 30%** |
 | <span style="color:#c084fc">Mucormycosis</span> | 免疫健全與免疫低下者皆可發生，通常為**涉及土壤或農業設施的嚴重污染傷口**所致 |
@@ -133,8 +133,8 @@ summary: "本章整合手與腕的骨與軟組織感染及非創傷性血管疾�
 | 分類 | 細分類 | 說明 |
 |------|--------|------|
 | **血管痙攣性疾病** | **原發性（primary）** | <span style="color:#e2e8f0">Raynaud disease</span>：無underlying etiology 的血管痙攣 |
-| | **續發性（secondary）** | 與基礎疾病相關，例如**膠原血管病（collagen vascular disease）**；**硬皮症（scleroderma）**是最常見原因 |
-| **阻塞性疾病（occlusive）** | 栓子（embolism）、血栓（thrombosis）、動脈瘤（aneurysm） | 任何一者皆可造成**遠端栓子雨（showering of emboli）**並引發後續血管痙攣 |
+| | **續發性（secondary）** | 與基礎疾病相關，例如**膠原血管病（collagen vascular disease）**；**硬皮症（scleroderma）** 是最常見原因 |
+| **阻塞性疾病（occlusive）** | 栓子（embolism）、血栓（thrombosis）、動脈瘤（aneurysm） | 任何一者皆可造成**遠端栓子雨（showering of emboli）** 並引發後續血管痙攣 |
 
 **盛行率**：血管痙攣在**北方氣候**常見；**10%–15%** 的人自述對寒冷敏感，高達 **25%** 報告**指端發白與麻木**。
 
@@ -147,7 +147,7 @@ summary: "本章整合手與腕的骨與軟組織感染及非創傷性血管疾�
 
 | 微循環組成 | 佔比 | 說明 |
 |------|------|------|
-| **體溫調節性血流** | 正常情況下約 **80%–90%** 的循環流經此血管床 | 位於**指端**，為**動靜脈吻合（arteriovenous connections）**所在處，沿遠端指骨分布 |
+| **體溫調節性血流** | 正常情況下約 **80%–90%** 的循環流經此血管床 | 位於**指端**，為**動靜脈吻合（arteriovenous connections）** 所在處，沿遠端指骨分布 |
 | **營養性血流** | 剩餘 **10%–20%** 的循環 | 經由組織提供細胞代謝需求以維持存活 |
 
 **分流機轉**：遇冷或有氧運動時**交感張力上升使動靜脈分流關閉**，減少體溫調節性血流，將剩餘血流**無阻地轉導至微血管營養床（capillary nutrient beds）**，在總血流量下降時仍保留營養性血流。
@@ -173,7 +173,7 @@ summary: "本章整合手與腕的骨與軟組織感染及非創傷性血管疾�
 
 | 檢查 | 原理 | 判讀 |
 |------|------|------|
-| **Segmental arterial pressures（digital brachial indices，DBI）** | 以**閉塞式袖套（occlusive cuffs）**測量肱動脈與指動脈壓力比值 | **正常比值 0.9**；**< 0.7 表示動脈 inflow 不足，支持需要介入處置** |
+| **Segmental arterial pressures（digital brachial indices，DBI）** | 以**閉塞式袖套（occlusive cuffs）** 測量肱動脈與指動脈壓力比值 | **正常比值 0.9**；**< 0.7 表示動脈 inflow 不足，支持需要介入處置** |
 | **Digital plethysmography（pulse volume recordings, PVR）** | 波形記錄 | 循環受損時**波形變平（flattened）** |
 
 ### 2.3 血管造影與血管炎性影像判讀
@@ -198,7 +198,7 @@ summary: "本章整合手與腕的骨與軟組織感染及非創傷性血管疾�
 
 | 關鍵統計 | 數值 |
 |------|------|
-| 腕部尺動脈**無通暢（nonpatent）**的病人比例 | **57%**（type 2） |
+| 腕部尺動脈**無通暢（nonpatent）** 的病人比例 | **57%**（type 2） |
 | 其中**淺掌弓亦無通暢**的比例 | **77%**（即 type 2A） |
 
 ### 2.5 微生物學與培養原則
@@ -257,7 +257,7 @@ summary: "本章整合手與腕的骨與軟組織感染及非創傷性血管疾�
 | 面向 | 內容 |
 |------|------|
 | **主流手術** | **周邊交感神經切除（peripheral sympathectomy）** |
-| **層級** | **指（digital）** 層級、**橈動脈與尺動脈**層級、**淺掌弓（superficial palmar arch）**層級 |
+| **層級** | **指（digital）** 層級、**橈動脈與尺動脈**層級、**淺掌弓（superficial palmar arch）** 層級 |
 | **概念** | **環狀剝除動脈周圍的外膜（adventitia）** |
 | **偏好技術** | 包含**經 Guyon canal 探查尺動脈的變通做法（modification）** |
 | **術前必做** | **取得 arteriogram**，因合併阻塞性疾病的發生率高 |
@@ -278,7 +278,7 @@ summary: "本章整合手與腕的骨與軟組織感染及非創傷性血管疾�
 
 | 項目 | 動脈移植（arterial graft） | 靜脈移植（vein graft） |
 |------|------|------|
-| **取得** | 需犧牲動脈，來源受限 | ** readily available**（易取得） |
+| **取得** | 需犧牲動脈，來源受限 | **readily available**（易取得） |
 | **長度** | 可用長度受限，約 **10–15 cm** | — |
 | **瓣膜** | **無瓣膜，不需逆轉（reversal）** | **須逆轉或去除瓣膜** |
 | **口徑與壁厚** | 與動脈相似 | **尺寸不匹配、壁較薄** |

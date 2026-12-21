@@ -8,7 +8,7 @@ weight: 11
 summary: "由 OKU 14 CH11 拆出的 AI／ML 章（16 頁）。重心從影像辨識與植入物辨識，轉向 LLM 病人端應用（ED 諮詢、衛教改寫、AI scribe）、care management／supply chain、OsteoSight 機會性骨質篩檢、AI + FEA／3D 列印客製設計，以及倫理（XAI、federated learning、偏誤、責任歸屬）。"
 ---
 
-> **對照：**OKU 14 [CH11 New Technology（Robotics, AI, ML）]({{< relref "/chapter_11.md" >}}) 第 5 節 → OKU 15 **Ch.11**；機器人與 AR 另成 [Ch.10]({{< relref "/oku15/chapter_10.md" >}})｜作者群全新｜PDF 16 頁
+> **對照：** OKU 14 [CH11 New Technology（Robotics, AI, ML）]({{< relref "/chapter_11.md" >}}) 第 5 節 → OKU 15 **Ch.11**；機器人與 AR 另成 [Ch.10]({{< relref "/oku15/chapter_10.md" >}})｜作者群全新｜PDF 16 頁
 >
 > **閱讀方式：**🆕 新增；🔄 改變；✅ 一致；❌ OKU 15 不再涵蓋。這章以觀念為主，數據多是單一研究，考題多半考應用的方向與限制。
 
@@ -20,7 +20,7 @@ summary: "由 OKU 14 CH11 拆出的 AI／ML 章（16 頁）。重心從影像辨
 | AI 的定義與分類 | AI、ML、DL 的定義；三類系統（intelligent algorithm、knowledge-based、neural network） | 改從**歷史脈絡**談：Turing test（1950）、**Dartmouth 會議（1956）正式提出 AI 一詞**、expert systems、Deep Blue（1997）、深度學習（2010 年代）、LLM | 🔄 |
 | 影像應用 | 骨折、OA 分級、腫瘤、**植入物辨識**（多項 CNN 研究） | 骨折偵測（**scaphoid 漏診 > 30%，AI 偵測可達 96%**）、**AI-based RSA**、AI 加 FEA；植入物辨識研究**不再列出** | 🔄 |
 | 病人端 LLM 應用 | 未提 | ChatGPT-4.0 做 ED 骨科諮詢，**不劣於、常優於專科醫師**；衛教改寫；AI scribe | 🆕 |
-| NLP | Dragon Ambient eXperience；即時病歷與指令辨識 | 改舉 **AI scribe（Suki）**的數據：準確度與人工 scribe 相當，**每次看診省 60 秒** | 🔄 |
+| NLP | Dragon Ambient eXperience；即時病歷與指令辨識 | 改舉 **AI scribe（Suki）** 的數據：準確度與人工 scribe 相當，**每次看診省 60 秒** | 🔄 |
 | Care management、supply chain | Bundled payment 的成本概念 | 自動 templating、**預測植入物需求**以減少庫存；CMS **CJR model** | 🆕 |
 | 骨質疏鬆篩檢 | 未提 | **OsteoSight**：從一般 X 光機會性評估骨密度（**FDA Breakthrough Device**）；**Prognost** 預測骨折風險 | 🆕 |
 | 個人化設計 | 未提 | AI 加 **FEA** 加 **3D printing** 設計客製植入物 | 🆕 |
@@ -46,26 +46,26 @@ summary: "由 OKU 14 CH11 拆出的 AI／ML 章（16 頁）。重心從影像辨
 | 近十年 | LLM（如 ChatGPT）進入日常使用 |
 
 ## 3. 醫學中的 AI 範例 🆕
-- **Sepsis 早期預警演算法：**sensitivity 和 specificity 都是 0.87，**比臨床判斷提早 12 小時**預測惡化，準確度比單靠醫師好 32%，偽陽性減少 17%。
+- **Sepsis 早期預警演算法：** sensitivity 和 specificity 都是 0.87，**比臨床判斷提早 12 小時**預測惡化，準確度比單靠醫師好 32%，偽陽性減少 17%。
 - 腫瘤學：預測基因型與治療反應，減少無效的昂貴療法。
 - 病理學：不需要特殊染色就能辨識細胞型態。
 
 ## 4. 骨科影像與工程 🔄
-- **骨折偵測：**scaphoid、部分 distal radius、femoral neck 骨折容易漏看。**Scaphoid 骨折漏診率超過 30%，AI 偵測率最高可達 96%。**
+- **骨折偵測：** scaphoid、部分 distal radius、femoral neck 骨折容易漏看。**Scaphoid 骨折漏診率超過 30%，AI 偵測率最高可達 96%。**
 - **RSA（radiostereometric analysis）** 🆕：目前是**量測植入物 migration 和 wear 的標準**，做法是在植入物和組織內放 beads。**AI-based RSA** 與 model-based RSA 一致性良好，而且因為自動化，沒有觀察者之間的差異，**一致性更高**（THA 30 例）。
 - **FEA（finite element analysis）**：模擬骨頭和植入物在負重下的力學反應。AI 可以自動建模、提高準確度，也能從影像預測骨強度和骨折風險。
-- **Trauma 與 ICU：**以 MIMIC-III 的 2,662 位重症病人建立 30 天死亡率模型，**AUC 0.974**，已公開上線。
-- **Registry 加 PROs：**CMS 的 **CJR（Comprehensive Care for Joint Replacement）model** 要求追蹤結果，AI 可以預測哪些病人可能達不到門檻。
+- **Trauma 與 ICU：** 以 MIMIC-III 的 2,662 位重症病人建立 30 天死亡率模型，**AUC 0.974**，已公開上線。
+- **Registry 加 PROs：** CMS 的 **CJR（Comprehensive Care for Joint Replacement）model** 要求追蹤結果，AI 可以預測哪些病人可能達不到門檻。
 
 > **OKU 14 的植入物辨識研究**（CNN 辨識 THA 和 TKA 元件、0.06 秒、100% 準確度等）在 OKU 15 **不再列出** ❌。
 
 ## 5. 病人端 AI 🆕（新版重點）
-- **ED 諮詢：**2025 年研究中，**ChatGPT-4.0** 處理 ankle fracture、distal radius fracture、septic arthritis 等 ED 骨科情境，在完整性、幫助程度、具體性、整體品質上**不劣於、常常優於**專科醫師。在**病人衛教（counseling）**這一項，五種情境都由 AI 勝出。
+- **ED 諮詢：** 2025 年研究中，**ChatGPT-4.0** 處理 ankle fracture、distal radius fracture、septic arthritis 等 ED 骨科情境，在完整性、幫助程度、具體性、整體品質上**不劣於、常常優於**專科醫師。在**病人衛教（counseling）** 這一項，五種情境都由 AI 勝出。
 - LLM 的診斷準確度也被報告**優於急診住院醫師**。
-- **衛教文件改寫：**25 家醫學中心的衛教資料經 AI 改寫後，**閱讀年級下降 4.33 級，字數減少 442 字**。脊椎側彎術後的 FAQ，高二以上程度即可理解。
-- **初診篩選：**作者的初步資料顯示，AI 問卷預測髖、膝痛病人是否為手術候選人的準確度約 **80–90%**。
-- **AI scribe（Suki）：**194 次看診中，準確度與人工 scribe 相當，但精簡度和醫學用語較差。**新病人**（以病史為主）表現相當，**術後回診**（需要理學檢查和查閱舊病歷）表現較差。**每次看診省 60 秒，忙碌的 arthroplasty 醫師每天最多可省約 50 分鐘。**
-- **風險：**AI 仍可能產生錯誤或虛構的內容（hallucination），必須查證。
+- **衛教文件改寫：** 25 家醫學中心的衛教資料經 AI 改寫後，**閱讀年級下降 4.33 級，字數減少 442 字**。脊椎側彎術後的 FAQ，高二以上程度即可理解。
+- **初診篩選：** 作者的初步資料顯示，AI 問卷預測髖、膝痛病人是否為手術候選人的準確度約 **80–90%**。
+- **AI scribe（Suki）：** 194 次看診中，準確度與人工 scribe 相當，但精簡度和醫學用語較差。**新病人**（以病史為主）表現相當，**術後回診**（需要理學檢查和查閱舊病歷）表現較差。**每次看診省 60 秒，忙碌的 arthroplasty 醫師每天最多可省約 50 分鐘。**
+- **風險：** AI 仍可能產生錯誤或虛構的內容（hallucination），必須查證。
 
 ## 6. Care management 與 supply chain 🆕
 - **Advanced Case Management**：結合排程與病人資料，**自動 templating**，從術前影像**預測病人需要的植入物尺寸**。

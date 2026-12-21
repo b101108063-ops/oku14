@@ -8,13 +8,13 @@ weight: 69
 summary: "OKU 14 CH61 改寫（作者 Jackson、Kriel；16 頁）。骨盆（9.8／100,000、合併下肢 43%、顱內 16%、胸 13%、腹 9%、泌尿 3%、只有 1.2% 需固定、下背痛 10%、側彎 0.3%、腿長差 1%、Torode-Zieg 但不穩幾乎都是 IV、Tile／AO／Young-Burgess 不適用、iliac wing 向內摺與腹肌分層、塑性變形、厚骨膜少出血 → 找其他出血源、後環不穩可無前環骨折、軟骨骨交界分離、🆕 不會重塑：2022 meta 保守 48% 骨盆不對稱且功能較差、手術：不對稱 >1 cm 或薦骨後移 >5 mm、binder → 血管攝影、前環受傷要 CT、髖臼 >2 mm 同成人）；骨突撕脫（男 78%、平均 14 歲、ASIS sartorius、AIIS rectus、iliac crest obliques、ischial hamstrings、lesser trochanter iliopsoas、體操 ischial、足球 AIIS、田徑 ASIS、iliac crest 約 1 個月前驅、限制負重 3–4 週 → 4 週阻力 → 6–8 週伸展、手術參考 ischial 與 ASIS >15 mm、AIIS >2 cm、86% 3 個月無症狀）；髖脫位（6 小時內復位、CT／MRI、acetabular fleck sign、MRI 看 labral 卡入較敏感、追蹤 6 個月–1 年）；股骨頸（<1%、MFCA 外側骨骺血管、Delbet ON 38／28／18／5%、physis 早閉 22%、coxa vara 18.5%、不癒合 11%、chondrolysis 13.5%、<12 小時不降 ON 甚至增加、復位品質比時機重要、capsular decompression 無證據、<2 歲 spica、I–II 跨 physis、III–IV 年幼保 physis、年長 sliding hip screw）；轉子下（屈外旋外展、<5 歲 spica、橫向或短斜＋大冠狀成角三者 → 99% 不良、5–10 歲彈性釘穿大轉子或後頸、locking eyelets、青少年 reamed nail 避免 varus）；骨幹（1–2% 但住院主因、70% 在骨幹、不會走 42% NAT vs 2.5%、同側頸骨折 0.70–0.87% vs 成人 2–9%、AAOS 2020 CPG 七項只三項強或中等、共識演算法、<6 個月 Pavlik、6 個月–4／6 歲 spica valgus＋recurvatum、5° varus 10° procurvatum、3–6 歲危險因子 >8°、walking spica、2023 abduction brace 6.9% vs 38.4%、spica 4.4 倍、每增一歲 1.3 倍、防水石膏、5–11 歲 <49 kg 長度穩定 ESIN、長度不穩也可、plate 距 distal physis ≥20 mm、遠端 valgus 最高 30%、≥11 歲 lateral entry rigid nail、8–9 歲前大轉子 → coxa valga）；遠端股骨 physis（最快生長、生長障礙 52%：SH I 36%、II 58%、III 49%、IV 64%、ABI、MRI、I／小片 II 交叉光滑 K-wire、大片 II 橫向幹骺螺釘、III–IV 開放＋骨骺螺釘）。"
 ---
 
-> **對照：**OKU 14 [CH61 Pediatric Pelvis, Hip, and Femur Trauma]({{< relref "/chapter_61.md" >}}) → OKU 15 **Ch.69**（章名相同；作者 Madeleine Jackson、Hilda Kriel）｜PDF 16 頁
+> **對照：** OKU 14 [CH61 Pediatric Pelvis, Hip, and Femur Trauma]({{< relref "/chapter_61.md" >}}) → OKU 15 **Ch.69**（章名相同；作者 Madeleine Jackson、Hilda Kriel）｜PDF 16 頁
 >
-> **來源說明：**掃描檔，本頁根據 OCR 文字整理。
+> **來源說明：** 掃描檔，本頁根據 OCR 文字整理。
 >
 > **閱讀方式：**🆕 新增；🔄 改變；✅ 一致；❌ OKU 15 不再涵蓋。
 >
-> 💡 **讀法建議：**最大觀念改變：**小兒骨盆環「不會」充分重塑 → 2022 meta 保守者 48% 骨盆不對稱且功能較差 → 手術門檻：不對稱 >1 cm 或薦骨後移 >5 mm**。另外 **股骨頸：<12 小時復位不降 ON（甚至增加），復位品質才是關鍵**。✅ Delbet ON（38／28／18／5%）與併發症比例、NAT 42% vs 2.5%、spica 5° varus／10° procurvatum 與 OKU 14 相同。🆕 **骨盆合併傷比例、骨突撕脫各部位與運動、abduction brace 6.9% vs 38.4%、spica 4.4 倍、plate 距 physis ≥20 mm、遠端股骨 SH 別生長障礙 36／58／49／64%**。
+> 💡 **讀法建議：** 最大觀念改變：**小兒骨盆環「不會」充分重塑 → 2022 meta 保守者 48% 骨盆不對稱且功能較差 → 手術門檻：不對稱 >1 cm 或薦骨後移 >5 mm**。另外 **股骨頸：<12 小時復位不降 ON（甚至增加），復位品質才是關鍵**。✅ Delbet ON（38／28／18／5%）與併發症比例、NAT 42% vs 2.5%、spica 5° varus／10° procurvatum 與 OKU 14 相同。🆕 **骨盆合併傷比例、骨突撕脫各部位與運動、abduction brace 6.9% vs 38.4%、spica 4.4 倍、plate 距 physis ≥20 mm、遠端股骨 SH 別生長障礙 36／58／49／64%**。
 
 ## 0. 考點變更總表
 

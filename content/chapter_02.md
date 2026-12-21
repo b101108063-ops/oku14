@@ -49,7 +49,7 @@ summary: "本章介紹骨科研究的描述性與分析性設計、病人報告�
 | <span style="color:#60a5fa">Case-control</span> | 依**疾病狀態**分組 | 病例與對照比較暴露程度，求 **odds ratio** |
 
 - **RCT 的缺點**：成本高、耗時、外科領域不總是可行或合乎倫理；因 selection bias，結果未必可推廣至全部族群（前述研究即不知適用於所有翻修病人，或僅高風險者）。多中心 RCT 可改善推論性。2012–2017 年 <span style="color:#f87171;font-weight:600">RCT 僅占 Bone & Joint Journal 原創研究 8%</span>。
-- **Case-control 的難處**：界定**基礎族群（base population）**與選擇對照病人；結果為 odds ratio（暴露者罹病之 odds ÷ 未暴露者之 odds），罕見疾病或事件時可近似相對風險；OR < 1 為降低，OR > 1 為增加。
+- **Case-control 的難處**：界定**基礎族群（base population）** 與選擇對照病人；結果為 odds ratio（暴露者罹病之 odds ÷ 未暴露者之 odds），罕見疾病或事件時可近似相對風險；OR < 1 為降低，OR > 1 為增加。
 
 > **Pearl**：同一個「危險因子」問題，cohort（依暴露分組、算風險）與 case-control（依疾病分組、算 odds）量尺不同；閱讀時先確認切入端。
 

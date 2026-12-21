@@ -10,11 +10,11 @@ summary: "OKU 14 CH36（Ligament Injuries of the Wrist）擴大為手與腕（�
 
 > **對照：**OKU 14 [CH36 Ligament Injuries of the Wrist]({{< relref "/chapter_36.md" >}}) → OKU 15 **Ch.39**（**改名為 Hand and Wrist、範圍擴大**：新增**拇指 UCL 傷**；作者 Lauren E. Wessel、Scott W. Wolfe，本章改編自 OKU 14 Joslyn、Kakar 版本）｜PDF 18 頁
 >
-> **來源說明：**掃描檔，本頁根據 OCR 文字整理。
+> **來源說明：** 掃描檔，本頁根據 OCR 文字整理。
 >
 > **閱讀方式：**🆕 新增；🔄 改變；✅ 一致；❌ OKU 15 不再涵蓋。
 >
-> 💡 **讀法建議：**骨架（Mayo 四型、Garcia-Elias 1–7）與 OKU 14 一致，但 OKU 15 **強調 critical stabilizer 觀念**（Key Study Point：單純 SL 傷不會造成姿勢改變）、**加入 EWAS 關節鏡分類、DST、ANAFAB 與一堆新重建術式**。新增的 **拇指 UCL 段**（Stener、35°／15° 切點、等長點 3 mm／3 mm、MRI 96%／95%）是高頻考點。注意 **VISI 定義在 OKU 15 寫「lunate 掌傾 >20°」**（OKU 14 寫 radiolunate >15°）。
+> 💡 **讀法建議：** 骨架（Mayo 四型、Garcia-Elias 1–7）與 OKU 14 一致，但 OKU 15 **強調 critical stabilizer 觀念**（Key Study Point：單純 SL 傷不會造成姿勢改變）、**加入 EWAS 關節鏡分類、DST、ANAFAB 與一堆新重建術式**。新增的 **拇指 UCL 段**（Stener、35°／15° 切點、等長點 3 mm／3 mm、MRI 96%／95%）是高頻考點。注意 **VISI 定義在 OKU 15 寫「lunate 掌傾 >20°」**（OKU 14 寫 radiolunate >15°）。
 
 ## 0. 考點變更總表
 
@@ -188,7 +188,7 @@ summary: "OKU 14 CH36（Ligament Injuries of the Wrist）擴大為手與腕（�
 
 ### 4.1 Radiocarpal 型（尺移）🆕
 
-- **整個腕骨往尺側平移**；最常見於**先天異常（Madelung）**或 **RA 典型的尺側與掌側腕半脫位**；外傷性較少（近排外在韌帶斷 ± radial styloid 骨折或 SLIL 斷）。
+- **整個腕骨往尺側平移**；最常見於**先天異常（Madelung）** 或 **RA 典型的尺側與掌側腕半脫位**；外傷性較少（近排外在韌帶斷 ± radial styloid 骨折或 SLIL 斷）。
 - **Type I**：radiocarpal 韌帶（DRC、LRL、short RL、RSC）斷 → **整個腕骨含 scaphoid 都移** → radial styloid 與 scaphoid 距離增加。
 - **Type II**：其實是 dissociative —— **scaphoid 不動**，其餘腕骨經斷裂的 SLIL 尺移。
 - 🆕 **常需 radiocarpal 融合（韌帶重建結果令人失望）**。

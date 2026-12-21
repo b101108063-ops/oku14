@@ -8,13 +8,13 @@ weight: 70
 summary: "OKU 14 CH62 改寫（作者 Ward、Lopreiato；18 頁）。🆕 髕骨（約 1%、3–5 歲骨化、12 歲成熟、多為 sleeve avulsion、內側撕脫見於脫位、外側與 vastus lateralis 反覆、與 SLJ 區分、<3 mm 且伸肌完整 → 4–6 週不負重長腿固定）；🆕 tibial eminence（8–14 歲、內側 tibial spine、Meyers-McKeever-Zaricznyj、MRI 合併傷約 45% 其中 87% 需治療、最常外側半月板、保守：無移位或 II 復位 <5 mm、≤20° 屈曲 4–6 週、保守不穩與不癒合較多但 arthrofibrosis 較少、手術：不可復位 II 與所有 III、開放 = 關節鏡、殘餘鬆弛來自 ACL 間質傷但不影響結果、arthrofibrosis 最高 23%）；tibial tubercle（最高 2.7% 近端脛骨骨折、男、肥胖、OSD、2024 腔室症候群只有 1.35%、Ogden、>2 mm 手術、光滑 wire vs 螺釘、避免雙皮質、brace 優於石膏、癒合 98%、ROM 97%、回運動 88%、大腿周徑 25%、併發症 28%）；近端脛骨 physis（約 1% physeal 傷、popliteal artery 延遲、7–10 天重照、貢獻脛骨 55% 與下肢 25%、2 年生長停止 6.4%）；Cozen（3–6 歲、最高 14%、1 年內出現持續到 2 年、多自行改善）；toddler（9 個月–3 歲、2 mm 內穩定、2022 RCT 44 人不固定結果相近 → 觀察）；脛骨幹（15% 長骨、30% 合併腓骨、4.3% 踝骨折、37% 遠端 physis 漏診、腓骨完整 → varus、斷 → valgus、<8 歲 10° varus 5° valgus 10° procurvatum 5° recurvatum 1 cm、>8 歲 5° 5° 0° 5 mm、50% 平移、過度生長 >1 cm、3A、彈性釘距 physis 2 cm、57% 殘餘 >5°、延遲 10%、2023 延遲 6.2% 不癒合 2.7%、2024 石膏 = 彈性釘、rigid nail 限近端脛骨成熟）；踝（35% 下肢骨折為脛骨 physis 其中 73.9% 遠端、SLC 不增加流失、腓骨 SH I 3–4 週、>2 mm 復位、central → AM → PM → lateral、女 14 男 16、2023 triplane Y 型依韌帶、3–4 mm／年、SH II 40–55%、I 3–15%、III 17–25%、IV 25%、V <1%、CORTICES >3 mm gap、5% 二次手術、Tillaux 42 例、McFarland 2024 888 例 bar 57%、triplane 側位 >1 mm PPV 94%、低估 229% 與 184%、2–5 mm gap）；距骨（Hawkins III ON 53.3%、>12 歲不癒合）；跟骨；Lisfranc（20% 漏診、<2 mm 保守）；第五蹠骨（6–8 週、238 例手術 6.3%、2–4 cm 18.8% vs 4.9%、>4 cm 0）。"
 ---
 
-> **對照：**OKU 14 [CH62 Pediatric Knee, Leg, Ankle, and Foot Fractures]({{< relref "/chapter_62.md" >}}) → OKU 15 **Ch.70**（章名相同；作者 Norman H. Ward III、Nicholas Patrick Lopreiato）｜PDF 18 頁
+> **對照：** OKU 14 [CH62 Pediatric Knee, Leg, Ankle, and Foot Fractures]({{< relref "/chapter_62.md" >}}) → OKU 15 **Ch.70**（章名相同；作者 Norman H. Ward III、Nicholas Patrick Lopreiato）｜PDF 18 頁
 >
-> **來源說明：**掃描檔，本頁根據 OCR 文字整理。
+> **來源說明：** 掃描檔，本頁根據 OCR 文字整理。
 >
 > **閱讀方式：**🆕 新增；🔄 改變；✅ 一致；❌ OKU 15 不再涵蓋。
 >
-> 💡 **讀法建議：**OKU 15 **新增髕骨與 tibial eminence 兩段**，並大量更新證據：**tubercle 腔室症候群只有 1.35%（2024）**、**toddler fracture 可以不固定（2022 RCT）**、**McFarland bar 57%（2024，888 例，與復位品質無關）**、**triplane 側位幹骺移位 >1 mm → CT 有手術意義移位 PPV 94%**、**距骨 Hawkins III ON 53.3%**、**Jones 2–4 cm 18.8% 需手術**。✅ 脛骨幹的容許角度（<8 歲 vs >8 歲）與 OKU 14 一致。⚠️ OKU 14 寫 toddler fracture「9 個月–6 歲、斜行遠端 1/3」；OKU 15 定義為 **9 個月–3 歲、單純螺旋無移位**。
+> 💡 **讀法建議：** OKU 15 **新增髕骨與 tibial eminence 兩段**，並大量更新證據：**tubercle 腔室症候群只有 1.35%（2024）**、**toddler fracture 可以不固定（2022 RCT）**、**McFarland bar 57%（2024，888 例，與復位品質無關）**、**triplane 側位幹骺移位 >1 mm → CT 有手術意義移位 PPV 94%**、**距骨 Hawkins III ON 53.3%**、**Jones 2–4 cm 18.8% 需手術**。✅ 脛骨幹的容許角度（<8 歲 vs >8 歲）與 OKU 14 一致。⚠️ OKU 14 寫 toddler fracture「9 個月–6 歲、斜行遠端 1/3」；OKU 15 定義為 **9 個月–3 歲、單純螺旋無移位**。
 
 ## 0. 考點變更總表
 

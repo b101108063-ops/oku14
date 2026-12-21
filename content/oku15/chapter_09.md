@@ -8,7 +8,7 @@ weight: 9
 summary: "OKU 14 兩章（術前評估／術後照護、病人最佳化）合併為一章，22 頁。心肺風險評分、支架、疼痛控制等內容不再出現；新增 GLP-1 agonist 停藥、骨質健康分層與手術延後、精神疾病、肝病 MELD、PVD 的 ABI、抗癌藥物停藥與 HIV 目標值。"
 ---
 
-> **對照：**OKU 14 [CH6 Preoperative Evaluation and Postoperative Care]({{< relref "/chapter_06.md" >}}) ＋ [CH10 Patient Optimization]({{< relref "/chapter_10.md" >}}) → OKU 15 **Ch.9 Perioperative Patient Optimization**｜PDF 篇幅 14 + 12 → 22 頁｜作者群全新
+> **對照：** OKU 14 [CH6 Preoperative Evaluation and Postoperative Care]({{< relref "/chapter_06.md" >}}) ＋ [CH10 Patient Optimization]({{< relref "/chapter_10.md" >}}) → OKU 15 **Ch.9 Perioperative Patient Optimization**｜PDF 篇幅 14 + 12 → 22 頁｜作者群全新
 >
 > **閱讀方式：**🆕 = OKU 14 沒有的內容；🔄 = 數據或建議改變，舊版記法要更新；✅ = 兩版一致；❌ = OKU 15 已不再涵蓋（舊筆記可留作背景，但不是新版考點）。
 
@@ -42,7 +42,7 @@ summary: "OKU 14 兩章（術前評估／術後照護、病人最佳化）合併
 - **不可改變的**（年齡、性別等）：不能矯正，但仍影響手術決策與術前說明。
 - **可改變的**（diabetes、HTN、obesity、PVD、autoimmune、substance use、肝腎疾病、免疫功能低下）：最佳化的空間最大，也是本章的主軸。
 
-> 考點觀念：OKU 15 把**「surgical clearance 不等於 optimization」**寫成重點。內科同意可以開刀，只代表麻醉風險可以接受，不代表已經降低了骨科併發症。
+> 考點觀念：OKU 15 把 **「surgical clearance 不等於 optimization」** 寫成重點。內科同意可以開刀，只代表麻醉風險可以接受，不代表已經降低了骨科併發症。
 
 ---
 
@@ -56,9 +56,9 @@ summary: "OKU 14 兩章（術前評估／術後照護、病人最佳化）合併
 | **Fructosamine**、glycated albumin 🆕 | 約 3 週 | 反映中期控制；> 293 µmol/L 與 PJI 相關，且**不依賴 HbA1c**。營養不良時數值會偏移 |
 
 ### 2.2 數值目標（考點）
-- **術前 HbA1c：**THA／TKA 研究建議以 **7.7%** 為界；文獻的整體目標是 **< 7–8%**。OKU 14 寫的是 < 7%（另有 7.5%），兩個版本的數字要分清楚。
+- **術前 HbA1c：** THA／TKA 研究建議以 **7.7%** 為界；文獻的整體目標是 **< 7–8%**。OKU 14 寫的是 < 7%（另有 7.5%），兩個版本的數字要分清楚。
 - 🆕 踝關節旋轉性骨折：術後 3 個月內任何時間 HbA1c > 7.0%，傷口感染與再手術都會增加。
-- 🆕 **一般血糖目標：**空腹 60–100、非空腹 < 125 mg/dL。**術中 140–200 mg/dL** 可接受。**術後 80–180 mg/dL**，出院前回到 < 180。
+- 🆕 **一般血糖目標：** 空腹 60–100、非空腹 < 125 mg/dL。**術中 140–200 mg/dL** 可接受。**術後 80–180 mg/dL**，出院前回到 < 180。
 - 🆕 **General anesthesia 比 local 或 epidural 更容易高血糖**。術中給 glucocorticoid 能減少 PONV 和腫脹，但要預期血糖會升高。
 
 ### 2.3 術前用藥調整 🆕
@@ -99,7 +99,7 @@ summary: "OKU 14 兩章（術前評估／術後照護、病人最佳化）合併
 
 - 🆕 **約一半的肥胖病人其實營養不良**（矛盾現象），而他們也是骨科手術的大宗。
 - ASPEN 和 Academy of Nutrition and Dietetics 用**臨床評估**定義營養不良，不看抽血數值。
-- **MNA／MNA-SF：**分數低於 24（完整版）或 12（短版）時，建議抽血並轉介營養師。MNA 與 TJA 的住院天數、延遲下床、6 個月內不良事件相關。
+- **MNA／MNA-SF：** 分數低於 24（完整版）或 12（短版）時，建議抽血並轉介營養師。MNA 與 TJA 的住院天數、延遲下床、6 個月內不良事件相關。
 - 🆕 **GNRI**（albumin 加上實際體重與理想體重的比值）：與 TJA 術後 30 天再住院相關。
 - 補充 amino acid 或高熱量蛋白質：膝關節置換後肌肉量和結果都有改善，幾乎沒有壞處。
 
@@ -122,7 +122,7 @@ summary: "OKU 14 兩章（術前評估／術後照護、病人最佳化）合併
 ### 4.2 骨質健康最佳化 🆕
 - DXA 是標準工具。**T score −1 到 −2.4 為 osteopenia，≤ −2.5 為 osteoporosis**；FRAX 用來估計 10 年骨折機率。
 - 低 BMD 會增加 peri-implant fracture、loosening 與 subsidence。
-- **DXA 篩檢對象：**女性 ≥ 65 歲、男性 ≥ 70 歲、> 50 歲且有脆弱性骨折史、FRAX ≥ 8.4% 但從未做過 BMD。
+- **DXA 篩檢對象：** 女性 ≥ 65 歲、男性 ≥ 70 歲、> 50 歲且有脆弱性骨折史、FRAX ≥ 8.4% 但從未做過 BMD。
 - **風險分層與手術時機**（取自 spine bone health optimization 的分層）：
   - 低風險或 osteopenia：只補充 Ca 和 vitamin D，**不需要延後手術**。
   - Osteoporosis（T −2.5 到 −3.0，或 FRAX MOF 20–30%）：加上 antiresorptive 或 anabolic 藥物，**考慮延後**。
@@ -170,19 +170,19 @@ summary: "OKU 14 兩章（術前評估／術後照護、病人最佳化）合併
 
 ## 6. 風濕病用藥 🔄（2022 ACR／AAHKS 指引）
 - 整體原則與 OKU 14 一致，但**依據從 2017 年版更新為 2022 年版**。
-- **繼續使用：**conventional DMARDs（methotrexate、sulfasalazine、hydroxychloroquine、leflunomide、doxycycline、apremilast）。
-- **繼續使用（嚴重 SLE）：**mycophenolate、azathioprine、cyclosporine、tacrolimus 等。要與風濕科討論。
+- **繼續使用：** conventional DMARDs（methotrexate、sulfasalazine、hydroxychloroquine、leflunomide、doxycycline、apremilast）。
+- **繼續使用（嚴重 SLE）：** mycophenolate、azathioprine、cyclosporine、tacrolimus 等。要與風濕科討論。
 - **停用：biologics**。手術排在**該藥給藥週期結束、下一劑之前**。例如每 2 週一劑的藥，在第 3 週手術。
 - 🔄 **JAK inhibitors（tofacitinib、baricitinib、upadacitinib）：術前停 3 天**，第 4 天手術。
 - 非嚴重 SLE：mycophenolate 等藥物術前停 1 週。
-- **何時恢復用藥：**傷口癒合、拆線，沒有明顯腫脹、紅或滲液，也沒有其他感染時，**大約術後 14 天**。
+- **何時恢復用藥：** 傷口癒合、拆線，沒有明顯腫脹、紅或滲液，也沒有其他感染時，**大約術後 14 天**。
 
 ---
 
 ## 7. 精神疾病 🔄（新版獨立成節）
 - TJA 病人中憂鬱約佔 25%；骨科住院病人的精神疾病盛行率 19–86%。
 - 未治療時：opioid 用量較高、併發症較多、pain catastrophizing、住院較久、追蹤流失、PROMs 較差。
-- 🔄 **新觀點：**近期 lumbar fusion 和 TJA 研究發現，校正共病與物質使用後，**有憂鬱的病人效果可以與對照組相當，甚至更好**。所以精神疾病是要處理的因素，不是開刀的禁忌。
+- 🔄 **新觀點：** 近期 lumbar fusion 和 TJA 研究發現，校正共病與物質使用後，**有憂鬱的病人效果可以與對照組相當，甚至更好**。所以精神疾病是要處理的因素，不是開刀的禁忌。
 - 篩檢工具：**PHQ-2、PHQ-9**、SF-12、PROMIS、**Pain Catastrophizing Scale**。
 - 處置：**CBT 加上藥物**，由受過訓練的人員負責。
 
@@ -199,7 +199,7 @@ summary: "OKU 14 兩章（術前評估／術後照護、病人最佳化）合併
 - 常見病因：酒精性、NAFLD／NASH、慢性病毒性肝炎、自體免疫。
 - **Cirrhosis：髖骨折院內死亡率增加約 2 倍。**
 - **MELD 分數：**
-  - TKA：**MELD 10–24（中到重度）**的 30／90 天併發症、住院天數、死亡率都高於 **6–9（輕度）**。
+  - TKA：**MELD 10–24（中到重度）** 的 30／90 天併發症、住院天數、死亡率都高於 **6–9（輕度）**。
   - 髖骨折：**MELD > 9** 的結果較差，分數愈高風險愈高。
 - 先處理病因：戒酒、代謝症候群、治療 hepatitis C。肝病會持續惡化，所以有時「早點開」反而比較好。
 

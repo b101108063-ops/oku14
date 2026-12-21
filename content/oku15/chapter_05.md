@@ -8,7 +8,7 @@ weight: 5
 summary: "篇幅 18 → 8 頁，作者重寫。保留 Medicare／Medicaid、ACA、MACRA、BPCI／CJR；新增 Medicare 各 Part 的資金來源、21st Century Cures Act（Breakthrough Devices、RMAT）、prior authorization 改革、2026 年的 TEAM 新模式、MVP、THA／TKA PROM 強制申報時程，以及倡議與 PAC。DRG、HAC、星等評分、ASC、價格透明不再涵蓋。"
 ---
 
-> **對照：**OKU 14 [CH5 Health Policy]({{< relref "/chapter_05.md" >}}) → OKU 15 **Ch.5 Healthcare Policy**｜PDF 18 → 8 頁（−56%；原 csv 誤將 Ch.6 開頭 4 頁算入本章）｜作者重寫
+> **對照：** OKU 14 [CH5 Health Policy]({{< relref "/chapter_05.md" >}}) → OKU 15 **Ch.5 Healthcare Policy**｜PDF 18 → 8 頁（−56%；原 csv 誤將 Ch.6 開頭 4 頁算入本章）｜作者重寫
 >
 > **來源說明：**OKU 15 這章是掃描檔，本頁根據 OCR 文字整理。內容以**美國制度**為主，台灣考試較少出現，但 OKU 題庫常考。
 >
@@ -110,7 +110,7 @@ summary: "篇幅 18 → 8 頁，作者重寫。保留 Medicare／Medicaid、ACA�
 - 定義：在地方、州、聯邦層級影響公共政策、法規與資源分配的過程。
 - 原則：**以病人為中心的倡議最有說服力**，因為病人是政策制定者的選民，比以醫師自身利益為訴求更有效。
 - 為什麼重要：保險公司、醫院、藥廠等利益團體有各自的政治議程；專科之間在零和的給付規則下互相爭奪，削弱了醫界整體的力量。
-- **AAOS 的資源：**政策簡報與工具包、**National Orthopaedic Leadership Conference**、國會拜會、線上訓練。
+- **AAOS 的資源：** 政策簡報與工具包、**National Orthopaedic Leadership Conference**、國會拜會、線上訓練。
 - **Orthopaedic PAC**：同時支持兩黨的政治人物，是醫界數一數二的 PAC，但參與率與捐款總額仍落後於非醫療 PAC。最簡單的參與方式就是捐款給 PAC。
 
 ---

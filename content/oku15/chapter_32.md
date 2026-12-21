@@ -10,11 +10,11 @@ summary: "OKU 14 CH31 的改寫版（作者 Kachooei、Goltz、Huffman、Oh、Os
 
 > **對照：**OKU 14 [CH31 Elbow Degenerative Conditions and Nerve Disorders]({{< relref "/chapter_31.md" >}}) → OKU 15 **Ch.32**（章名相同、**作者更換**；新增**肘僵硬、異位骨化、血友病關節病、上髁病**，神經部分擴大到**正中神經與 AIN**）｜PDF 18 頁｜作者：Amir R. Kachooei, Daniel E. Goltz, G. Russell Huffman, Luke S. Oh, Daryl C. Osbahr
 >
-> **來源說明：**掃描檔，本頁根據 OCR 文字整理。
+> **來源說明：** 掃描檔，本頁根據 OCR 文字整理。
 >
 > **閱讀方式：**🆕 新增；🔄 改變；✅ 一致；❌ OKU 15 不再涵蓋。
 >
-> 💡 **讀法建議：**OKU 14 大量引用登錄庫存活率與術式比較（Norwegian 92/81/71/61%、in situ 25% vs 前方皮下 12% 翻修）；OKU 15 **全數換新**，改成「**每個疾病：診斷 → 保守 → 手術 → 復健**」的固定架構。新考點集中在 **肘僵硬（arthroscopic 5% vs open 23% 併發症）、HO 切除（20/12/11%）、TEA linked 92% vs unlinked 84%、肘管 in situ 為第一線、AIN→ulnar SETS、電診斷沒有預後價值**。上髁炎從 OKU 14 CH32（肌腱病章）移到本章。
+> 💡 **讀法建議：** OKU 14 大量引用登錄庫存活率與術式比較（Norwegian 92/81/71/61%、in situ 25% vs 前方皮下 12% 翻修）；OKU 15 **全數換新**，改成「**每個疾病：診斷 → 保守 → 手術 → 復健**」的固定架構。新考點集中在 **肘僵硬（arthroscopic 5% vs open 23% 併發症）、HO 切除（20/12/11%）、TEA linked 92% vs unlinked 84%、肘管 in situ 為第一線、AIN→ulnar SETS、電診斷沒有預後價值**。上髁炎從 OKU 14 CH32（肌腱病章）移到本章。
 
 ## 0. 考點變更總表
 
@@ -245,7 +245,7 @@ summary: "OKU 14 CH31 的改寫版（作者 Kachooei、Goltz、Huffman、Oh、Os
   - **翻修**尺神經鬆解
   - **創傷後僵硬鬆解與 HO 切除**
   - **重度尺神經病變**
-- 方式依**體型、軟組織覆蓋、反覆外傷風險（接觸運動員）**選皮下或較侵入的 submuscular。
+- 方式依**體型、軟組織覆蓋、反覆外傷風險（接觸運動員）** 選皮下或較侵入的 submuscular。
 - 🆕 **遠端肱骨骨折手術：例行預防性前方轉位不降低尺神經病變，成人與兒童都不建議**；術前症狀與壓迫可能性較能預測術後症狀。
 - 🆕 **OA 引起的 CuTS**：原發或創傷後 OA 可造成遲發尺神經病變；**內側骨贅縮小 cubital groove 時建議前方轉位**。🆕 **關節鏡鬆解創傷後僵硬後，1 年內需要尺神經鬆解的風險 2.4%（2023）**。
 - 各種轉位：

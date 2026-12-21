@@ -8,9 +8,9 @@ weight: 53
 summary: "OKU 14 CH47 偏影像（WBCT、SPECT-CT 89.2%、定量 MRI、PCFD 分類、TAA 步態）；OKU 15 Ch.53（作者 Wang）全面改寫為解剖＋生物力學。骨（28 骨、mortise、創傷後 OA 佔踝 78%、距下 70.35%、踝軟骨 1–1.6 mm、Chopart 鎖定與 PTT、PCFD 非單一結構、TN 融合減後足 ROM 80–90% vs 距下 50%、踝融合後距下 OA 24–100%、三關節融合後踝 OA 38–61%）；血管（angiosome 切口、外側跟骨動脈 Doppler、距骨主要由 PTA、前內側 ATA、Mueller-Weiss 矛盾扁平足）；神經（deep peroneal neurectomy、sural、saphenous、tarsal tunnel 完整釋放、Baxter 神經、坐骨神經傷以腓總為主的原因）；肌腱（Achilles 3–5 cm 低血供、非發炎、eccentric 最有效、Zadek 截骨、PTT 不打類固醇、FDL 轉移、peroneal 撕裂位置、<50% tubularize、>50% 切除 tenodesis、兩條皆斷看 excursion → graft 或 FHL／FDL 轉移、PL→PB 與 PB→PL）；韌帶（functional treatment、20–30% 轉慢性、慢性不穩腦部變化、copers 無變化、多韌帶協同、單一韌帶不致不穩、AITFL＋deltoid → syndesmosis 不穩、ATFL＋syndesmosis → 外側不穩、deltoid-spring 複合體、Lisfranc plantar band、keystone、外側柱不可融合、<2 mm 保守、fragility index 支持融合、flexible fixation）；步態週期、windlass、tripod 與骨牌效應。"
 ---
 
-> **對照：**OKU 14 [CH47 Foot and Ankle Anatomy and Biomechanics]({{< relref "/chapter_47.md" >}}) → OKU 15 **Ch.53**（章名相同；作者 Migi Wang）｜PDF 12 頁
+> **對照：** OKU 14 [CH47 Foot and Ankle Anatomy and Biomechanics]({{< relref "/chapter_47.md" >}}) → OKU 15 **Ch.53**（章名相同；作者 Migi Wang）｜PDF 12 頁
 >
-> **來源說明：**掃描檔，本頁根據 OCR 文字整理。
+> **來源說明：** 掃描檔，本頁根據 OCR 文字整理。
 >
 > **閱讀方式：**🆕 新增；🔄 改變；✅ 一致；❌ OKU 15 不再涵蓋。
 >

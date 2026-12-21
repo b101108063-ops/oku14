@@ -27,7 +27,7 @@ summary: "本章以骨科角度整合凝血生理、VTE 預防與血液管理三
 凝血形成的纖維蛋白凝塊經**纖維蛋白溶解作用**分解，由 <span style="color:#e2e8f0">plasmin</span>（纖維蛋白酶）介導：
 
 1. 隨**血管內皮結構完整性回復**，內皮細胞釋放**組織型纖維蛋白溶解酶原活化劑（tPA）**。
-2. tPA 將**纖維蛋白溶解酶原（plasminogen）**轉為活性 plasmin。
+2. tPA 將**纖維蛋白溶解酶原（plasminogen）** 轉為活性 plasmin。
 3. Plasmin 切割纖維蛋白並溶解血塊，釋放**纖維蛋白降解產物**，其中包括可臨床測量的 <span style="color:#e2e8f0">D-dimer</span>。
 
 ### 1.3 抗纖維蛋白溶解藥物 (TXA) 的作用位置

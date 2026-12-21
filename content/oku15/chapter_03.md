@@ -8,9 +8,9 @@ weight: 3
 summary: "篇幅 10 → 16 頁，作者重寫，重心大幅改變。OKU 14 談 milestones、溝通（4E）、文化能力、共同決策與知情同意；OKU 15 改談 value-based care、QC／QA／QI、Lean A3 與 SMART、M&M（SBAR、fishbone、5 Whys）、Clavien-Dindo、AAOS CPG／AUC、performance measures、AAOS 建議的 PROMs，以及 TeamSTEPPS。"
 ---
 
-> **對照：**OKU 14 [CH3 Orthopaedic Patient Safety]({{< relref "/chapter_03.md" >}}) → OKU 15 **Ch.3**（同名）｜PDF 10 → 16 頁（+60%）｜作者重寫
+> **對照：** OKU 14 [CH3 Orthopaedic Patient Safety]({{< relref "/chapter_03.md" >}}) → OKU 15 **Ch.3**（同名）｜PDF 10 → 16 頁（+60%）｜作者重寫
 >
-> **來源說明：**OKU 15 這章是掃描檔，本頁根據 OCR 文字整理。
+> **來源說明：** OKU 15 這章是掃描檔，本頁根據 OCR 文字整理。
 >
 > **閱讀方式：**🆕 新增；🔄 改變；✅ 一致；❌ OKU 15 不再涵蓋。**章名相同，內容幾乎整章換新。**
 
@@ -25,7 +25,7 @@ summary: "篇幅 10 → 16 頁，作者重寫，重心大幅改變。OKU 14 談 
 | QC／QA／QI | — | 🆕 三者的定義與臨床例子 | 🆕 |
 | QI 方法 | — | 🆕 Lean（A3）、Six Sigma、Agile、IHI；PDCA／PDSA；**SMART goals**；process map；process、outcome、balancing measures | 🆕 |
 | M&M conference | — | 🆕 **SBAR**、**fishbone diagram**、**Five Whys**、4M／4P 分類 | 🆕 |
-| 併發症分級 | — | 🆕 **Clavien-Dindo（0–V）**及其骨科修訂版 | 🆕 |
+| 併發症分級 | — | 🆕 **Clavien-Dindo（0–V）** 及其骨科修訂版 | 🆕 |
 | CPG 與 AUC | — | 🆕 兩者的差別；AAOS CPG 清單；AGREE 式的背書標準 | 🆕 |
 | Performance measures | — | 🆕 四類：structural、process、outcome、patient experience | 🆕 |
 | PROMs | — | 🆕 **AAOS 建議的 PROM 清單**；ABOS 逐步要求；**CMS 強制 THA／TKA 申報** | 🆕 |
@@ -39,7 +39,7 @@ summary: "篇幅 10 → 16 頁，作者重寫，重心大幅改變。OKU 14 談 
 ### 1.1 定義
 - **醫療品質（IOM）：safe、timely、effective、efficient、equitable、patient-centered** 六個面向。
 - **Value = 健康結果的改善 ÷ 達成改善所花的成本。**降低醫療成本最有效的方法是**改善病人的健康結果**；健康沒有改善，就創造不出 value。
-- **社會契約：**社會給予醫師自主、地位、自律的權利；醫師則要回報專業能力、利他、誠信、當責與透明。**ABOS 認證**就是履行這份契約的機制之一。
+- **社會契約：** 社會給予醫師自主、地位、自律的權利；醫師則要回報專業能力、利他、誠信、當責與透明。**ABOS 認證**就是履行這份契約的機制之一。
 
 ### 1.2 QC、QA、QI 🆕（定義題）
 
@@ -72,9 +72,9 @@ summary: "篇幅 10 → 16 頁，作者重寫，重心大幅改變。OKU 14 談 
   - **B**ackground：病史、適應症、檢查、手術細節、病程、併發症如何被發現與處理
   - **A**ssessment：發生了什麼、為什麼發生（root cause analysis），並回顧文獻
   - **R**ecommendation：避免再發的具體做法
-- **Fishbone diagram：**把原因分成個人、團隊、病人、環境、規則與政策、組織幾類。
-- **Five Whys：**至少連問五次「為什麼」，追到根本原因。
-- 根本原因的歸類方式：**4M（methods、manpower、materials、machinery）**或 **4P（policies、procedures、people、plant）**。
+- **Fishbone diagram：** 把原因分成個人、團隊、病人、環境、規則與政策、組織幾類。
+- **Five Whys：** 至少連問五次「為什麼」，追到根本原因。
+- 根本原因的歸類方式：**4M（methods、manpower、materials、machinery）** 或 **4P（policies、procedures、people、plant）**。
 
 ### 2.1 Clavien-Dindo 分級 🆕（高頻）
 

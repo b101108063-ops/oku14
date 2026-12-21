@@ -8,9 +8,9 @@ weight: 71
 summary: "OKU 14 CH63 改寫（作者 Zusman、Pun、Goldstein；20 頁）。範圍收斂為 DDH、LCP、SCFE 三大疾病；❌ 青少年與年輕成人髖發育不良（LCEA、Tönnis、PAO）與獨立 FAI 段落移除。DDH：🆕 dysplasia 1／100、脫位 1／1,000、術語（simple dysplasia、subluxation、dislocation、neonatal instability 前 4 週）、tight packaging（第一胎、臀位、羊水過少、多產）、女性雌激素、左側（LOA）、一位家長 12%、家長＋手足 36%、族群、襁褓、阻礙復位結構與 limbus、AAP 普遍臨床篩檢＋選擇性超音波、6 週超音波、4–6 個月上限、alpha >60°、beta <55°、覆蓋 50%、inverted labrum → Pavlik 失敗、Graf 表、4 個月後 X 光、骨化核 6 個月、>12 個月延遲、Shenton、Perkin、IHDI、AI、復位後 MRI 優於 CT、<6 個月 Pavlik、3–4 週無改善 → 硬式支具、成功約 90%、femoral nerve palsy、Pavlik harness disease、safe zone、arthrogram、spica 6–12 週。LCP：0.4–24.4／100,000、美國住院下降、男:女 5:1 但女較重、平均 6 歲（2–13）、最高 40% 過重、5–15% 家族、10% 雙側 → 骨骼發育不良與血液病檢查、COL2A1、leptin、前上股骨頭、外展少 15°、Waldenström 修訂、前 6 個月 MRI 低估、perfusion MRI、Catterall head-at-risk（Gage sign）、Herring A／B／C、Stulberg、>8 歲 B 或 B/C 手術有益、>6 歲 >50% 壞死手術較好、免負重至 IIIb、Petrie＋A-frame、外展 ≥30°、頸幹角勿 <105°、varus 10–15°、105–125° 較圓、shelf、triple、arthrodiastasis、<6 歲 80% 好、6–8 歲手術 68–69% vs brace 62%、2022 約 1,200 人 1/3 成年手術 22% THA、過去 26–41%。SCFE：12–13 歲、10／100,000、9–12 歲 physis 變垂直最快、epiphyseal tubercle 變小、甲狀腺低下 32%（2024）、GH、腎性骨病、非肥胖需篩檢、診斷延遲 10 週與 20 週、公保與單親、Drehmann、Loder、不穩 ON 由 47% 修正為 23.9%、Southwick <30／30–60／>60 與 33／66%、Klein、preslip MRI、單支 6.5–7.3 mm 至少 5 牙、入點在 intertrochanteric line 外側與小轉子近端、不穩雙螺釘、閉鎖復位 ON 25–100%、capsular decompression、modified Dunn 不穩 26–29% ON、雙側 20–24%、1/3 平均 6.5 個月對側、modified Oxford ≤20、≤11 歲、角度差 ≤21°、PSA >14° → 65%、2023 約 50 年 41% THA（15 倍）、cam FAI、屈曲＋前傾截骨。"
 ---
 
-> **對照：**OKU 14 [CH63 Pediatric Hip Disorders]({{< relref "/chapter_63.md" >}}) → OKU 15 **Ch.71**（章名相同；作者 Natalie L. Zusman、Stephanie Y. Pun、Rachel Goldstein）｜PDF 20 頁
+> **對照：** OKU 14 [CH63 Pediatric Hip Disorders]({{< relref "/chapter_63.md" >}}) → OKU 15 **Ch.71**（章名相同；作者 Natalie L. Zusman、Stephanie Y. Pun、Rachel Goldstein）｜PDF 20 頁
 >
-> **來源說明：**掃描檔，本頁根據 OCR 文字整理。AAP 篩檢段落有一部分 OCR 缺失。
+> **來源說明：** 掃描檔，本頁根據 OCR 文字整理。AAP 篩檢段落有一部分 OCR 缺失。
 >
 > **閱讀方式：**🆕 新增；🔄 改變；✅ 一致；❌ OKU 15 不再涵蓋。
 >

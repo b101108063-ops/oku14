@@ -8,9 +8,9 @@ weight: 61
 summary: "OKU 14 CH55 的內容幾乎全換（作者 Qureshi、Owusu-Sarpong；10 → 8 頁）。OKU 14 以 MIS 在 ASD 的應用為主（ASD >60% 老年、Cobb >20°、PT >20°、cMIS、Schwab、GAP、MISDEF2、SRS 357 位醫師 43%、可擴張 cage、Mazor X 註冊流程）——全部刪除。OKU 15 改為入門手術技術：MIS tubular microdiskectomy（Wilson frame–Jackson table、離中線 1.5 cm 的 2 cm 切口、16 或 18 mm tube、筋膜離中線約 1 cm、spinolaminar junction 為目標、與椎間盤平行、四象限：superolateral 最安全先做、superomedial、inferolateral 由內往外、inferomedial = 危險區（interlaminar space）、L5–S1 interlaminar 最大、黃韌帶 release vs direct dissection、術後當日出院、6 週避免彎腰扭轉、4 週開始 PT、2023 約 600 例前瞻 MIS 較好、meta ODI 較好）；MIS laminectomy（離中線 2–2.5 cm、20° 內聚、undercut 棘突與對側椎板、保留至少 1 cm pars、黃韌帶保留至最後、23 小時觀察、7 篇 371 例：減壓不足 3%、併發症 18%、硬膜破 3.6–9%、118 例 10 年持久）；enabling technology（robot-assisted 非自主、螺釘準確 >90%、減少輻射、CAS 無剛性臂、3D imaging、AR headset）。"
 ---
 
-> **對照：**OKU 14 [CH55 Thoracolumbar Minimally Invasive Surgical Techniques]({{< relref "/chapter_55.md" >}}) → OKU 15 **Ch.61**（章名相同；作者 Sheeraz A. Qureshi、Stéphane Owusu-Sarpong）｜PDF 8 頁
+> **對照：** OKU 14 [CH55 Thoracolumbar Minimally Invasive Surgical Techniques]({{< relref "/chapter_55.md" >}}) → OKU 15 **Ch.61**（章名相同；作者 Sheeraz A. Qureshi、Stéphane Owusu-Sarpong）｜PDF 8 頁
 >
-> **來源說明：**掃描檔，本頁根據 OCR 文字整理。
+> **來源說明：** 掃描檔，本頁根據 OCR 文字整理。
 >
 > **閱讀方式：**🆕 新增；🔄 改變；✅ 一致；❌ OKU 15 不再涵蓋。
 >

@@ -8,9 +8,9 @@ weight: 82
 summary: "OKU 14 CH74 改寫（作者 Ibe、Barr；10 頁）。脂肪性（最常、lipoma 40–60 歲、成熟脂肪、MRI 各序列等於皮下脂肪且少強化 → 可診斷、>5 cm 深部用 MRI、MDM2 陰性；ALT：大、深、隔 >2 mm、強化 stranding、與 WDLPS 相同、MDM2 FISH 陽性＋CDK4、12q15 控制 p53、復發 8–50%、去分化 0–5%；hibernoma 棕脂肪、PET avid、嗜酸顆粒；lipoma arborescens 膝、滑膜切除；lipoblastoma <3 歲；spindle cell 中年男頸後肩、CD34；atypical spindle cell lipoma MDM2 陰性；fibrolipoma、angiolipoma 痛、myolipoma、chondroid lipoma 易誤為 myxoid LPS 或 EMC）；神經（schwannoma NF2 失功能、20–50 歲、屈側、NF2 與 schwannomatosis（SMARCB1）、周邊脂肪、Antoni A 與 Verocay、Antoni B、S100 與 SOX10 一致陽性、ancient、plexiform 復發多；neurofibroma 20–40 歲、NF1 第 17 號、target sign、S100 不一致、EMA、CD34、切除可致神經缺損）；纖維肌肉（nodular fasciitis <40 歲、快速、USP6、自限；desmoid 10–50 歲、女、雌激素、T1 T2 低、復發 25–68%、寬切除、NSAID、imatinib、pazopanib、nirogacestat、letrozole、冷凍、放療；Dupuytren、Ledderhose、約 25% 雙側、collagenase、完整 plantar fasciectomy；myxoma 40–70 歲、肌內、Mazabraud、T2 高；dermatofibroma <2 cm、storiform、CD68-KP1、冷凍）；滑膜（TGCT 手最常關節外、30–50 歲女、巨細胞＋單核＋hemosiderin；關節內膝、blooming、CSF1 → pexidartinib 肝毒與髮色、放療、90-yttrium、局限 <5%、瀰漫 28–50%；synovial chondromatosis 30–50 歲膝單關節、復發 0–31%、罕見軟骨肉瘤）；囊腫（ganglion 手最常、背側、透光、切除復發比抽吸低；Baker 位於 medial gastrocnemius 與 semimembranosus 之間、處理關節內病因）；hemangioma（<30 歲、大腿、隨活動變化、phlebolith、蛇行、硬化劑、邊緣或寬切除復發較低、栓塞）；hematoma（無外傷要警覺、CTA、可偽裝肉瘤）；abscess。"
 ---
 
-> **對照：**OKU 14 [CH74 Benign Soft-Tissue Tumors and Masses]({{< relref "/chapter_74.md" >}}) → OKU 15 **Ch.82**（章名相同；作者 Izuchukwu Kenneth Ibe、Jennifer Barr）｜PDF 10 頁
+> **對照：** OKU 14 [CH74 Benign Soft-Tissue Tumors and Masses]({{< relref "/chapter_74.md" >}}) → OKU 15 **Ch.82**（章名相同；作者 Izuchukwu Kenneth Ibe、Jennifer Barr）｜PDF 10 頁
 >
-> **來源說明：**掃描檔，本頁根據 OCR 文字整理；數個段落末句的復發率被 OCR 截斷。
+> **來源說明：** 掃描檔，本頁根據 OCR 文字整理；數個段落末句的復發率被 OCR 截斷。
 >
 > **閱讀方式：**🆕 新增；🔄 改變；✅ 一致；❌ OKU 15 不再涵蓋。
 >

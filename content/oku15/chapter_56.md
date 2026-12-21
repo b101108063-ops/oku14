@@ -8,9 +8,9 @@ weight: 56
 summary: "OKU 14 CH50 改寫（作者 Adeyemo、Scott、Gross），16 → 20 頁。🆕 新增 plantar fasciitis 整段（三束、central band、退化非發炎、myxoid、start-up pain、Silfverskiöld、保守 3–6 個月 >90%、不打類固醇、placebo、6–12 個月後 endoscopic fasciotomy 早期較好長期相同、ultrasonic tenotomy、腓腸延長）、bunionette（4°／5° IMA >8°、5th MTP >14°、四型）、小趾變形、Morton（第三間隙、3 cm、送病理）。外側踝（每年 200 萬、ATFL 90%、CFL 40%、三分之一 CAI、functional vs mechanical、前抽屜 >6 mm、Beighton、Brostrom-Gould >90%、全關節鏡等效、suture tape 加速復健）；syndesmosis（MCS >5 mm、overlap、grade 1–3、flexible fixation 較準、再手術少、靜態固定 6–8 週不負重、神經病變與骨鬆仍用螺釘）；peroneal（MRI 敏感 80%、準確 78%、>50% 留存 tubularize、<50% tenodesis、修補比轉移滿意）；Achilles（>10 倍體重、低血供 2–6 cm、氟喹諾酮、2022 手術 12 個月不優、立即負重三楔、mini-open 傷 sural、慢性 >8 週 <2 cm／2–5 cm V-Y＋FHL／>5 cm FHL＋allograft、插入性清創 <50% 剩餘 → FHL、成功 >80%）；PCFD（舊四期、新 A–E、orthotics 不改變 3D 變形、rigid → 雙或三關節、flexible → MDCO＋FDL±spring、Evans（TN 未覆蓋 >50%）、Cotton 或 Lapidus、deltoid 重建）；cavovarus（force couples、CMT 1／2、Coleman block、Dwyer、第一蹠骨背屈截骨、PL→PB、Jones）；Lisfranc（plantar ecchymosis、40% 漏診、2 mm、fleck sign、非手術 6 週、primary arthrodesis 偏好、無長期差異）；hallux valgus（HVA／IMA／DMAA 分級、演算法：無痛不開、MTP OA → 融合、TMT 不穩 → Lapidus、輕 → 遠端、中重 → 近端、Akin）；turf toe（三級、sesamoid 回縮 >3 mm、grade 2 4–6 週、grade 3 運動員手術、70% 回原水準）。"
 ---
 
-> **對照：**OKU 14 [CH50 Foot and Ankle Reconstruction]({{< relref "/chapter_50.md" >}}) → OKU 15 **Ch.56**（章名相同；作者 Adeshina Adeyemo、Daniel J. Scott、Christopher E. Gross）｜PDF 20 頁
+> **對照：** OKU 14 [CH50 Foot and Ankle Reconstruction]({{< relref "/chapter_50.md" >}}) → OKU 15 **Ch.56**（章名相同；作者 Adeshina Adeyemo、Daniel J. Scott、Christopher E. Gross）｜PDF 20 頁
 >
-> **來源說明：**掃描檔，本頁根據 OCR 文字整理。
+> **來源說明：** 掃描檔，本頁根據 OCR 文字整理。
 >
 > **閱讀方式：**🆕 新增；🔄 改變；✅ 一致；❌ OKU 15 不再涵蓋。
 >

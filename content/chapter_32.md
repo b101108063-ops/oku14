@@ -22,21 +22,21 @@ summary: "本章全面探討肘關節上髁炎、遠端肱二頭肌與肱三頭�
 
 | 結構部位 | 解剖起止與組成 | 臨床關鍵功能與力學特性 | 相關病理與表徵 |
 |---|---|---|---|
-| **外側伸肌群 (Common Extensor)** | 起自外上髁，主要包含 `<span style="color:#22d3ee">Extensor Carpi Radialis Brevis (ECRB)</span>` | 手腕背屈與偏斜，抵禦屈曲拉力 | `<span style="color:#e2e8f0">Lateral Epicondylitis</span>`（網球肘），微觀為 `<span style="color:#e2e8f0">Angiofibroblastic Hyperplasia</span>` |
-| **內側屈肌/旋向前肌群 (Flexor-Pronator Mass)** | 起自內上髁，包含 `<span style="color:#22d3ee">Pronator Teres</span>` 及屈肌群 | 肘關節外翻動態穩定器（Dynamic stabilizer） | `<span style="color:#e2e8f0">Medial Epicondylitis</span>`（高爾夫球肘），常伴隨尺神經刺激症狀 |
-| **遠端肱二頭肌腱 (Distal Biceps Tendon)** | 雙肌頭附著於橈骨粗隆背側（長頭靠後深層、短頭靠遠端）；發出 `<span style="color:#22d3ee">Bicipital Aponeurosis (Lacertus Fibrosus)</span>` 內側橫跨 | 肘關節屈曲與前臂旋後的主要動力源 | 急性屈曲外力下離心收縮引發斷裂；若 Lacertus 完整可能掩蓋斷裂 |
-| **遠端肱三頭肌腱 (Distal Triceps Tendon)** | 由外側、長頭與內側頭匯集附著於尺骨鷹嘴（Olecranon），外側延伸至 `<span style="color:#22d3ee">Anconeus Fascia</span>` | 肘關節伸直的主要動力源 | 跌倒或直接撞擊導致斷裂；若外側擴展完整可保留部分伸直肌力 |
-| **尺骨副韌帶 (UCL / MCL Complex)** | 由 `<span style="color:#22d3ee">Anterior Bundle</span>`（前束）、Posterior Bundle 與 Oblique Bundle 組成 | 屈曲 20°–120° 間抵禦外翻應力（Valgus stress）的主要靜態約束 | 投擲運動員Late cocking/acceleration期受超生理外翻應力拉傷 |
-| **外側副韌帶複合體 (LCL Complex)** | 由 `<span style="color:#22d3ee">LUCL</span>`、Radial Collateral Ligament、Annular Ligament 及 Accessory Ligament 組成 | 抵禦內翻（Varus）、外旋及後方剪力 | 損傷導致 `<span style="color:#e2e8f0">Posterolateral Rotatory Instability (PLRI)</span>` |
+| **外側伸肌群 (Common Extensor)** | 起自外上髁，主要包含 <span style="color:#22d3ee">Extensor Carpi Radialis Brevis (ECRB)</span> | 手腕背屈與偏斜，抵禦屈曲拉力 | <span style="color:#e2e8f0">Lateral Epicondylitis</span>（網球肘），微觀為 <span style="color:#e2e8f0">Angiofibroblastic Hyperplasia</span> |
+| **內側屈肌/旋向前肌群 (Flexor-Pronator Mass)** | 起自內上髁，包含 <span style="color:#22d3ee">Pronator Teres</span> 及屈肌群 | 肘關節外翻動態穩定器（Dynamic stabilizer） | <span style="color:#e2e8f0">Medial Epicondylitis</span>（高爾夫球肘），常伴隨尺神經刺激症狀 |
+| **遠端肱二頭肌腱 (Distal Biceps Tendon)** | 雙肌頭附著於橈骨粗隆背側（長頭靠後深層、短頭靠遠端）；發出 <span style="color:#22d3ee">Bicipital Aponeurosis (Lacertus Fibrosus)</span> 內側橫跨 | 肘關節屈曲與前臂旋後的主要動力源 | 急性屈曲外力下離心收縮引發斷裂；若 Lacertus 完整可能掩蓋斷裂 |
+| **遠端肱三頭肌腱 (Distal Triceps Tendon)** | 由外側、長頭與內側頭匯集附著於尺骨鷹嘴（Olecranon），外側延伸至 <span style="color:#22d3ee">Anconeus Fascia</span> | 肘關節伸直的主要動力源 | 跌倒或直接撞擊導致斷裂；若外側擴展完整可保留部分伸直肌力 |
+| **尺骨副韌帶 (UCL / MCL Complex)** | 由 <span style="color:#22d3ee">Anterior Bundle</span>（前束）、Posterior Bundle 與 Oblique Bundle 組成 | 屈曲 20°–120° 間抵禦外翻應力（Valgus stress）的主要靜態約束 | 投擲運動員Late cocking/acceleration期受超生理外翻應力拉傷 |
+| **外側副韌帶複合體 (LCL Complex)** | 由 <span style="color:#22d3ee">LUCL</span>、Radial Collateral Ligament、Annular Ligament 及 Accessory Ligament 組成 | 抵禦內翻（Varus）、外旋及後方剪力 | 損傷導致 <span style="color:#e2e8f0">Posterolateral Rotatory Instability (PLRI)</span> |
 
-> **Pearl**：在評估遠端肱二頭肌斷裂時，必須注意 `<span style="color:#22d3ee">Bicipital Aponeurosis (Lacertus Fibrosus)</span>` 的完整性。若 Lacertus 未撕裂，即使肌腱完全自橈骨粗隆撕脫，前臂屈曲肌力仍可能部分保留，導致臨床檢查誤判肌腱未完全斷裂。
+> **Pearl**：在評估遠端肱二頭肌斷裂時，必須注意 <span style="color:#22d3ee">Bicipital Aponeurosis (Lacertus Fibrosus)</span> 的完整性。若 Lacertus 未撕裂，即使肌腱完全自橈骨粗隆撕脫，前臂屈曲肌力仍可能部分保留，導致臨床檢查誤判肌腱未完全斷裂。
 
 ### 1.2 投擲動力鏈與肘部受力力學 (Kinetic Chain & Biomechanics)
 
 投擲動作（如棒球投球）在 late cocking 與 early acceleration 階段會對肘關節施加超生理的屈曲外翻應力，形成典型的病理張力與壓力分佈：
 1. **內側張力 (Medial Tension)**：微創傷累積於 UCL 前束及屈肌旋前肌群，導致 UCL 鬆弛或撕裂。
-2. **外側外翻壓縮力 (Lateral Compression)**：橈骨頭與肱骨小頭（Capitellum）碰撞，易造成 `<span style="color:#e2e8f0">Osteochondritis Dissecans (OCD)</span>` 或剪切軟骨損傷。
-3. **後方剪力 (Posterior Shear)**：鷹嘴尖端與鷹嘴窩後內側壁摩擦碰撞，形成 `<span style="color:#e2e8f0">Valgus Extension Overload (VEO) Syndrome</span>` 及後內側骨刺（Osteophytes）。
+2. **外側外翻壓縮力 (Lateral Compression)**：橈骨頭與肱骨小頭（Capitellum）碰撞，易造成 <span style="color:#e2e8f0">Osteochondritis Dissecans (OCD)</span> 或剪切軟骨損傷。
+3. **後方剪力 (Posterior Shear)**：鷹嘴尖端與鷹嘴窩後內側壁摩擦碰撞，形成 <span style="color:#e2e8f0">Valgus Extension Overload (VEO) Syndrome</span> 及後內側骨刺（Osteophytes）。
 
 <!-- FIG: 投擲動作 late cocking 期肘關節外翻應力與受力分佈示意圖 -->
 ![投擲動作 late cocking 期肘關節外翻應力與受力分佈示意圖](/images/oku14/ch32_p0411_fig1.jpg)
@@ -53,11 +53,11 @@ summary: "本章全面探討肘關節上髁炎、遠端肱二頭肌與肱三頭�
 |---|---|---|---|
 | **外側上髁炎 (Lateral Epicondylitis)** | Cozen test, Mill test, Maudsley test（中指抗阻背屈） | 灰階超音波或 MRI 顯示 ECRB 起點增厚、低回音或膠原結構水中縫撕裂（<!-- FIG: MRI interstitial tearing -->） | 需排除頸椎神經根病變與橈隧道症候群（Radial Tunnel Syndrome） |
 | **遠端肱二頭肌斷裂 (Distal Biceps Rupture)** | Hook test, Passive forearm pronation, Biceps crease interval | 磁振造影（MRI）為黃金標準；FAS（Flexion-Abduction-Supination）切面可提升撕裂分級精準度 | 單純超音波敏感度稍遜於 MRI，但在完全撕裂診斷尚屬可靠 |
-| **遠端肱三頭肌斷裂 (Distal Triceps Rupture)** | 鷹嘴上方可觸及凹陷（Palpable defect）、肘伸直抗阻無力 | X 光可見 `<span style="color:#e2e8f0">Enthesophyte</span>` 撕脫骨折；MRI 評估撕裂百分比 | 外側延伸 fascia 完整時，主動伸肘可能僅輕微減弱 |
+| **遠端肱三頭肌斷裂 (Distal Triceps Rupture)** | 鷹嘴上方可觸及凹陷（Palpable defect）、肘伸直抗阻無力 | X 光可見 <span style="color:#e2e8f0">Enthesophyte</span> 撕脫骨折；MRI 評估撕裂百分比 | 外側延伸 fascia 完整時，主動伸肘可能僅輕微減弱 |
 | **UCL 內側副韌帶損傷** | Milking maneuver, Moving valgus stress test, Arm bar test | 磁振造影關節造影（MR Arthrography）具有最高敏感度與專一性（可見 T-sign）；動態超音波可量化關節間隙（Gapping） | 側向 stress X 光臨床價值有限；超音波檢測受操作者技術高度影響 |
 | **PLRI 外側外旋不穩定** | Lateral pivot-shift test, Posterolateral rotatory drawer test, Chair push-up test | MRI 評估 LUCL 肱骨端撕脫；X 光可能顯示橈骨頭後外側半脫位 | 病人清醒時常因疼痛防禦性肌肉收縮（Apprehension）而呈現偽陰性 |
 
-> **Danger zone**：`<span style="color:#f87171">Moving Valgus Stress Test</span>` 在動態屈伸角度（特別是屈曲 90° 附近）過渡時，比靜態外翻應力測試更能誘發 UCL 鬆弛與疼痛。屍體力學研究顯示動態測試下 UCL 伸長量顯著大於靜態測試。
+> **Danger zone**：<span style="color:#f87171">Moving Valgus Stress Test</span> 在動態屈伸角度（特別是屈曲 90° 附近）過渡時，比靜態外翻應力測試更能誘發 UCL 鬆弛與疼痛。屍體力學研究顯示動態測試下 UCL 伸長量顯著大於靜態測試。
 
 ---
 
@@ -84,7 +84,7 @@ summary: "本章全面探討肘關節上髁炎、遠端肱二頭肌與肱三頭�
 | **UCL 撕裂（棒球投手）** | 高階運動員保守治療失敗、全層撕裂或遠端撕裂 | Modified Jobe, Docking, DANE TJ 術式重建（自體 Palmaris longus 或 Gracilis） | 骨隧道綁繫、Cortical button 或 Internal Brace 強化 |
 | **LUCL 撕裂與 PLRI** | 創傷後慢性 PLRI（如脫位後）、保守無效 | LUCL 重建（Autograft / Allograft）或帶狀膠帶內內部支架（Internal Brace） | 骨隧道與 Docking 固定；需同步矯正骨骼偏斜 |
 
-> **Pearl**：在決定遠端肱二頭肌切口時，**單一切口（Single-incision）**具有較低的神經損傷風險，但 `<span style="color:#22d3ee">Lateral Antebrachial Cutaneous Nerve (LABCN)</span>` 感覺麻木率較高；**雙切口（Dual-incision）**能減少 LABCN 傷害，但 `<span style="color:#f87171">Posterior Interosseous Nerve (PIN)</span>` 暫時性麻痺與 `<span style="color:#f87171">Heterotopic Ossification (HO)</span>` / 異位骨化甚至骨連接（Synostosis）發生率顯著較高。
+> **Pearl**：在決定遠端肱二頭肌切口時，**單一切口（Single-incision）** 具有較低的神經損傷風險，但 <span style="color:#22d3ee">Lateral Antebrachial Cutaneous Nerve (LABCN)</span> 感覺麻木率較高；**雙切口（Dual-incision）** 能減少 LABCN 傷害，但 <span style="color:#f87171">Posterior Interosseous Nerve (PIN)</span> 暫時性麻痺與 <span style="color:#f87171">Heterotopic Ossification (HO)</span> / 異位骨化甚至骨連接（Synostosis）發生率顯著較高。
 
 ---
 
@@ -93,7 +93,7 @@ summary: "本章全面探討肘關節上髁炎、遠端肱二頭肌與肱三頭�
 ### 4.1 遠端肱二頭肌與肱三頭肌修復陷阱 (Distal Biceps & Triceps Repair)
 
 1. **橈骨粗隆探查與 PIN 神經保護**：
-   - 在單一切口前側入路中，打入皮質按鈕（Cortical button）導針時，前臂必須維持在**極度旋後（Full Supination）**位置。MRI 實證研究證實，旋後能顯著增加橈骨粗隆解剖軌跡與 PIN 神經之間的安全距離。
+   - 在單一切口前側入路中，打入皮質按鈕（Cortical button）導針時，前臂必須維持在**極度旋後（Full Supination）** 位置。MRI 實證研究證實，旋後能顯著增加橈骨粗隆解剖軌跡與 PIN 神經之間的安全距離。
 2. **慢性退縮肌腱重建 (Chronic Retracted Biceps Rupture)**：
    - 傷後 >4-6 週之慢性退縮病例，若無法直接拉回橈骨粗隆，可採用自體或異體肌腱（如 Semitendinosus autograft / Achilles allograft）進行解剖重建。實證顯示儘管延遲 primary repair 技術難度高，其 PREE 與 MEPS 評分仍略優於肌腱移植重建。
 
@@ -105,13 +105,13 @@ summary: "本章全面探討肘關節上髁炎、遠端肱二頭肌與肱三頭�
 UCL 重建術（Tommy John Surgery）的核心在於解剖重建前束的前支（Anterior band of anterior bundle）：
 
 | 重建術式 (Technique) | 切口與肌肉處理 | 骨隧道結構設計 | 尺神經處置 (Ulnar Nerve) | 臨床優缺點與實證 |
-|---|---|---|---|
+|---|---|---|---|---|
 | **Modified Jobe** | 前側分開屈肌旋前肌群（Preserving flexor mass） | 肱骨 Y 型隧道，尺骨 Sublime tubercle V 型隧道 | 傳統上需進行神經前移 (Transposition) | 歷史最悠久，但神經前移可能增加神經症狀率 |
 | **Docking Technique** | Split flexor carpi ulnaris (FCU) | 肱骨雙小孔 Docking 隧道，尺骨隧道 | 預設留在原位（In situ），必要時才前移 | 降低尺神經併發症，高強度與良好回場率 |
 | **DANE TJ Technique** | Muscle-splitting | 肱骨 Docking 隧道，尺骨使用 Interference Screw 固定 | 多數留在原位 | 簡化尺骨固定程序 |
 | **Internal Brace Augmentation** | Muscle-splitting | 縫線膠帶（Suture Tape）強化自體移植肌腱或修復結構 | 留在原位 | 屍體力學顯示可提升剛度（Stiffness）與極限破壞扭矩 |
 
-> **Danger zone**：取取自體 `<span style="color:#22d3ee">Palmaris Longus</span>` 肌腱前，術前必須理學檢查確認其存在。人口統計顯示，單側缺損率約 16%、雙側缺損率約 9%。若術前未察覺先天性缺損而盲目切開，極易誤割 `<span style="color:#f87171">Median Nerve</span>`（正中神經），造成災難性醫療事故！
+> **Danger zone**：取取自體 <span style="color:#22d3ee">Palmaris Longus</span> 肌腱前，術前必須理學檢查確認其存在。人口統計顯示，單側缺損率約 16%、雙側缺損率約 9%。若術前未察覺先天性缺損而盲目切開，極易誤割 <span style="color:#f87171">Median Nerve</span>（正中神經），造成災難性醫療事故！
 
 <!-- FIG: UCL 重建術中移植物固定與隧道打孔位置示意圖 -->
 ![UCL 重建術中移植物固定與隧道打孔位置示意圖](/images/oku14/ch32_p0432_fig1.jpg)
@@ -136,7 +136,7 @@ UCL 重建術（Tommy John Surgery）的核心在於解剖重建前束的前支�
   - 投手（Pitchers）需 10–14 個月（甚至 18 個月）方能完全返回投手丘。
 
 > **Pearl（復健實證 Warning）**：
-> 1. 在恢復投擲計畫中，傳統常用的 `<span style="color:#fbbf24">Crow Hop</span>` 墊步投球方式，在 60 呎內的投擲距離中，對肘關節內側產生的外翻扭矩反而高於站立投擲！
+> 1. 在恢復投擲計畫中，傳統常用的 <span style="color:#fbbf24">Crow Hop</span> 墊步投球方式，在 60 呎內的投擲距離中，對肘關節內側產生的外翻扭矩反而高於站立投擲！
 > 2. 投手自感「50% 或 75% 力道」投球時，實際球速與肘部扭矩遠高於預期。建議在復健期全程搭配測速槍（Radar gun）監測實際球速。
 
 ### 5.2 臨床實證數據比較表

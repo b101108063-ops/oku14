@@ -22,7 +22,7 @@ summary: "本章介紹三維列印、電腦導航與機器人輔助手術、自�
 
 3D 列印器械用於**矯正畸形**。這些器械於術前完成 3D 列印與滅菌，術中協助醫師完成 <span style="color:#22d3ee">drill trajectory（鑽孔軌跡）</span>、<span style="color:#22d3ee">osteotomies（截骨）</span>，以及<span style="color:#22d3ee">component positioning and orientation（假體位置與定向）</span>。
 
-- 此類器械在 **total knee arthroplasty（TKA）**已有明確的應用紀錄與有效性，並正逐步於脊柱、上肢、畸形矯正與創傷領域獲得接受。
+- 此類器械在 **total knee arthroplasty（TKA）** 已有明確的應用紀錄與有效性，並正逐步於脊柱、上肢、畸形矯正與創傷領域獲得接受。
 - **脊柱手術**：3D 列印的 drill guide 可提供 screw trajectory、depth 與 size 的指引，降低神經血管損傷風險。
 - **2021 年研究**顯示，3D 列印 drill guide 可改善 pedicle screw 置入的準確度、減少失血量、縮短手術時間並減少透視（fluoroscopy）時間。
 - 上述「減少失血、減少透視時間、縮短手術時間」的效益，亦已在**小兒骨科**、**total joint arthroplasty** 與**創傷手術**中獲得證實。
@@ -84,7 +84,7 @@ summary: "本章介紹三維列印、電腦導航與機器人輔助手術、自�
 **材料**：3D 列印植入物使用多種材料，包括 <span style="color:#fb923c">titanium（鈦）</span> 與 <span style="color:#fb923c">polyether ether ketone（PEEK，聚醚醚酮）</span>。
 
 - **歐洲與中國**：以**多孔鈦（porous titanium）**3D 列印**自訂脊柱植入物**，用於治療腫瘤切除所造成的骨缺損。
-- **美國 Conformis**：依病人獨特解剖，製造客製化與個人化的 **hip（鈦）**與 **knee（cobalt-chromium、鈦、polyethylene）** 置換物。
+- **美國 Conformis**：依病人獨特解剖，製造客製化與個人化的 **hip（鈦）** 與 **knee（cobalt-chromium、鈦、polyethylene）** 置換物。
 - **美國 Zimmer Biomet**：為**嚴重 acetabulum 骨缺損與異常股骨解剖**的病人，客製化製造由鈦原料以 **computer numerical control（CNC）** 加工之 acetabular component。
 - **Zimmer Biomet** 亦製造**數量有限**的 machined custom hip stem（total hip arthroplasty 用）與 reverse total shoulder arthroplasty 的 custom glenoid implant。
 - **法規現況**：3D 列印之客製化 revision component **目前尚未在美國核准**。
@@ -119,7 +119,7 @@ summary: "本章介紹三維列印、電腦導航與機器人輔助手術、自�
 - 以 3D 列印製造**生物性肌肉骨骼組織**（ie, cartilage、bone、tendons）正在積極研究中。
 - **2020 年研究**：解析度提升的 3D 列印技術提升了製造**複雜複合組織**（具有不同材料性質）的能力。
 - 研究重點集中於複製 **articular cartilage（關節軟骨）、bone（骨）、meniscus（半月板）與 intervertebral disks（椎間盤）**。
-- 將**活體人源多能細胞（pluripotent cells）**整合進 cartilage 3D 列印，「前景可期」。
+- 將**活體人源多能細胞（pluripotent cells）** 整合進 cartilage 3D 列印，「前景可期」。
 - **四維列印（4D printing）**：可載入藥物、生物製劑與蛋白質作為載體的**解剖複雜骨替代物**正在開發中。
 
 **四維列印的當前研究方向：**
@@ -132,7 +132,7 @@ summary: "本章介紹三維列印、電腦導航與機器人輔助手術、自�
 **擴增實境（Augmented Reality）**
 
 - 術中使用 3D AR 系統的開發正在**口腔手術、髖關節與膝關節手術、脊柱手術**中推進。
-- 這些系統仍處於**「嬰兒期」**，需要 3D 可視化演算法、準確的模型配準方法，以及建立**共同參考點與陣列（common reference points and arrays）**的可靠方法等技術精煉。
+- 這些系統仍處於 **「嬰兒期」**，需要 3D 可視化演算法、準確的模型配準方法，以及建立**共同參考點與陣列（common reference points and arrays）** 的可靠方法等技術精煉。
 - 隨著技術（如 headsets、演算法）成熟，AR 系統**可能會更廣泛普及**。
 
 ---

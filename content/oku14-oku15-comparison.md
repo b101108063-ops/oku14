@@ -191,11 +191,11 @@ weight: 0
 
 ## 重點變動摘要
 
-- **刪除／併入：**OKU 14 CH6 *Preoperative Evaluation and Postoperative Care* 不再獨立成章，與 CH10 *Patient Optimization* 合併為 OKU 15 Ch.9 *Perioperative Patient Optimization*。
-- **拆分（5 處）：**新技術（CH11 → Ch.10 機器人/導航/AR/VR + Ch.11 AI/ML）、肩（CH28 → Ch.28 rotator cuff 等 + Ch.29 投擲肩與不穩定）、手腕神經與關節炎（CH35 → Ch.37 + Ch.38）、手腕骨折與顯微重建（CH38 → Ch.41 + Ch.42）。
-- **移位：**Spinal Trauma 由 Trauma section（OKU 14 CH26）移至 Spine section（OKU 15 Ch.64）。
-- **全新章節（5 章）：**Ch.12 Remote Patient Monitoring、Ch.34 Elbow Arthroscopy and Chondral Lesions、Ch.51 Patellofemoral Instability、Ch.52 Malalignment and Osteotomies of the Knee、Ch.65 Adult Spinal Deformity。
-- **範圍調整：**3D Technologies → 3D Printing；Inflammation and Immunology → 限定 in Osteoarthritis；Wrist ligament → Hand and Wrist；Early Degenerative Conditions of the Hip → Hip Preservation；Pediatric Upper Extremity Disorders → Congenital Disorders of the Upper Limb。
+- **刪除／併入：** OKU 14 CH6 *Preoperative Evaluation and Postoperative Care* 不再獨立成章，與 CH10 *Patient Optimization* 合併為 OKU 15 Ch.9 *Perioperative Patient Optimization*。
+- **拆分（5 處）：** 新技術（CH11 → Ch.10 機器人/導航/AR/VR + Ch.11 AI/ML）、肩（CH28 → Ch.28 rotator cuff 等 + Ch.29 投擲肩與不穩定）、手腕神經與關節炎（CH35 → Ch.37 + Ch.38）、手腕骨折與顯微重建（CH38 → Ch.41 + Ch.42）。
+- **移位：** Spinal Trauma 由 Trauma section（OKU 14 CH26）移至 Spine section（OKU 15 Ch.64）。
+- **全新章節（5 章）：** Ch.12 Remote Patient Monitoring、Ch.34 Elbow Arthroscopy and Chondral Lesions、Ch.51 Patellofemoral Instability、Ch.52 Malalignment and Osteotomies of the Knee、Ch.65 Adult Spinal Deformity。
+- **範圍調整：** 3D Technologies → 3D Printing；Inflammation and Immunology → 限定 in Osteoarthritis；Wrist ligament → Hand and Wrist；Early Degenerative Conditions of the Hip → Hip Preservation；Pediatric Upper Extremity Disorders → Congenital Disorders of the Upper Limb。
 
 ## 更新原則
 

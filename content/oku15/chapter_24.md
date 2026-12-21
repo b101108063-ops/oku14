@@ -8,9 +8,9 @@ weight: 24
 summary: "作者改為 Patel、Dehghan。範圍往近端延伸：新增鎖骨（含 dual mini-fragment plating）、胸鎖與肩鎖關節（Rockwood）、肩胛骨（手術門檻、RSA 後 acromion／spine 骨折）、橈腕脫位；掌骨與指骨整段刪除。數字更新：肱骨幹橈神經麻痺 7–17%、85% 自行恢復；brace nonunion 17.4%（MA），6 週骨折處有活動預測 nonunion；肱骨近端 2023 RCT ORIF 併發症 45%；橈骨遠端手術效益隨年齡遞減（<70 歲有益、>80 歲無益）；SWIFFT 嚴重併發症 14% vs 1%；nightstick 骨折改為手術較佳。"
 ---
 
-> **對照：**OKU 14 [CH23 Upper Extremity Trauma]({{< relref "/chapter_23.md" >}}) → OKU 15 **Ch.24**（同名）｜作者：Midhat Patel, Niloofar Dehghan
+> **對照：** OKU 14 [CH23 Upper Extremity Trauma]({{< relref "/chapter_23.md" >}}) → OKU 15 **Ch.24**（同名）｜作者：Midhat Patel, Niloofar Dehghan
 >
-> **來源說明：**掃描檔，本頁根據 OCR 文字整理。
+> **來源說明：** 掃描檔，本頁根據 OCR 文字整理。
 >
 > **閱讀方式：**🆕 新增；🔄 改變；✅ 一致；❌ OKU 15 不再涵蓋。
 >
