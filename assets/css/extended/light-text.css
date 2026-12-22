@@ -1,2 +1,0 @@
-/* 淺色主題下，內文的淺灰字 (#e2e8f0) 會看不見，改用主題文字色 */
-:root:not([data-theme="dark"]) .post-content span[style*="#e2e8f0"] { color: var(--content) !important; }

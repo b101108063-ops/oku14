@@ -1,0 +1,192 @@
+# 網站設定：書名、首頁分組（只供瀏覽）。新增的章節會自動列入；沒對到分組的會列在「其他」。
+title: OKU 骨科筆記
+sub: Orthopaedic Knowledge Update 14 筆記，與 OKU 15 逐章更新
+hint: 搜尋骨折、手術或分型
+example: DAIR 感染
+order: weight
+groups:
+- {part: OKU 14　原書筆記（2024）, name: 一般主題, key: '', from: 1, to: 11}
+- {part: OKU 14　原書筆記（2024）, name: 轉譯科學與新興技術, key: '', from: 12, to: 20}
+- {part: OKU 14　原書筆記（2024）, name: 創傷, key: '', from: 21, to: 26}
+- {part: OKU 14　原書筆記（2024）, name: 肩, key: '', from: 27, to: 29}
+- {part: OKU 14　原書筆記（2024）, name: 肘, key: '', from: 30, to: 32}
+- {part: OKU 14　原書筆記（2024）, name: 手與腕, key: '', from: 33, to: 38}
+- {part: OKU 14　原書筆記（2024）, name: 髖與股骨, key: '', from: 39, to: 42}
+- {part: OKU 14　原書筆記（2024）, name: 膝, key: '', from: 43, to: 46}
+- {part: OKU 14　原書筆記（2024）, name: 足踝, key: '', from: 47, to: 50}
+- {part: OKU 14　原書筆記（2024）, name: 脊椎, key: '', from: 51, to: 57}
+- {part: OKU 14　原書筆記（2024）, name: 小兒骨科, key: '', from: 58, to: 69}
+- {part: OKU 14　原書筆記（2024）, name: 腫瘤與病理, key: '', from: 70, to: 75}
+- {part: OKU 15　更新筆記（2027）, name: 一般主題, key: oku15, from: 1, to: 12}
+- {part: OKU 15　更新筆記（2027）, name: 轉譯科學與新興技術, key: oku15, from: 13, to: 21}
+- {part: OKU 15　更新筆記（2027）, name: 創傷, key: oku15, from: 22, to: 26}
+- {part: OKU 15　更新筆記（2027）, name: 肩, key: oku15, from: 27, to: 30}
+- {part: OKU 15　更新筆記（2027）, name: 肘, key: oku15, from: 31, to: 34}
+- {part: OKU 15　更新筆記（2027）, name: 手與腕, key: oku15, from: 35, to: 42}
+- {part: OKU 15　更新筆記（2027）, name: 髖與股骨, key: oku15, from: 43, to: 46}
+- {part: OKU 15　更新筆記（2027）, name: 膝, key: oku15, from: 47, to: 52}
+- {part: OKU 15　更新筆記（2027）, name: 足踝, key: oku15, from: 53, to: 56}
+- {part: OKU 15　更新筆記（2027）, name: 脊椎, key: oku15, from: 57, to: 65}
+- {part: OKU 15　更新筆記（2027）, name: 小兒骨科, key: oku15, from: 66, to: 77}
+- {part: OKU 15　更新筆記（2027）, name: 腫瘤與病理, key: oku15, from: 78, to: 83}
+- {part: 版本對照, name: 改名、拆分、合併與新增, paths: [oku14-oku15-comparison.md]}
+# 章名（覆寫頁面自己的 title）
+titles:
+  chapter_01.md: 骨科研究方法與實證層級（Orthopaedic Research）
+  chapter_02.md: 生物統計學（Biostatistics）
+  chapter_03.md: '骨科病人安全：核心能力與溝通技巧（Orthopaedic Patient Safety: Core Competencies and Communication Skills）'
+  chapter_04.md: 骨科產品的法規管制（Regulation of Orthopaedic Products）
+  chapter_05.md: 醫療政策（Health Policy）
+  chapter_06.md: 骨科病人術前評估與術後照護（Preoperative Evaluation and Postoperative Care of the Orthopaedic Patient）
+  chapter_07.md: 凝血功能與血液管理（Coagulation and Blood Management）
+  chapter_08.md: 肌肉骨骼生物力學與生物材料（Musculoskeletal Biomechanics and Biomaterials）
+  chapter_09.md: 肌肉骨骼影像學原則（Musculoskeletal Imaging Principles）
+  chapter_10.md: 病人最佳化（Patient Optimization）
+  chapter_11.md: 骨科手術新技術：機器人、人工智慧與機器學習（New Technology in Orthopaedic Surgery）
+  chapter_12.md: 正常骨與病變骨的結構與生物學（Structure and Biology of Normal and Diseased Bone）
+  chapter_13.md: 生物材料與植入物（Biomaterials and Implants）
+  chapter_14.md: 肌肉骨骼力學與動作學（Musculoskeletal Mechanics and Kinesiology）
+  chapter_15.md: 正常與異常骨折癒合（Normal and Abnormal Fracture Healing）
+  chapter_16.md: 關節軟骨生物學、骨關節炎、生物製劑與幹細胞治療（Articular Cartilage Biology, Osteoarthritis, Biologics, and Stem Cell Therapy）
+  chapter_17.md: 肌肉與神經疾病（Muscle and Nerve Disorders）
+  chapter_18.md: 骨科感染與微生物學（Orthopaedic Infections and Microbiology）
+  chapter_19.md: 骨科手術三維度技術的應用（Applications of Three-Dimensional Technologies in Orthopaedic Surgery）
+  chapter_20.md: 發炎與免疫學（Inflammation and Immunology）
+  chapter_21.md: 多發創傷照護（Polytrauma Care）
+  chapter_22.md: 開放性骨折的處置（Management of Open Fractures）
+  chapter_23.md: 上肢創傷（Upper Extremity Trauma）
+  chapter_24.md: 下肢創傷（Lower Extremity Trauma）
+  chapter_25.md: 骨盆創傷（Pelvic Trauma）
+  chapter_26.md: 脊椎創傷（Spinal Trauma）
+  chapter_27.md: 肩部解剖、生物力學、臨床評估與影像（Shoulder Anatomy, Biomechanics, Clinical Evaluation, and Imaging）
+  chapter_28.md: 旋轉肌袖疾病、鈣化性肌腱炎、沾黏性肩囊炎、投擲肩與肩關節不穩定（Rotator Cuff Disease, Calcific Tendinitis, Adhesive Capsulitis, Throwing Shoulder, and Instability）
+  chapter_29.md: 肩部關節炎與人工關節置換（Shoulder Arthritis and Arthroplasty）
+  chapter_30.md: 肘部解剖、生物力學、理學檢查與影像（Anatomy, Biomechanics, Physical Examination, and Imaging of the Elbow）
+  chapter_31.md: 肘部退行性疾病與神經病變（Elbow Degenerative Conditions and Nerve Disorders）
+  chapter_32.md: 肌腱病、投擲傷害與肘韌帶重建（Tendinopathy, Throwing Injuries, and Elbow Ligament Reconstruction）
+  chapter_33.md: 手與腕的解剖、臨床檢查與影像（Anatomy, Clinical Examination, and Imaging of the Hand and Wrist）
+  chapter_34.md: 手與腕的骨與軟組織感染及血管疾病（Bone and Soft-Tissue Infections and Vascular Conditions of the Hand and Wrist）
+  chapter_35.md: 神經病變與手部關節炎（Neuropathies and Hand Arthritis）
+  chapter_36.md: 腕關節韌帶損傷（Ligament Injuries of the Wrist）
+  chapter_37.md: 手腕肌腱損傷與肌腱病（Tendon Injuries and Tendinopathies of the Hand and Wrist）
+  chapter_38.md: '手腕損傷、骨折與重建：顯微外科與再植（Hand and Wrist Injuries, Fractures, and Reconstruction: Microsurgery and Replantation）'
+  chapter_39.md: 髖關節解剖與生物力學、評估、理學檢查與影像（Anatomy and Biomechanics, Evaluation, Clinical Examination, and Imaging of the Hip）
+  chapter_40.md: 髖關節早期退行性病變（Early Degenerative Conditions of the Hip）
+  chapter_41.md: 髖關節肌肉、神經血管與軟組織疾病（Muscular, Neurovascular, and Soft-Tissue Conditions of the Hip）
+  chapter_42.md: 髖關節終末期退化與髖關節重建（End-Stage Hip Degeneration and Hip Reconstruction）
+  chapter_43.md: 膝關節韌帶損傷（Ligament Injuries to the Knee）
+  chapter_44.md: '膝關節關節軟骨：缺陷、退變與保留（Articular Cartilage of the Knee: Defects, Degeneration, and Preservation）'
+  chapter_45.md: 半月板病變、修復與移植（Meniscal Pathology, Repair, and Transplant）
+  chapter_46.md: 膝關節炎與重建（Knee Arthritis and Reconstruction）
+  chapter_47.md: 足踝解剖與生物力學（Foot and Ankle Anatomy and Biomechanics）
+  chapter_48.md: 足踝退行性病變與骨壞死（Degenerative Conditions and Osteonecrosis of the Foot and Ankle）
+  chapter_49.md: 糖尿病足（The Diabetic Foot）
+  chapter_50.md: 足踝重建（Foot and Ankle Reconstruction）
+  chapter_51.md: 脊椎解剖（Spine Anatomy）
+  chapter_52.md: 脊椎評估、理學檢查與影像（Spine Evaluation, Clinical Examination, and Imaging）
+  chapter_53.md: 頸椎退行性疾病（Cervical Degenerative Conditions）
+  chapter_54.md: 胸腰椎疾病（Thoracolumbar Conditions）
+  chapter_55.md: 胸腰椎微創手術技術（Thoracolumbar Minimally Invasive Surgical Techniques）
+  chapter_56.md: 脊椎感染（Spinal Column Infections）
+  chapter_57.md: 脊椎原發性良性、原發性惡性與轉移性腫瘤的最新概念（Current Concepts in Primary Benign, Primary Malignant, and Metastatic Tumors of the Spine）
+  chapter_58.md: 小兒肩部、上臂與肘部創傷（Pediatric Shoulder, Upper Arm, and Elbow Trauma）
+  chapter_59.md: 小兒前臂、腕部與手部創傷（Pediatric Forearm, Wrist, and Hand Trauma）
+  chapter_60.md: 小兒上肢疾病（Pediatric Upper Extremity Disorders）
+  chapter_61.md: 小兒骨盆、髖部與股骨創傷（Pediatric Pelvis, Hip, and Femur Trauma）
+  chapter_62.md: 小兒膝、下肢與踝部骨折（Pediatric Knee, Lower Extremity, and Ankle Fractures）
+  chapter_63.md: 小兒髖部疾病（Pediatric Hip Disorders）
+  chapter_64.md: 小兒下肢與足部疾病（Pediatric Lower Extremity and Foot Disorders）
+  chapter_65.md: 小兒運動傷害（Pediatric Athletic Injuries）
+  chapter_66.md: 小兒脊椎疾病與創傷（Pediatric Spine Disorders and Trauma）
+  chapter_67.md: 小兒骨骼發育不良、結締組織疾病及其他遺傳性疾病（Pediatric Skeletal Dysplasias, Connective Tissue Disorders, and Other Genetic Conditions）
+  chapter_68.md: 小兒神經肌肉疾病（Pediatric Neuromuscular Disorders）
+  chapter_69.md: 小兒肌肉骨骼感染、發炎疾病與非意外性創傷（Pediatric Musculoskeletal Infection, Inflammatory Conditions, and Nonaccidental Trauma）
+  chapter_70.md: 肌肉骨骼腫瘤之評估與處置（Evaluation and Management of Musculoskeletal Tumors）
+  chapter_71.md: 良性骨腫瘤與類腫瘤病變（Benign Tumors and Tumor-Like Conditions of Bone）
+  chapter_72.md: 骨骼肉瘤（Sarcomas of Bone）
+  chapter_73.md: 骨轉移性腫瘤（Metastatic Tumors of Bone）
+  chapter_74.md: 良性軟組織腫瘤與腫塊（Benign Soft-Tissue Tumors and Masses）
+  chapter_75.md: 軟組織肉瘤（Soft-Tissue Sarcomas）
+  oku15/chapter_01.md: 骨科研究（Orthopaedic Research）
+  oku15/chapter_02.md: 生物統計學（Biostatistics）
+  oku15/chapter_03.md: '骨科病人安全：核心能力與溝通技巧（Orthopaedic Patient Safety: Core Competencies and Communication Skills）'
+  oku15/chapter_04.md: 骨科產品的法規管制（Regulation of Orthopaedic Products）
+  oku15/chapter_05.md: 醫療政策（Healthcare Policy）
+  oku15/chapter_06.md: 凝血功能與血液管理（Coagulation and Blood Management）
+  oku15/chapter_07.md: 肌肉骨骼生物力學與生物材料（Musculoskeletal Biomechanics and Biomaterials）
+  oku15/chapter_08.md: 肌肉骨骼影像學原則（Musculoskeletal Imaging Principles）
+  oku15/chapter_09.md: 圍術期病人最佳化（Perioperative Patient Optimization）
+  oku15/chapter_10.md: '骨科手術新技術：機器人、導航、擴增實境與虛擬實境（New Technology in Orthopaedic Surgery: Robotics, Navigation, Augmented Reality, and Virtual Reality）'
+  oku15/chapter_11.md: '骨科手術新技術：人工智慧與機器學習（New Technology in Orthopaedic Surgery: Artificial Intelligence and Machine Learning）'
+  oku15/chapter_12.md: 骨科手術的遠距病人監測（Remote Patient Monitoring in Orthopaedic Surgery）
+  oku15/chapter_13.md: 正常骨與病變骨的結構與生物學（Structure and Biology of Normal and Diseased Bone）
+  oku15/chapter_14.md: '生物材料與植入物：骨科再生工程策略（Biomaterials and Implants: Regenerative Engineering Approaches for Orthopaedics）'
+  oku15/chapter_15.md: 肌肉骨骼力學與動作學（Musculoskeletal Mechanics and Kinesiology）
+  oku15/chapter_16.md: 正常與異常骨折癒合（Normal and Abnormal Fracture Healing）
+  oku15/chapter_17.md: 關節軟骨生物學、骨關節炎、生物製劑與幹細胞治療（Articular Cartilage Biology, Osteoarthritis, Biologics, and Stem Cell Therapy）
+  oku15/chapter_18.md: 肌肉與神經疾病（Muscle and Nerve Disorders）
+  oku15/chapter_19.md: 骨科感染與微生物學（Orthopaedic Infections and Microbiology）
+  oku15/chapter_20.md: 3D 列印在骨科手術的應用（Application of Three-Dimensional Printing to Orthopaedic Surgery）
+  oku15/chapter_21.md: 骨關節炎的發炎與免疫學（Inflammation and Immunology in Osteoarthritis）
+  oku15/chapter_22.md: 多發創傷照護（Polytrauma Care）
+  oku15/chapter_23.md: 開放性骨折的處置（Management of Open Fractures）
+  oku15/chapter_24.md: 上肢創傷（Upper Extremity Trauma）
+  oku15/chapter_25.md: 下肢創傷（Lower Extremity Trauma）
+  oku15/chapter_26.md: 骨盆創傷（Pelvic Trauma）
+  oku15/chapter_27.md: 肩部解剖與生物力學、臨床評估與影像（Shoulder Anatomy and Biomechanics, Clinical Evaluation, and Imaging）
+  oku15/chapter_28.md: 旋轉肌袖疾病、鈣化性肌腱炎與沾黏性肩囊炎（Rotator Cuff Disease, Calcific Tendinitis, and Adhesive Capsulitis）
+  oku15/chapter_29.md: 投擲運動員的肩部傷害與盂肱關節不穩定（Shoulder Injuries in the Throwing Athlete and Glenohumeral Instability）
+  oku15/chapter_30.md: 肩關節炎與人工肩關節置換（Shoulder Arthritis and Arthroplasty）
+  oku15/chapter_31.md: 肘部解剖、生物力學、理學檢查與影像（Anatomy, Biomechanics, Physical Examination, and Imaging of the Elbow）
+  oku15/chapter_32.md: 肘部退化性疾病與神經病變（Elbow Degenerative Conditions and Nerve Disorders）
+  oku15/chapter_33.md: 肘部肌腱病、投擲傷害與韌帶重建（Elbow Tendinopathy, Throwing Injuries, and Ligament Reconstruction）
+  oku15/chapter_34.md: 肘關節鏡與軟骨病灶（Elbow Arthroscopy and Chondral Lesions）
+  oku15/chapter_35.md: 手與腕的解剖、臨床檢查與影像（Anatomy, Clinical Examination, and Imaging of the Hand and Wrist）
+  oku15/chapter_36.md: 手與腕的骨與軟組織感染及血管疾病（Bone and Soft-Tissue Infections and Vascular Conditions of the Hand and Wrist）
+  oku15/chapter_37.md: 手與腕關節炎（Hand and Wrist Arthritis）
+  oku15/chapter_38.md: 手與腕的神經疾病（Nerve Conditions of the Hand and Wrist）
+  oku15/chapter_39.md: 手與腕的韌帶損傷（Ligament Injuries of the Hand and Wrist）
+  oku15/chapter_40.md: 手與腕的肌腱損傷與肌腱病（Tendon Injuries and Tendinopathies of the Hand and Wrist）
+  oku15/chapter_41.md: 手與腕損傷、骨折與重建：固定觀念的轉變（Hand and Wrist Injuries, Fractures, and Reconstruction—Changing Fixation Paradigms）
+  oku15/chapter_42.md: 顯微外科與再植（Microsurgery and Replantation）
+  oku15/chapter_43.md: 髖關節解剖與生物力學、評估、理學檢查與影像（Anatomy and Biomechanics, Evaluation, Clinical Examination, and Imaging of the Hip）
+  oku15/chapter_44.md: 髖關節保留（Hip Preservation）
+  oku15/chapter_45.md: 髖關節肌肉、神經血管與軟組織疾病（Muscular, Neurovascular, and Soft-Tissue Conditions of the Hip）
+  oku15/chapter_46.md: 髖關節終末期退化與髖關節重建（End-Stage Hip Degeneration and Hip Reconstruction）
+  oku15/chapter_47.md: 膝關節韌帶損傷（Ligament Injuries of the Knee）
+  oku15/chapter_48.md: 膝關節軟骨缺損與軟骨修復（Knee Articular Cartilage Defects and Cartilage Restoration）
+  oku15/chapter_49.md: 半月板病變、修復與移植（Meniscal Pathology, Repair, and Transplant）
+  oku15/chapter_50.md: 膝關節炎與重建（Knee Arthritis and Reconstruction）
+  oku15/chapter_51.md: 髕股關節不穩定（Patellofemoral Instability）
+  oku15/chapter_52.md: 膝關節排列異常與截骨術（Malalignment and Osteotomies of the Knee）
+  oku15/chapter_53.md: 足踝解剖與生物力學（Foot and Ankle Anatomy and Biomechanics）
+  oku15/chapter_54.md: 足踝退化性疾病與骨壞死（Degenerative Conditions and Osteonecrosis of the Foot and Ankle）
+  oku15/chapter_55.md: 糖尿病足（The Diabetic Foot）
+  oku15/chapter_56.md: 足踝重建（Foot and Ankle Reconstruction）
+  oku15/chapter_57.md: 脊椎解剖（Spine Anatomy）
+  oku15/chapter_58.md: 脊椎評估、理學檢查與影像（Spinal Evaluation, Clinical Examination, and Imaging）
+  oku15/chapter_59.md: 頸椎退化性疾病（Cervical Degenerative Diseases）
+  oku15/chapter_60.md: 胸腰椎退化性疾病（Thoracolumbar Degenerative Disease）
+  oku15/chapter_61.md: 胸腰椎微創手術技術（Thoracolumbar Minimally Invasive Surgical Techniques）
+  oku15/chapter_62.md: 脊椎感染（Spinal Column Infections）
+  oku15/chapter_63.md: 脊椎原發性良性、原發性惡性與轉移性腫瘤的最新觀念（Current Concepts in Primary Benign, Primary Malignant, and Metastatic Tumors of the Spine）
+  oku15/chapter_64.md: 脊椎創傷（Spine Trauma）
+  oku15/chapter_65.md: 成人脊椎畸形（Adult Spinal Deformity）
+  oku15/chapter_66.md: 小兒肩部、上臂與肘部創傷（Pediatric Shoulder, Upper Arm, and Elbow Trauma）
+  oku15/chapter_67.md: 小兒前臂、腕部與手部創傷（Pediatric Forearm, Wrist, and Hand Trauma）
+  oku15/chapter_68.md: 上肢先天性疾病（Congenital Disorders of the Upper Limb）
+  oku15/chapter_69.md: 小兒骨盆、髖部與股骨創傷（Pediatric Pelvis, Hip, and Femur Trauma）
+  oku15/chapter_70.md: 小兒膝、小腿、踝與足部骨折（Pediatric Knee, Leg, Ankle, and Foot Fractures）
+  oku15/chapter_71.md: 小兒髖部疾病（Pediatric Hip Disorders）
+  oku15/chapter_72.md: 小兒下肢與足部疾病（Pediatric Lower Extremity and Foot Disorders）
+  oku15/chapter_73.md: 小兒運動傷害（Pediatric Athletic Injuries）
+  oku15/chapter_74.md: 小兒脊椎疾病與創傷（Pediatric Spine Disorders and Trauma）
+  oku15/chapter_75.md: 骨骼發育不良、結締組織疾病及其他遺傳性疾病（Skeletal Dysplasias, Connective Tissue Disorders, and Other Genetic Conditions）
+  oku15/chapter_76.md: 小兒神經肌肉疾病（Pediatric Neuromuscular Disorders）
+  oku15/chapter_77.md: 小兒肌肉骨骼感染、發炎疾病與非意外性創傷（Pediatric Musculoskeletal Infection, Inflammatory Conditions, and Nonaccidental Trauma）
+  oku15/chapter_78.md: 肌肉骨骼腫瘤的評估與處置（Evaluation and Management of Musculoskeletal Tumors）
+  oku15/chapter_79.md: 良性骨腫瘤與類腫瘤病變（Benign Bone Tumors and Tumorlike Conditions of Bone）
+  oku15/chapter_80.md: 骨骼肉瘤（Sarcomas of Bone）
+  oku15/chapter_81.md: 骨轉移性腫瘤（Metastatic Tumors of Bone）
+  oku15/chapter_82.md: 良性軟組織腫瘤與腫塊（Benign Soft-Tissue Tumors and Masses）
+  oku15/chapter_83.md: 軟組織肉瘤（Soft-Tissue Sarcomas）
