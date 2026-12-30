@@ -16,7 +16,7 @@ summary: "本章系統梳理肩關節炎的病因分類、臨床評估與影像�
 
 ### 1.1 病因學分類（Cause of Shoulder Arthritis）
 
-<div style="color:#60a5fa;font-weight:600">Key Point:</div> 肩關節病變可來自多條路徑，**病史線索往往比影像更快指向病因**，可決定後續治療方向。
+<div style="color:#60a5fa;font-weight:600">Key Point:</div> 肩關節病變可來自多條路徑，<strong>病史線索往往比影像更快指向病因</strong>，可決定後續治療方向。
 
 | 病因 | 典型病史線索 | 關節面特徵 | 治療方向 |
 |------|--------------|------------|----------|

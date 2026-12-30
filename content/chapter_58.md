@@ -332,7 +332,7 @@ summary: "本章整理小兒肩部、上臂與肘部創傷的診斷與處置：�
 | 青少年移位中段鎖骨骨折（109 例） | Riiser MO, Molund M: J Pediatr Orthop 2021;41(5):279-283 | **Level III**（**功能無差異**，**保守組外觀滿意度較好**） |
 | 骨骼未成熟者中段鎖骨骨折 | Nawar K, et al: Curr Rev Musculoskelet Med 2020;13(1):38-49 | **Level IV**（**癒合時間、回運動時間與併發症率皆無差異**） |
 | 小兒肩關節脫位的自然史 | Franklin CC, Weiss JM: J Pediatr Orthop 2019;39(6 suppl 1):S50-S52 | **Level IV**（**年輕病人再發率可超過 70%**） |
-| 嬰幼兒股骨／肱骨幹骨折流行病學 | von Heideken J, et al: BMC Musculoskelet Discord 2020;21(1):840 | **Level IV**（出生相關肱骨骨折 **0.101／1,000 名兒童**；與 **shoulder dystocia 37%、母親肥胖 47%、vacuum-assisted delivery 25%、男性 66%、大于胎齡 44%、臂叢損傷 24%** 相關） |
+| 嬰幼兒股骨／肱骨幹骨折流行病學 | von Heideken J, et al: BMC Musculoskelet Discord 2020;21(1):840 | **Level IV**（出生相關肱骨骨折 **0.101／1,000 名兒童**；與 **shoulder dystocia 37%、母親肥胖 47%、vacuum-assisted delivery 25%、男性 66%、大於胎齡 44%、臂叢損傷 24%** 相關） |
 | Type II 髁上骨折閉鎖復位與固定 | Ojeaga P, et al: J Pediatr Orthop 2020;40(8):e690-e696 | **Level III**（**76.6% 維持復位**；**前緣線距離或 hourglass angle 未改善者**會喪失復位須針固定） |
 | 髁上骨折合併之神經損傷（統合分析） | Babal JC, et al: J Pediatr Orthop 2010;30(3):253-263 | **Level III**（整體神經麻痺約 **11%**） |
 | 髁上骨折模型的扭轉剛度 | Wallace M, et al: J Pediatr Orthop 2019;39(3):e210-e215 | **Level V**（**2.4 mm 鋼針在所有配置下較 2.0 mm 剛性高**；**兩外側針加一內側針相當於三外側針加一內側針**） |
