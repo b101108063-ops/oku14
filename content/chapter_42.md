@@ -172,7 +172,7 @@ ALTR 指由 THA 假體金屬磨屑或微動腐蝕（tribocorrosion）引發的�
   - 抽血檢測血清金屬離子：<span style="color:#f87171">鈷離子（Cobalt）> 1.0 ng/mL</span> 且 <span style="color:#f87171">Co/Cr 比值 > 2.0</span> 提示 ALTR 存在。
   - 影像檢查：首選具金屬人工影消除序列的磁振造影（<span style="color:#e2e8f0">Metal Artifact Reduction Sequence, MARS-MRI</span>）。必須同時排除 PJI。
 - **手術處置原則**：
-  - 若為純單純 Trunnionosis 且假體位置良好、固定牢固：可僅行股骨頭與內襯更換（ exchange 至 Ceramic-on-Polyethylene）。
+  - 若為純單純 Trunnionosis 且假體位置良好、固定牢固：可僅行股骨頭與內襯更換（exchange 至 Ceramic-on-Polyethylene）。
   - 若錐形體嚴重損壞或為模組莖失敗：必須進行 **股骨莖翻修（femoral stem revision）**。
   - MoM 失敗多需併行髖臼杯翻修。整體 ALTR 翻修併發症與再翻修率偏高。
 

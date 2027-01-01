@@ -40,7 +40,7 @@ summary: "本章整理肘部退行性疾病與神經病變：說明原發性骨�
 *圖 2 — 38 歲男性勞動者原發性肘骨關節炎的 AP 與 lateral plain radiographs（A）及顯示前後觀的三維 CT（B），可見造成肘活動範圍機械性阻礙的骨贅與游離體（Courtesy of Jason C. Ho, MD.）*
 ### 1.3 肘部神經的解剖邊界
 
-- <span style="color:#e2e8f0">Ulnar nerve（尺神經）</span>：可於肘部**近端、肘部本身或遠端**受壓；最常見的卡壓點為 **cubital tunnel（肘管）**，即尺神經位於肱骨內上髁（medial epicondyle）後方的空間，由 **Osborne ligament（ Osborne 韌帶）** 覆蓋。
+- <span style="color:#e2e8f0">Ulnar nerve（尺神經）</span>：可於肘部**近端、肘部本身或遠端**受壓；最常見的卡壓點為 **cubital tunnel（肘管）**，即尺神經位於肱骨內上髁（medial epicondyle）後方的空間，由 **Osborne ligament（Osborne 韌帶）** 覆蓋。
 - <span style="color:#e2e8f0">Radial tunnel（橈隧道）</span>：為橈神經在肘部周圍的解剖邊界，長約 **5 cm**；外側以 brachioradialis、extensor carpi radialis longus（ECRL）與 extensor carpi radialis brevis（ECRB）為界，內側以 biceps tendon 與 brachialis 為界，底面為肘關節囊。
 
 ---
@@ -58,7 +58,7 @@ summary: "本章整理肘部退行性疾病與神經病變：說明原發性骨�
 | **佔位性病灶（space-occupying lesion）** | 例如腱鞘囊腫（ganglion cyst） | 罕見但需排除 |
 | **外傷／手術後** | 肘關節脫位、骨折後或手術後瘢痕 | 可單獨存在，亦可與關節炎合併 |
 
-> **Danger zone**：當患者主訴**肘部疼痛**為主時，應考慮 **medial epicondylitis（內上髁炎）**或 **ulnohumeral arthritis（尺肱關節炎）**，而非單純尺神經病變；尺神經症狀的鑑別診斷必須包含 **C8/T1 脊神經根壓迫**與**腕部 Guyon canal（ Guyon 管）遠端壓迫**。
+> **Danger zone**：當患者主訴**肘部疼痛**為主時，應考慮 **medial epicondylitis（內上髁炎）**或 **ulnohumeral arthritis（尺肱關節炎）**，而非單純尺神經病變；尺神經症狀的鑑別診斷必須包含 **C8/T1 脊神經根壓迫**與**腕部 Guyon canal（Guyon 管）遠端壓迫**。
 
 ### 2.2 橈隧道症候群的卡壓位置分型
 
@@ -75,7 +75,7 @@ summary: "本章整理肘部退行性疾病與神經病變：說明原發性骨�
 |------|----------|--------------|
 | **Mild（輕度）** | 僅間斷感覺異常（paresthesias）與主觀無力 | 保守治療 |
 | **Moderate（中度）** | 間斷感覺異常 **＋ 客觀無力（objective weakness）** | 保守治療，部分可手術 |
-| **Severe（重度）** | 持續感覺異常 ＋ 客觀無力，**伴或未伴 intrinsic muscle atrophy（ intrinsic 肌肉萎縮）** | 手術治療 |
+| **Severe（重度）** | 持續感覺異常 ＋ 客觀無力，**伴或未伴 intrinsic muscle atrophy（intrinsic 肌肉萎縮）** | 手術治療 |
 
 ### 2.4 關節炎嚴重程度與手術方式的對應
 
@@ -127,7 +127,7 @@ summary: "本章整理肘部退行性疾病與神經病變：說明原發性骨�
 
 | 治療階段 | 內容 | 結果 |
 |----------|------|------|
-| **保守治療（ mainstay）** | 活動調整、<span style="color:#fb923c">NSAIDs</span>、暫時性夾板 | 一般應**嘗試長達 1 年**再考慮侵入性治療 |
+| **保守治療（mainstay）** | 活動調整、<span style="color:#fb923c">NSAIDs</span>、暫時性夾板 | 一般應**嘗試長達 1 年**再考慮侵入性治療 |
 | **皮質類固醇注射** | 於最大壓痛點做**單次**注射，可兼具診斷與治療用途 | 2019 年研究：40 例病人於 2 週、3 個月、1 年時疼痛與功能分數均顯著改善；**57%** 達到 QuickDASH 的 clinically important difference；**23%** 最終接受手術治療 |
 | **手術** | 經數種入路釋放最常見卡壓點 | 僅在**廣泛保守治療無反應**後施行 |
 
